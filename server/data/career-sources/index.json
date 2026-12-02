@@ -1,30 +1,30 @@
 {
-  "updatedAt": "2026-12-01T06:42:05.977Z",
+  "updatedAt": "2026-12-02T05:41:09.033Z",
   "sourceCount": 3,
   "successfulSources": 3,
   "failedSources": 0,
-  "totalJobs": 255,
+  "totalJobs": 388,
   "sources": [
     {
       "id": "bir-careers",
       "name": "Bir Careers",
       "success": true,
-      "count": 52,
-      "updatedAt": "2026-12-01T06:30:07.219Z"
+      "count": 65,
+      "updatedAt": "2026-12-02T05:28:18.507Z"
     },
     {
       "id": "abb-careers",
       "name": "ABB Careers",
       "success": true,
-      "count": 10,
-      "updatedAt": "2026-12-01T06:30:17.886Z"
+      "count": 117,
+      "updatedAt": "2026-12-02T05:29:50.386Z"
     },
     {
       "id": "glorri",
       "name": "Glorri",
       "success": true,
-      "count": 193,
-      "updatedAt": "2026-12-01T06:42:05.970Z"
+      "count": 206,
+      "updatedAt": "2026-12-02T05:41:09.027Z"
     }
   ]
 }
