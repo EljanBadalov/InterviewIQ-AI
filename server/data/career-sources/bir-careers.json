@@ -1,9 +1,9 @@
 {
   "id": "bir-careers",
   "name": "Bir Careers",
-  "updatedAt": "2026-12-13T11:56:35.395Z",
+  "updatedAt": "2026-12-14T03:23:55.920Z",
   "success": true,
-  "count": 65,
+  "count": 64,
   "jobs": [
     {
       "externalId": "9248",
@@ -156,46 +156,6 @@
       "postedAt": null,
       "url": "https://careers.bir.az/vacancies/9247",
       "applyUrl": "https://careers.bir.az/vacancies/9247#attachFile",
-      "source": "Bir Careers"
-    },
-    {
-      "externalId": "9202",
-      "title": "Kiçik Mühasib",
-      "company": "Kapital Bank / Bir",
-      "brand": "Birmarket",
-      "location": "Bakı",
-      "summary": "Şirkətin gündəlik mühasibatlıq əməliyyatlarının icrasını, maliyyə sənədlərinin düzgün hazırlanmasını və müvafiq əməliyyatların ERP sistemində vaxtında əks etdirilməsini əhatə edir. Əməkdaş alış-satış, bank və kassa əməliyyatlarının uçotunu aparır, hesablaşmaların üzləşdirilməsini və inventarizasiya prosesinin sənədləşdirilməsini təmin edir.\nBir Azərbaycanda gündəlik həyatı daha rahat və əlçatan etmək məqsədilə bankçılıq, ödənişlər, e-ticarət və innovativ rəqəmsal xidmətləri bir araya gətirən Qafqazın ilk tam inteqrasiya olunmuş ekosistemidir. Bir ekosistemi Birbank, Birmarket, m10, Milliön və Future Lab kimi əsas brendləri vahid çətir altında birləşdirərək Azərbaycanın maliyyə xidmətləri, rəqəmsal ödənişlər, e-ticarət və innovasiya sahələrinin inkişafında aparıcı rol oynayır. Burada işləmək texnologiya ilə dəyər yaratmaq, milyonlarla insana real fayda vermək və gələcəyin həllərini bu gündən qurmaqdır. Bir ekosistemində ideyalar real məhsullara çevrilir, fərqli biznes və sahələr isə öyrənmək, inkişaf etmək və karyeranı istədiyin istiqamətdə qurmaq üçün geniş fürsətlər yaradır.",
-      "description": "Şirkətin gündəlik mühasibatlıq əməliyyatlarının icrasını, maliyyə sənədlərinin düzgün hazırlanmasını və müvafiq əməliyyatların ERP sistemində vaxtında əks etdirilməsini əhatə edir. Əməkdaş alış-satış, bank və kassa əməliyyatlarının uçotunu aparır, hesablaşmaların üzləşdirilməsini və inventarizasiya prosesinin sənədləşdirilməsini təmin edir.\nBir Azərbaycanda gündəlik həyatı daha rahat və əlçatan etmək məqsədilə bankçılıq, ödənişlər, e-ticarət və innovativ rəqəmsal xidmətləri bir araya gətirən Qafqazın ilk tam inteqrasiya olunmuş ekosistemidir. Bir ekosistemi Birbank, Birmarket, m10, Milliön və Future Lab kimi əsas brendləri vahid çətir altında birləşdirərək Azərbaycanın maliyyə xidmətləri, rəqəmsal ödənişlər, e-ticarət və innovasiya sahələrinin inkişafında aparıcı rol oynayır. Burada işləmək texnologiya ilə dəyər yaratmaq, milyonlarla insana real fayda vermək və gələcəyin həllərini bu gündən qurmaqdır. Bir ekosistemində ideyalar real məhsullara çevrilir, fərqli biznes və sahələr isə öyrənmək, inkişaf etmək və karyeranı istədiyin istiqamətdə qurmaq üçün geniş fürsətlər yaradır.",
-      "requirements": [
-        "Mühasibat uçotu və ya maliyyə sahəsi üzrə ali təhsil.",
-        "Maliyyə sahəsində iş təcrübəsi üstünlükdür.",
-        "MS Office proqramlarında işləmək bacarığı.",
-        "Azərbaycan və rus dillərini bilmək.",
-        "Komandada işləmək bacarığı.",
-        "Stressə davamlılıq və məsuliyyətlilik.",
-        "1C proqramı ilə işləmək üzrə praktiki bilik və bacarıqlar."
-      ],
-      "responsibilities": [
-        "ERP sistemində gündəlik əməliyyatların icrası (alış sənədləri, gömrük bəyannamələri, satış sənədləri, bank çıxarışları və kassa əməliyyatları).",
-        "Bank ödənişlərinin həyata keçirilməsi üçün müvafiq sənədlərin hazırlanması.",
-        "Alış və satış əməliyyatları üzrə hesabların üzləşdirilməsi.",
-        "İnventarizasiya prosesinin aparılması üçün müvafiq sənədlərin hazırlanması.",
-        "Maliyyə meneceri və baş mühasib tərəfindən verilən tapşırıqların icrası."
-      ],
-      "benefits": [],
-      "skills": [
-        "ERP"
-      ],
-      "employmentType": "full-time",
-      "experienceLevel": "mid",
-      "workMode": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "deadline": "13.12.2026",
-      "postedAt": null,
-      "url": "https://careers.bir.az/vacancies/9202",
-      "applyUrl": "https://careers.bir.az/vacancies/9202#attachFile",
       "source": "Bir Careers"
     },
     {
@@ -3282,9 +3242,9 @@
   ],
   "diagnostics": {
     "fetchedPages": 1,
-    "discoveredLinks": 65,
-    "detailPagesFetched": 65,
-    "acceptedJobs": 65,
+    "discoveredLinks": 64,
+    "detailPagesFetched": 64,
+    "acceptedJobs": 64,
     "rejectedJobs": 0,
     "errors": []
   }
