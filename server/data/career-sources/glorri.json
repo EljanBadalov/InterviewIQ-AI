@@ -1,9 +1,9 @@
 {
   "id": "glorri",
   "name": "Glorri",
-  "updatedAt": "2026-12-16T09:23:43.006Z",
+  "updatedAt": "2026-12-16T21:04:52.563Z",
   "success": true,
-  "count": 244,
+  "count": 230,
   "jobs": [
     {
       "externalId": "unibank:29386199",
@@ -41,7 +41,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryCurrency": null,
-      "deadline": "2026 M12 29",
+      "deadline": "2026 M12 30",
       "postedAt": "2026 M12 16",
       "url": "https://jobs.glorri.az/vacancies/unibank/unibank-it-auditor-leading-it-auditor-29386199",
       "applyUrl": "https://jobs.glorri.az/vacancies/unibank/unibank-it-auditor-leading-it-auditor-29386199/apply?",
@@ -2446,30 +2446,46 @@
       "source": "Glorri"
     },
     {
-      "externalId": "idda:51584620",
-      "title": "Karyera imkanları üçün müraciət",
-      "company": "IDDA",
+      "externalId": "pashabank:9656614",
+      "title": "Maliyyə Risklərin İdarə Edilməsi departamenti, Stress test şöbəsinin mütəxəssisi",
+      "company": "PASHA Bank",
       "location": "",
-      "summary": "Hörmətli namizəd, İnnovasiya və Rəqəmsal İnkişaf Agentliyinə (İRİA) göstərdiyiniz marağa və komandamıza qoşulmaq istəyinizə görə Sizə təşəkkür edirik. Hazırda profilinizə uyğun aktiv vakansiyamız olmasa da, ölkəmizin rəqəmsal ekosisteminə töhfə verə biləcək peşəkarları tanımaq bizim üçün hər zaman önəmlidir. Bu səbəbdən CV-nizi məmnuniyyətlə istedadlar bazamıza əlavə edirik. Müraciət zamanı \"Başlıq\" (Headline) hissəsinə maraqlandığınız sahəni yazmağınız faydalıdır. Gələcəkdə təhsilinizə və peşəkar təcrübənizə uyğun yeni karyera imkanları yarandığı təqdirdə, namizədliyiniz müvafiq işə qəbul pro",
-      "description": "Hörmətli namizəd,\nİnnovasiya və Rəqəmsal İnkişaf Agentliyinə (İRİA) göstərdiyiniz marağa və komandamıza qoşulmaq istəyinizə görə Sizə təşəkkür edirik.\nHazırda profilinizə uyğun aktiv vakansiyamız olmasa da, ölkəmizin rəqəmsal ekosisteminə töhfə verə biləcək peşəkarları tanımaq bizim üçün hər zaman önəmlidir. Bu səbəbdən CV-nizi məmnuniyyətlə istedadlar bazamıza əlavə edirik. Müraciət zamanı \"Başlıq\" (Headline) hissəsinə maraqlandığınız sahəni yazmağınız faydalıdır.\nGələcəkdə təhsilinizə və peşəkar təcrübənizə uyğun yeni karyera imkanları yarandığı təqdirdə, namizədliyiniz müvafiq işə qəbul prosesi çərçivəsində dəyərləndiriləcək və bu barədə Sizə məlumat veriləcəkdir.",
-      "requirements": [],
+      "summary": "Statistik modellərin hazırlanmasında və inkşafında birbaşa iştirak Bankın makroiqtisadi dəyişikliklərə və potensial şoklara dözümlülüyünün qiymətləndirilməsi üçün müxtəlif ssenarilər üzrə stress testlərinin keçirilməsi Risk göstəricilərinin normativlərə əsasən hesablanması və analizi IFRS 9 qaydalarına uyğun olaraq bankın kredit portfeli üzrə ehtiyatların Stress test modelə tətbiq edilməsi Stress testlərinin nəticələrinin makroiqtisadi proqnozlara və statistik nəticələrə uyğun interpretasiyası Stress test modelin təkmilləşdirilməsi məqsədilə yeni biznes hipotezlərinin statistik test edilməsi v",
+      "description": "Statistik modellərin hazırlanmasında və inkşafında birbaşa iştirak\nBankın makroiqtisadi dəyişikliklərə və potensial şoklara dözümlülüyünün qiymətləndirilməsi üçün müxtəlif ssenarilər üzrə stress testlərinin keçirilməsi\nRisk göstəricilərinin normativlərə əsasən hesablanması və analizi\nIFRS 9 qaydalarına uyğun olaraq bankın kredit portfeli üzrə ehtiyatların Stress test modelə tətbiq edilməsi\nStress testlərinin nəticələrinin makroiqtisadi proqnozlara və statistik nəticələrə uyğun interpretasiyası\nStress test modelin təkmilləşdirilməsi məqsədilə yeni biznes hipotezlərinin statistik test edilməsi və nəticələrə əsaslanan tövsiyyələrin, yeni təkliflərin verilməsi\nStres testləşmə üçün lazımı məlumat bazalarına icazənin təmin edilməsi və ictimaiyyətə açıq rəsmi mənbələrin məlumatlarından istifadə edilməsi\nStress test prosesinin model validasiyası üzrə tapıntıların aradan qaldırılmasına əməl edilməsi",
+      "requirements": [
+        "İqtisadiyyat, Maliyyə, Riyaziyyat, Ekonometrika və ya digər müvafiq sahə üzrə bakalavr dərəcəsi",
+        "Maliyyə sektorunda minimum 2 il iş təcrübəsi",
+        "FRM level 1 və ya CFA level 1 sertifikatları arzu olunandır",
+        "Data elmi, statistik modelləşdirmə və data analizi üzrə təcrübə",
+        "R (tidyverse, datatable, və s.), Python (sklearn, pandas, numpy, və s.), SQL üzrə biliklər arzu olunandır",
+        "Mərkəzi Bank, IFRS 9 və digər normativlərə aid biliklər",
+        "Xarici dil: İngilis dili"
+      ],
       "responsibilities": [
-        "İnnovasiya və Rəqəmsal İnkişaf Agentliyinə (İRİA) göstərdiyiniz marağa və komandamıza qoşulmaq istəyinizə görə Sizə təşəkkür edirik.",
-        "Hazırda profilinizə uyğun aktiv vakansiyamız olmasa da, ölkəmizin rəqəmsal ekosisteminə töhfə verə biləcək peşəkarları tanımaq bizim üçün hər zaman önəmlidir. Bu səbəbdən CV-nizi məmnuniyyətlə istedadlar bazamıza əlavə edirik. Müraciət zamanı \"Başlıq\" (Headline) hissəsinə maraqlandığınız sahəni yazmağınız faydalıdır.",
-        "Gələcəkdə təhsilinizə və peşəkar təcrübənizə uyğun yeni karyera imkanları yarandığı təqdirdə, namizədliyiniz müvafiq işə qəbul prosesi çərçivəsində dəyərləndiriləcək və bu barədə Sizə məlumat veriləcəkdir."
+        "Statistik modellərin hazırlanmasında və inkşafında birbaşa iştirak",
+        "Bankın makroiqtisadi dəyişikliklərə və potensial şoklara dözümlülüyünün qiymətləndirilməsi üçün müxtəlif ssenarilər üzrə stress testlərinin keçirilməsi",
+        "Risk göstəricilərinin normativlərə əsasən hesablanması və analizi",
+        "IFRS 9 qaydalarına uyğun olaraq bankın kredit portfeli üzrə ehtiyatların Stress test modelə tətbiq edilməsi",
+        "Stress test modelin təkmilləşdirilməsi məqsədilə yeni biznes hipotezlərinin statistik test edilməsi və nəticələrə əsaslanan tövsiyyələrin, yeni təkliflərin verilməsi",
+        "Stres testləşmə üçün lazımı məlumat bazalarına icazənin təmin edilməsi və ictimaiyyətə açıq rəsmi mənbələrin məlumatlarından istifadə edilməsi",
+        "Stress test prosesinin model validasiyası üzrə tapıntıların aradan qaldırılmasına əməl edilməsi"
       ],
       "benefits": [],
-      "skills": [],
+      "skills": [
+        "Python",
+        "SQL",
+        "pandas"
+      ],
       "employmentType": "Full-time",
-      "experienceLevel": null,
+      "experienceLevel": "Mid-level",
       "workMode": null,
       "salaryMin": null,
       "salaryMax": null,
       "salaryCurrency": null,
-      "deadline": "2027 M06 1",
-      "postedAt": "2026 M06 5",
-      "url": "https://jobs.glorri.az/vacancies/idda/idda-karyera-imkanlari-ucun-muraciet-51584620",
-      "applyUrl": "https://jobs.glorri.az/vacancies/idda/idda-karyera-imkanlari-ucun-muraciet-51584620/apply?",
+      "deadline": "2027 M01 16",
+      "postedAt": "2026 M12 16",
+      "url": "https://jobs.glorri.az/vacancies/pashabank/pashabank-maliyye-risklerin-idare-edilmesi-departamenti-stress-test-sobesinin-mutexe-9656614",
+      "applyUrl": "https://jobs.glorri.az/vacancies/pashabank/pashabank-maliyye-risklerin-idare-edilmesi-departamenti-stress-test-sobesinin-mutexe-9656614/apply?",
       "source": "Glorri"
     },
     {
@@ -2527,7 +2543,7 @@
     },
     {
       "externalId": "pashabank:83393631",
-      "title": "Rəqəmsal Mühəndislik departamentinin Keyfiyyətin Təminatı Ekspert Mərkəzinin Mütəxəssisi",
+      "title": "Keyfiyyətin Təminatı Ekspert Mərkəzinin Mütəxəssisi",
       "company": "PASHA Bank",
       "location": "99 Mərkəzi bulvar küçəsi, Bakı 1025, Azərbaycan",
       "summary": "· Veb və mobil avtomatlaşdırma çərçivələrinin dizaynı, optimallaşdırılması və saxlanması · Layihəyə uyğun test strategiyasının və manual/avtomatlaşdırılmış test planlarının hazırlanması və tətbiqi; · Veb və mobil tətbiqlərdə UI, API və verilənlər bazası səviyyəsində testlərin avtomatlaşdırılması; · Veb və mobil tətbiqlər üçün manual test ssenarilərinin hazırlanması və icrası (funksional, reqressiya, smoke və s.); · Manual testing zamanı çıxan defektlərin (bug) qeydə alınması, Jira kimi alətlərdə izlənməsi və retest prosesinin icrası; · Test case, checklist və digər texniki test sənədlərinin ha",
@@ -2591,13 +2607,13 @@
       "salaryCurrency": null,
       "deadline": "2027 M01 14",
       "postedAt": "2026 M12 15",
-      "url": "https://jobs.glorri.az/vacancies/pashabank/pashabank-reqemsal-muhendislik-departamentinin-keyfiyyetin-teminati-ekspert-merkezin-83393631",
-      "applyUrl": "https://jobs.glorri.az/vacancies/pashabank/pashabank-reqemsal-muhendislik-departamentinin-keyfiyyetin-teminati-ekspert-merkezin-83393631/apply?",
+      "url": "https://jobs.glorri.az/vacancies/pashabank/pashabank-keyfiyyetin-teminati-ekspert-merkezinin-mutexessisi-83393631",
+      "applyUrl": "https://jobs.glorri.az/vacancies/pashabank/pashabank-keyfiyyetin-teminati-ekspert-merkezinin-mutexessisi-83393631/apply?",
       "source": "Glorri"
     },
     {
       "externalId": "pashabank:80877315",
-      "title": "Rəqəmsal Mühəndislik departamentinin Keyfiyyətin Təminatı Ekspert Mərkəzinin Baş Mütəxəssisi",
+      "title": "Keyfiyyətin Təminatı Ekspert Mərkəzinin Baş Mütəxəssisi",
       "company": "PASHA Bank",
       "location": "99 Mərkəzi bulvar küçəsi, Bakı 1025, Azərbaycan",
       "summary": "· Veb və mobil tətbiqlər üçün test strategiyasının hazırlanması; manual və avtomatlaşdırılmış testlər arasında optimal balansın müəyyən edilməsi; · Veb (WebdriverIO, Playwright və ya Selenium) və mobil (Appium) avtomatlaşdırma çərçivələrinin dizaynı, optimallaşdırılması və saxlanması; · Məhsul sahibləri, DevOps, front-end, back-end və mobil proqramçılarla işləyərək yeni və mövcud funksionallıq üçün manual və avtomatlaşdırılmış test ssenarilərinin hazırlanmasını təmin etmək; · Veb və mobil tətbiqlər üçün manual test ssenarilərinin hazırlanması, icrası və komanda üzrə koordinasiyası (funksional,",
@@ -2674,13 +2690,13 @@
       "salaryCurrency": null,
       "deadline": "2027 M01 14",
       "postedAt": "2026 M12 15",
-      "url": "https://jobs.glorri.az/vacancies/pashabank/pashabank-reqemsal-muhendislik-departamentinin-keyfiyyetin-teminati-ekspert-merkezin-80877315",
-      "applyUrl": "https://jobs.glorri.az/vacancies/pashabank/pashabank-reqemsal-muhendislik-departamentinin-keyfiyyetin-teminati-ekspert-merkezin-80877315/apply?",
+      "url": "https://jobs.glorri.az/vacancies/pashabank/pashabank-keyfiyyetin-teminati-ekspert-merkezinin-bas-mutexessisi-80877315",
+      "applyUrl": "https://jobs.glorri.az/vacancies/pashabank/pashabank-keyfiyyetin-teminati-ekspert-merkezinin-bas-mutexessisi-80877315/apply?",
       "source": "Glorri"
     },
     {
       "externalId": "pashabank:39830800",
-      "title": "Rəqəmsal Mühəndislik departamentinin Front-end Proqramlaşdırma Funksional sahəsinin Mütəxəssisi",
+      "title": "Front-end Proqramlaşdırma Funksional sahəsinin Mütəxəssisi",
       "company": "PASHA Bank",
       "location": "44 Neftçilər Prospekti, Bakı, Azərbaycan",
       "summary": "· Rəqəmsal məhsulların yaradılması üzrə front-end proqram çərçivələrindən istifadə etməklə keyfiyyətli, dayanıqlı, təhlükəsiz proqram təminatları hazırlamaq; · Qrafik dizayn və texniki icra arasında boşluğu aradan qaldırmaq üçün UI/UX dizaynerlər və back end proqramçılar ilə çalışmaq, hər iki tərəfin işində aktiv iştirak etmək və proqramın necə işlədiyi və görsəndiyini müəyyən etmək; · UX/UI tələblərinə uyğun olaraq istifadəyə rahat, böyüyə bilən, səhvə davamlı proqramlar yaratmaq; · CI/CD prosesində yaxından iştirak etmək, optimallaşdırma üzrə təkliflər irəli sürmək · Dəqiqlik və funksionallı",
@@ -2731,13 +2747,13 @@
       "salaryCurrency": null,
       "deadline": "2027 M01 14",
       "postedAt": "2026 M12 15",
-      "url": "https://jobs.glorri.az/vacancies/pashabank/pashabank-reqemsal-muhendislik-departamentinin-front-end-proqramlasdirma-funksional--39830800",
-      "applyUrl": "https://jobs.glorri.az/vacancies/pashabank/pashabank-reqemsal-muhendislik-departamentinin-front-end-proqramlasdirma-funksional--39830800/apply?",
+      "url": "https://jobs.glorri.az/vacancies/pashabank/pashabank-front-end-proqramlasdirma-funksional-sahesinin-mutexessisi-39830800",
+      "applyUrl": "https://jobs.glorri.az/vacancies/pashabank/pashabank-front-end-proqramlasdirma-funksional-sahesinin-mutexessisi-39830800/apply?",
       "source": "Glorri"
     },
     {
       "externalId": "pashabank:96480350",
-      "title": "Rəqəmsal Mühəndislik departamentinin Back-end Proqramlaşdırma Funksional sahəsinin Kiçik Mütəxəssisi",
+      "title": "Back-end Proqramlaşdırma Funksional sahəsinin Kiçik Mütəxəssisi",
       "company": "PASHA Bank",
       "location": "99 Mərkəzi bulvar küçəsi, Bakı 1025, Azərbaycan",
       "summary": "· Rəqəmsal məhsulların yaradılması üzrə back-end proqram çərçivələrindən istifadə etməklə keyfiyyətli, dayanıqlı, təhlükəsiz proqram təminatları hazırlamaq; · Proqram təminatında baş verəcək hadisələrin qeydiyyatının aparılması, məlumatların daxili və kənar sistemlərə mövcud tələblər əsasında inteqrasiya edilməsi və izlənməsi · Bulud hesablama həlləri üzrə inteqrasiyalar; · Back-end həllərin yaradılması üzrə mövcud prinsip və prosedurları tətbiq edərək ölçülə bilən, dayanıqlı və imtinaya davamlı proqramlar yaratmaq; · Dəqiq və funksional həllər üçün qəbul edilmiş konvensiya və qaydalara uyğun ",
@@ -2784,13 +2800,13 @@
       "salaryCurrency": null,
       "deadline": "2027 M01 14",
       "postedAt": "2026 M12 15",
-      "url": "https://jobs.glorri.az/vacancies/pashabank/pashabank-reqemsal-muhendislik-departamentinin-back-end-proqramlasdirma-funksional-s-96480350",
-      "applyUrl": "https://jobs.glorri.az/vacancies/pashabank/pashabank-reqemsal-muhendislik-departamentinin-back-end-proqramlasdirma-funksional-s-96480350/apply?",
+      "url": "https://jobs.glorri.az/vacancies/pashabank/pashabank-back-end-proqramlasdirma-funksional-sahesinin-kicik-mutexessisi-96480350",
+      "applyUrl": "https://jobs.glorri.az/vacancies/pashabank/pashabank-back-end-proqramlasdirma-funksional-sahesinin-kicik-mutexessisi-96480350/apply?",
       "source": "Glorri"
     },
     {
       "externalId": "pashabank:11449604",
-      "title": "Rəqəmsal Mühəndislik departamentinin Back-end Proqramlaşdırma Funksional sahəsinin Mütəxəssisi",
+      "title": "Back-end Proqramlaşdırma Funksional sahəsinin Mütəxəssisi",
       "company": "PASHA Bank",
       "location": "99 Mərkəzi bulvar küçəsi, Bakı 1025, Azərbaycan",
       "summary": "· Rəqəmsal məhsulların yaradılması üzrə back-end proqram çərçivələrindən istifadə etməklə keyfiyyətli, dayanıqlı, təhlükəsiz proqram təminatları hazırlamaq; · Proqram təminatında baş verəcək hadisələrin qeydiyyatının aparılması, məlumatların daxili və kənar sistemlərə mövcud tələblər əsasında inteqrasiya edilməsi və izlənməsi; · Bulud hesablama həlləri üzrə inteqrasiyalar, CI/CD prosesində yaxından iştirak etmək, optimallaşdırma üzrə təkliflər irəli sürmək; · Back-end həllərin yaradılması üzrə mövcud prinsip və prosedurları tətbiq edərək ölçülə bilən, dayanıqlı və imtinaya davamlı proqramlar y",
@@ -2839,13 +2855,13 @@
       "salaryCurrency": null,
       "deadline": "2027 M01 14",
       "postedAt": "2026 M12 15",
-      "url": "https://jobs.glorri.az/vacancies/pashabank/pashabank-reqemsal-muhendislik-departamentinin-back-end-proqramlasdirma-funksional-s-11449604",
-      "applyUrl": "https://jobs.glorri.az/vacancies/pashabank/pashabank-reqemsal-muhendislik-departamentinin-back-end-proqramlasdirma-funksional-s-11449604/apply?",
+      "url": "https://jobs.glorri.az/vacancies/pashabank/pashabank-back-end-proqramlasdirma-funksional-sahesinin-mutexessisi-11449604",
+      "applyUrl": "https://jobs.glorri.az/vacancies/pashabank/pashabank-back-end-proqramlasdirma-funksional-sahesinin-mutexessisi-11449604/apply?",
       "source": "Glorri"
     },
     {
       "externalId": "pashabank:82806139",
-      "title": "Rəqəmsal Mühəndislik departamentinin Back-end Proqramlaşdırma Funksional sahəsinin Baş Mütəxəssisi",
+      "title": "Back-end Proqramlaşdırma Funksional sahəsinin Baş Mütəxəssisi",
       "company": "PASHA Bank",
       "location": "99 Mərkəzi bulvar küçəsi, Bakı 1025, Azərbaycan",
       "summary": "· Komandada digər back end proqramçıları idarə etmək, qrup rəhbərinin tələbi əsasında onların lazımi bilik və təcrübə əldə etməsi üçün mentorluq etmək; · Rəqəmsal məhsulların yaradılması üzrə back-end proqram çərçivələrindən istifadə etməklə keyfiyyətli, dayanıqlı, təhlükəsiz proqram təminatları hazırlamaq; · Proqram təminatında baş verəcək hadisələrin qeydiyyatının aparılması, məlumatların daxili və kənar sistemlərə mövcud tələblər əsasında inteqrasiya edilməsi və izlənməsi; · Bulud hesablama həlləri üzrə inteqrasiyalar, CI/CD prosesində yaxından iştirak etmək, digər bulud texnologiyalarını i",
@@ -2896,8 +2912,8 @@
       "salaryCurrency": null,
       "deadline": "2027 M01 14",
       "postedAt": "2026 M12 15",
-      "url": "https://jobs.glorri.az/vacancies/pashabank/pashabank-reqemsal-muhendislik-departamentinin-back-end-proqramlasdirma-funksional-s-82806139",
-      "applyUrl": "https://jobs.glorri.az/vacancies/pashabank/pashabank-reqemsal-muhendislik-departamentinin-back-end-proqramlasdirma-funksional-s-82806139/apply?",
+      "url": "https://jobs.glorri.az/vacancies/pashabank/pashabank-back-end-proqramlasdirma-funksional-sahesinin-bas-mutexessisi-82806139",
+      "applyUrl": "https://jobs.glorri.az/vacancies/pashabank/pashabank-back-end-proqramlasdirma-funksional-sahesinin-bas-mutexessisi-82806139/apply?",
       "source": "Glorri"
     },
     {
@@ -3032,7 +3048,7 @@
     },
     {
       "externalId": "pashabank:93861949",
-      "title": "Biznes Analitik (Core System)",
+      "title": "Biznes Analitik",
       "company": "PASHA Bank",
       "location": "Baku, Azərbaycan",
       "summary": "Maraqlı tərəflərlə birgə biznes tələblərini toplamaq və sənədləşdirmək Biznes proseslərini təhlil etmək, təkmilləşdirilə biləcək sahələri müəyyən etmək və təkliflər vermək Biznes ehtiyaclarını funksional və texniki spesifikasiyalara çevirmək Həllərin uğurla təhvil verilməsi üçün proqramçılar, testerlər və layihə menecerləri ilə sıx əməkdaşlıq etmək Mürəkkəb biznes problemləri üçün texniki həllər hazırlamaq və icraya mane olan amilləri aradan qaldırmaq Biznes tələbləri, proses axınları və istifadəçi təlimatları daxil olmaqla sənədləri hazırlamaq və aktual saxlamaq İstifadəçi qəbul testlərini (U",
@@ -3099,13 +3115,13 @@
       "salaryCurrency": null,
       "deadline": "2026 M12 30",
       "postedAt": "2026 M12 14",
-      "url": "https://jobs.glorri.az/vacancies/pashabank/pashabank-biznes-analitik-core-system-93861949",
-      "applyUrl": "https://jobs.glorri.az/vacancies/pashabank/pashabank-biznes-analitik-core-system-93861949/apply?",
+      "url": "https://jobs.glorri.az/vacancies/pashabank/pashabank-biznes-analitik-93861949",
+      "applyUrl": "https://jobs.glorri.az/vacancies/pashabank/pashabank-biznes-analitik-93861949/apply?",
       "source": "Glorri"
     },
     {
       "externalId": "pashabank:55153114",
-      "title": "Baş Biznes Analitik (Core System)",
+      "title": "Baş Biznes Analitik",
       "company": "PASHA Bank",
       "location": "",
       "summary": "Maraqlı tərəflərlə birgə biznes tələblərini toplamaq və sənədləşdirmək Biznes proseslərini təhlil etmək, təkmilləşdirilə biləcək sahələri müəyyən etmək və təkliflər vermək Biznes ehtiyaclarını funksional və texniki spesifikasiyalara çevirmək Həllərin uğurla təhvil verilməsi üçün proqramçılar, testerlər və layihə menecerləri ilə sıx əməkdaşlıq etmək Mürəkkəb biznes problemləri üçün texniki həllər hazırlamaq və icraya mane olan amilləri aradan qaldırmaq Biznes tələbləri, proses axınları və istifadəçi təlimatları daxil olmaqla sənədləri hazırlamaq və aktual saxlamaq İstifadəçi qəbul testlərini (U",
@@ -3176,8 +3192,8 @@
       "salaryCurrency": null,
       "deadline": "2026 M12 30",
       "postedAt": "2026 M12 14",
-      "url": "https://jobs.glorri.az/vacancies/pashabank/pashabank-bas-biznes-analitik-core-system-55153114",
-      "applyUrl": "https://jobs.glorri.az/vacancies/pashabank/pashabank-bas-biznes-analitik-core-system-55153114/apply?",
+      "url": "https://jobs.glorri.az/vacancies/pashabank/pashabank-bas-biznes-analitik-55153114",
+      "applyUrl": "https://jobs.glorri.az/vacancies/pashabank/pashabank-bas-biznes-analitik-55153114/apply?",
       "source": "Glorri"
     },
     {
@@ -3881,44 +3897,6 @@
       "source": "Glorri"
     },
     {
-      "externalId": "pashabank:22518101",
-      "title": "AML və Monitorinq şöbəsinin Əməliyyatların monitorinqi istiqamətinin Mütəxəssisi",
-      "company": "PASHA Bank",
-      "location": "Bakı, Azərbaycan",
-      "summary": "ƏL/TMM sistem təminatlarının qarşılıqlı inteqrasiyasını inkişaf etdirmək; Requlyativ hesabatların icrası; Nəzarət orqanları tərəfindən daxil olmuş sorğuları cavablandırmaq və nəzarət orqanları və Bank arasındakı məlumat mübadiləsini təmin etmək; ƏL/TMM sahəsində siyasət və prosedurlar üçün məzmunu (məs. ƏL/ÖMT/TM siyasəti və prosedurları) hazırlamaq / inkişaf etdirmək; Biznes mərkərzlərindən, MM-dən və digər departamentlərdən daxil olmuş ƏL/TMM ilə əlaqəli sorğuları cavablandırmaq; Bankın müştəri qəbulu və Öz-Müştərini-Tanı prosedurlarında iştirak etmək, yerli və xarici qanunvericiliyə müvafiq",
-      "description": "ƏL/TMM sistem təminatlarının qarşılıqlı inteqrasiyasını inkişaf etdirmək;\nRequlyativ hesabatların icrası;\nNəzarət orqanları tərəfindən daxil olmuş sorğuları cavablandırmaq və nəzarət orqanları və Bank arasındakı məlumat mübadiləsini təmin etmək;\nƏL/TMM sahəsində siyasət və prosedurlar üçün məzmunu (məs. ƏL/ÖMT/TM siyasəti və prosedurları) hazırlamaq / inkişaf etdirmək;\nBiznes mərkərzlərindən, MM-dən və digər departamentlərdən daxil olmuş ƏL/TMM ilə əlaqəli sorğuları cavablandırmaq;\nBankın müştəri qəbulu və Öz-Müştərini-Tanı prosedurlarında iştirak etmək, yerli və xarici qanunvericiliyə müvafiq şəkildə Müştəri Eyniləşdirməsini həyata keçirmək;\nGündəlik əsasda əməliyyatların ƏL/TMM proqram təminatı vasitəsi ilə monitorinq etmək;\nBirbaşa rəhbər tərəfindən verilən digər şifahi və yazılı tapşırıqların icra etmək.",
-      "requirements": [
-        "• Təhsil: İqtisadiyyat sahəsində (və digər uyğun sahədə) ali təhsil (bakalavr);",
-        "• Tələb olunan iş təcrübəsi: minimum 2 il;",
-        "• Lisenziya / Sertifikat: CAMS, CGSS və s. kimi sertifikatların olması arzuolunandır;",
-        "• Xarici dillər: İngilis (səlis) / Rus;",
-        "• Kompüter bilikləri: Microsoft Office;",
-        "• Stressə davamlılıq və kollektivdə işləmək bacarığı."
-      ],
-      "responsibilities": [
-        "ƏL/TMM sistem təminatlarının qarşılıqlı inteqrasiyasını inkişaf etdirmək;",
-        "Nəzarət orqanları tərəfindən daxil olmuş sorğuları cavablandırmaq və nəzarət orqanları və Bank arasındakı məlumat mübadiləsini təmin etmək;",
-        "ƏL/TMM sahəsində siyasət və prosedurlar üçün məzmunu (məs. ƏL/ÖMT/TM siyasəti və prosedurları) hazırlamaq / inkişaf etdirmək;",
-        "Biznes mərkərzlərindən, MM-dən və digər departamentlərdən daxil olmuş ƏL/TMM ilə əlaqəli sorğuları cavablandırmaq;",
-        "Bankın müştəri qəbulu və Öz-Müştərini-Tanı prosedurlarında iştirak etmək, yerli və xarici qanunvericiliyə müvafiq şəkildə Müştəri Eyniləşdirməsini həyata keçirmək;",
-        "Gündəlik əsasda əməliyyatların ƏL/TMM proqram təminatı vasitəsi ilə monitorinq etmək;",
-        "Birbaşa rəhbər tərəfindən verilən digər şifahi və yazılı tapşırıqların icra etmək."
-      ],
-      "benefits": [],
-      "skills": [],
-      "employmentType": "Full-time",
-      "experienceLevel": "Mid-level",
-      "workMode": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "deadline": "2026 M12 26",
-      "postedAt": "2026 M11 26",
-      "url": "https://jobs.glorri.az/vacancies/pashabank/pashabank-aml-ve-monitorinq-sobesinin-emeliyyatlarin-monitorinqi-istiqametinin-mutex-22518101",
-      "applyUrl": "https://jobs.glorri.az/vacancies/pashabank/pashabank-aml-ve-monitorinq-sobesinin-emeliyyatlarin-monitorinqi-istiqametinin-mutex-22518101/apply?",
-      "source": "Glorri"
-    },
-    {
       "externalId": "pashabank:99507468",
       "title": "Hüquqi Məsələlər departamentinin Korporativ İdarəetmə və Hesabatlılıq şöbəsinin Kargüzarlıq, Arxiv və Asistentlər qrupunun Kiçik mütəxəssisi",
       "company": "PASHA Bank",
@@ -4079,7 +4057,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryCurrency": null,
-      "deadline": "2026 M12 20",
+      "deadline": "2027 M01 15",
       "postedAt": "2026 M11 17",
       "url": "https://jobs.glorri.az/vacancies/pashabank/pashabank-reqemsal-deleduzlugun-idareedilmesi-uzre-bas-mutexessis-17230698",
       "applyUrl": "https://jobs.glorri.az/vacancies/pashabank/pashabank-reqemsal-deleduzlugun-idareedilmesi-uzre-bas-mutexessis-17230698/apply?",
@@ -5051,45 +5029,6 @@
       "source": "Glorri"
     },
     {
-      "externalId": "expressbank:3399888",
-      "title": "Onlayn satış və telemarketinq şöbəsi, mütəxəssis / aparıcı mütəxəssis",
-      "company": "Expressbank",
-      "location": "Xocalı prospekti, Bakı, Azərbaycan",
-      "summary": "Onlayn kredit sifarişlərinin qəbul edilməsi; Sifarişlərin bankın daxili prosedur və qaydalarına uyğun təhlil edib, kredit mütəxəssisinə yönləndirilməsi; Potensial müştərilərin müəyyən edilməsi və onlara uyğun təkliflər təqdim etmək üçün müştəri bazasının təhlil edilməsi; Müştərinin kredit şərtlərinə, ödəniş qaydasına və s. dair sualların cavablandırılması; Müştəri ilə satış danışıqlarının aparılması və etirazlarının idarə edilməsi; Müəyyən edilmiş satış hədəflərinə nail olmaq üçün fərdi və komanda üzrə satış planlarının icrası; Mövcud müştərilərlə uzunmüddətli əməkdaşlıq münasibətlərinin qorun",
-      "description": "Onlayn kredit sifarişlərinin qəbul edilməsi;\nSifarişlərin bankın daxili prosedur və qaydalarına uyğun təhlil edib, kredit mütəxəssisinə yönləndirilməsi;\nPotensial müştərilərin müəyyən edilməsi və onlara uyğun təkliflər təqdim etmək üçün müştəri bazasının təhlil edilməsi;\nMüştərinin kredit şərtlərinə, ödəniş qaydasına və s. dair sualların cavablandırılması;\nMüştəri ilə satış danışıqlarının aparılması və etirazlarının idarə edilməsi;\nMüəyyən edilmiş satış hədəflərinə nail olmaq üçün fərdi və komanda üzrə satış planlarının icrası;\nMövcud müştərilərlə uzunmüddətli əməkdaşlıq münasibətlərinin qorunması, keyfiyyətli xidmətin göstərilməsi və əlavə satış imkanlarının dəyərləndirilməsi.",
-      "requirements": [
-        "Ali iqtisadi və ya texniki təhsil;",
-        "Satış və ya müştəri xidməti sahəsində təcrübə;",
-        "Bank məhsulları və müştəri münasibətlərinin idarə edilməsi üzrə biliklər;",
-        "Mükəmməl ünsiyyət bacarığı;",
-        "Nəticəyönümlülük və hədəflərə nail olmaq bacarığı;",
-        "Stressədavamlılıq;",
-        "Azərbaycan dili səlis, rus və ingilis dili biliyi arzuolunandır."
-      ],
-      "responsibilities": [
-        "Onlayn kredit sifarişlərinin qəbul edilməsi;",
-        "Sifarişlərin bankın daxili prosedur və qaydalarına uyğun təhlil edib, kredit mütəxəssisinə yönləndirilməsi;",
-        "Potensial müştərilərin müəyyən edilməsi və onlara uyğun təkliflər təqdim etmək üçün müştəri bazasının təhlil edilməsi;",
-        "Müştərinin kredit şərtlərinə, ödəniş qaydasına və s. dair sualların cavablandırılması;",
-        "Müştəri ilə satış danışıqlarının aparılması və etirazlarının idarə edilməsi;",
-        "Müəyyən edilmiş satış hədəflərinə nail olmaq üçün fərdi və komanda üzrə satış planlarının icrası;",
-        "Mövcud müştərilərlə uzunmüddətli əməkdaşlıq münasibətlərinin qorunması, keyfiyyətli xidmətin göstərilməsi və əlavə satış imkanlarının dəyərləndirilməsi."
-      ],
-      "benefits": [],
-      "skills": [],
-      "employmentType": "Full-time",
-      "experienceLevel": "Junior",
-      "workMode": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "deadline": "2026 M12 31",
-      "postedAt": "2026 M12 1",
-      "url": "https://jobs.glorri.az/vacancies/expressbank/expressbank-onlayn-satis-ve-telemarketinq-sobesi-mutexessis-aparici-mutexessis-3399888",
-      "applyUrl": "https://jobs.glorri.az/vacancies/expressbank/expressbank-onlayn-satis-ve-telemarketinq-sobesi-mutexessis-aparici-mutexessis-3399888/apply?",
-      "source": "Glorri"
-    },
-    {
       "externalId": "expressbank:90763357",
       "title": "Korporativ müştərilərə xidmət / mütəxəssis/aparıcı mütəxəssis",
       "company": "Expressbank",
@@ -5125,6 +5064,43 @@
       "postedAt": "2026 M12 1",
       "url": "https://jobs.glorri.az/vacancies/expressbank/expressbank-korporativ-musterilere-xidmet-mutexessisaparici-mutexessis-90763357",
       "applyUrl": "https://jobs.glorri.az/vacancies/expressbank/expressbank-korporativ-musterilere-xidmet-mutexessisaparici-mutexessis-90763357/apply?",
+      "source": "Glorri"
+    },
+    {
+      "externalId": "expressbank:23379667",
+      "title": "Daxili audit departamenti, Qanunvericiliyin tətbiqinə və risklərin idarə olunmasına nəzarət şöbəsi, mütəxəssis",
+      "company": "Expressbank",
+      "location": "9VMC+6JM, Xocalı prospekti, Bakı, Azərbaycan",
+      "summary": "Aparılmış yoxlamaların nəticələrinə dair Audit Komitəsinə təqdim ediləcək hesabatların hazırlanması; Yoxlamalar zamanı müəyyən edilmiş nöqsanların aradan qaldırılması məqsədilə hazırlanmış Tədbirlər Planının icrasına nəzarətin həyata keçirilməsi; Hesabatlarla əlaqədar sənədləşmə və müvafiq sənədlərin tərtibi işlərinin aparılması.",
+      "description": "Aparılmış yoxlamaların nəticələrinə dair Audit Komitəsinə təqdim ediləcək hesabatların hazırlanması;\nYoxlamalar zamanı müəyyən edilmiş nöqsanların aradan qaldırılması məqsədilə hazırlanmış Tədbirlər Planının icrasına nəzarətin həyata keçirilməsi;\nHesabatlarla əlaqədar sənədləşmə və müvafiq sənədlərin tərtibi işlərinin aparılması.",
+      "requirements": [
+        "Ali iqtisadi təhsil;",
+        "Bank sektorunda minimum 1 il iş təcrübəsi;",
+        "Microsoft Excel proqramından yüksək səviyyədə istifadə bacarığı;",
+        "Azərbaycan dilini mükəmməl səviyyədə bilmək (şifahi və yazılı);",
+        "Hesabatların hazırlanması zamanı məlumatların strukturlaşdırılmış şəkildə ifadə edilməsi bacarığı;",
+        "Yüksək kommunikasiya bacarıqları;",
+        "Kargüzarlıq işinin aparılması bacarığı."
+      ],
+      "responsibilities": [
+        "Aparılmış yoxlamaların nəticələrinə dair Audit Komitəsinə təqdim ediləcək hesabatların hazırlanması;",
+        "Yoxlamalar zamanı müəyyən edilmiş nöqsanların aradan qaldırılması məqsədilə hazırlanmış Tədbirlər Planının icrasına nəzarətin həyata keçirilməsi;",
+        "Hesabatlarla əlaqədar sənədləşmə və müvafiq sənədlərin tərtibi işlərinin aparılması."
+      ],
+      "benefits": [],
+      "skills": [
+        "Excel"
+      ],
+      "employmentType": "Full-time",
+      "experienceLevel": "Junior",
+      "workMode": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "deadline": "2026 M12 30",
+      "postedAt": "2026 M11 30",
+      "url": "https://jobs.glorri.az/vacancies/expressbank/expressbank-ca3bc4aa-2a23-4349-b91a-0e118d7ac1dc-23379667",
+      "applyUrl": "https://jobs.glorri.az/vacancies/expressbank/expressbank-ca3bc4aa-2a23-4349-b91a-0e118d7ac1dc-23379667/apply?",
       "source": "Glorri"
     },
     {
@@ -5469,44 +5445,6 @@
       "source": "Glorri"
     },
     {
-      "externalId": "expressbank:8615876",
-      "title": "Mikro kreditlər üzrə mütəxəssis/aparıcı mütəxəssis/böyük mütəxəssis (Lənkəran filialı üzrə)",
-      "company": "Expressbank",
-      "location": "Lənkəran, Azərbaycan",
-      "summary": "Kredit bazarının təhlil edilməsi və sahibkarlıq fəaliyyəti ilə məşğul olan fiziki və hüquqi şəxslərin cəlb olunması; Mikro kreditlər üzrə sifarişlərin qəbul edilməsi, kreditlərin bankın daxili prosedur və qaydalarına uyğun verilməsi və sənədləşdirilməsi üçün sənədlərin toplanması; Mikro kreditlərin təhlil edilməsi, maliyyə hesabatlarının hazırlanması, girovun qiymətləndirilməsi məqsədilə ilkin monitorinqin keçirilməsi; Kredit memorandumunun tərtib olunması və digər sənədlərlə birgə kredit komitəsinin müzakirəsinə çıxarılması üçün Qrup rəhbərinə və ya Koordinatora təqdim olunması; Kredit verilm",
-      "description": "Kredit bazarının təhlil edilməsi və sahibkarlıq fəaliyyəti ilə məşğul olan fiziki və hüquqi şəxslərin cəlb olunması;\nMikro kreditlər üzrə sifarişlərin qəbul edilməsi, kreditlərin bankın daxili prosedur və qaydalarına uyğun verilməsi və sənədləşdirilməsi üçün sənədlərin toplanması;\nMikro kreditlərin təhlil edilməsi, maliyyə hesabatlarının hazırlanması, girovun qiymətləndirilməsi məqsədilə ilkin monitorinqin keçirilməsi;\nKredit memorandumunun tərtib olunması və digər sənədlərlə birgə kredit komitəsinin müzakirəsinə çıxarılması üçün Qrup rəhbərinə və ya Koordinatora təqdim olunması;\nKredit verilməsinə müsbət rəy alındıqda kredit məlumatlarını ABİS-ə daxil edilməsi üçün müvafiq əməkdaşa təqdim olunması;\nKredit müqaviləsi və ödəniş cədvəli üzrə borcların vaxtında ödənilməsini təmin olunması;\nMüqavilə şərtlərini pozmuş müştərilərlə daimi işin aparılması və borcların ödənilməsi istiqamətində tədbirlərin görülməsi.",
-      "requirements": [
-        "Ali təhsil;",
-        "Müvafiq sahə üzrə iş təcrübəsi;",
-        "Təhliletmə qabiliyyəti və ünsiyyətqurma bacarığı;",
-        "Microsoft Office proqramlarını istifadəçi səviyyəsində bilmək;",
-        "Azərbaycan dilində sərbəst danışıq qabiliyyəti;",
-        "Ünsiyyətqurma və komandada işləmək bacarığı."
-      ],
-      "responsibilities": [
-        "Kredit bazarının təhlil edilməsi və sahibkarlıq fəaliyyəti ilə məşğul olan fiziki və hüquqi şəxslərin cəlb olunması;",
-        "Mikro kreditlər üzrə sifarişlərin qəbul edilməsi, kreditlərin bankın daxili prosedur və qaydalarına uyğun verilməsi və sənədləşdirilməsi üçün sənədlərin toplanması;",
-        "Mikro kreditlərin təhlil edilməsi, maliyyə hesabatlarının hazırlanması, girovun qiymətləndirilməsi məqsədilə ilkin monitorinqin keçirilməsi;",
-        "Kredit memorandumunun tərtib olunması və digər sənədlərlə birgə kredit komitəsinin müzakirəsinə çıxarılması üçün Qrup rəhbərinə və ya Koordinatora təqdim olunması;",
-        "Kredit verilməsinə müsbət rəy alındıqda kredit məlumatlarını ABİS-ə daxil edilməsi üçün müvafiq əməkdaşa təqdim olunması;",
-        "Kredit müqaviləsi və ödəniş cədvəli üzrə borcların vaxtında ödənilməsini təmin olunması;",
-        "Müqavilə şərtlərini pozmuş müştərilərlə daimi işin aparılması və borcların ödənilməsi istiqamətində tədbirlərin görülməsi."
-      ],
-      "benefits": [],
-      "skills": [],
-      "employmentType": "Full-time",
-      "experienceLevel": "Junior",
-      "workMode": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "deadline": "2026 M12 23",
-      "postedAt": "2026 M11 23",
-      "url": "https://jobs.glorri.az/vacancies/expressbank/expressbank-mikro-kreditler-uzre-mutexessisaparici-mutexessisboyuk-mutexessis-lenker-8615876",
-      "applyUrl": "https://jobs.glorri.az/vacancies/expressbank/expressbank-mikro-kreditler-uzre-mutexessisaparici-mutexessisboyuk-mutexessis-lenker-8615876/apply?",
-      "source": "Glorri"
-    },
-    {
       "externalId": "expressbank:37715199",
       "title": "Mikro kreditlər üzrə mütəxəssis/aparıcı mütəxəssis/böyük mütəxəssis (Şirvan filialı üzrə)",
       "company": "Expressbank",
@@ -5545,83 +5483,6 @@
       "source": "Glorri"
     },
     {
-      "externalId": "expressbank:75377732",
-      "title": "Risklərin idarə edilməsi departamenti, Əməliyyat risklərinin təhlili şöbəsi, mütəxəssis/aparıcı mütəxəssis",
-      "company": "Expressbank",
-      "location": "",
-      "summary": "Risklərin idarə edilməsi və nəzarət proseslərinə koordinasiya və kommunikasiyanın təşkilinə dəstək verilməsi; İnsidentlərin idarə edilməsi prosesində müvafiq struktur bölmələrdən məlumat və sənədlərin toplanması, analitik təhlil və səbəblərinin araşdırılması; Risklərin müəyyənləşdirilməsi, qeydiyyatının aparılması, qiymətləndirilməsi və minimallaşdırılmasının həyata keçirilməsi; Yaradılan yeni məhsul, biznes proses, layihələrin risk əsaslı təhlilində, qiymətləndirilməsində iştirak; Bankda tərtib edilən yeni normativ sənədlərə, həmçinin mövcud normativ sənədlərə edilən dəyişikliklərə riskin müə",
-      "description": "Risklərin idarə edilməsi və nəzarət proseslərinə koordinasiya və kommunikasiyanın təşkilinə dəstək verilməsi;\nİnsidentlərin idarə edilməsi prosesində müvafiq struktur bölmələrdən məlumat və sənədlərin toplanması, analitik təhlil və səbəblərinin araşdırılması;\nRisklərin müəyyənləşdirilməsi, qeydiyyatının aparılması, qiymətləndirilməsi və minimallaşdırılmasının həyata keçirilməsi;\nYaradılan yeni məhsul, biznes proses, layihələrin risk əsaslı təhlilində, qiymətləndirilməsində iştirak;\nBankda tərtib edilən yeni normativ sənədlərə, həmçinin mövcud normativ sənədlərə edilən dəyişikliklərə riskin müəyyən olunması və qarşısının alınmasına dair rəy verilməsi prosesində iştirak;\nRiskə nəzarət və özünü qiymətləndirmə (RCSA) alətindən istifadə;\nBankın struktur bölmələrinin işçilərinin risk mədəniyyətinin formalaşdırılması məqsədi ilə əməliyyat risklərinin idarə edilməsi üzrə bankdaxili təlimlərin və təqdimatların keçirilməsində iştirak;\nƏməliyyat risklərinin idarə edilməsi prosesində risk indikatorlarına dair məlumatların toplanması, təhlillərin həyata keçirilməsi və lazımi hesabatların tərtib olunması üzrə təkliflər verməklə hesabatlığın aparılması.",
-      "requirements": [
-        "Ali təhsil (İqtisadi, maliyyə və ya riyazi sahə üzrə ixtisas);",
-        "Analoji sahə üzrə 1 il iş təcrübəsi;",
-        "Azərbaycan dili səlis, rus və ingilis dili arzuolunandır;",
-        "MS Ofis proqramları ilə işləmə bacarığı (SQL bilikləri arzuolunandır);",
-        "Bank qanunvericiliyi, banklarda risklərin idarə olunması haqqında qaydalar, AR MB-nin digər normativ aktları üzrə biliklər;",
-        "Risklərin idarə edilməsinə dair beynəlxalq sertifikatların olması arzuolunandır;",
-        "Analitik düşünmə və çevik qərarvermə qabiliyyəti;",
-        "Məsuliyyətlilik və dəqiqlik;",
-        "Kommunikasiya bacarıqları."
-      ],
-      "responsibilities": [
-        "Risklərin idarə edilməsi və nəzarət proseslərinə koordinasiya və kommunikasiyanın təşkilinə dəstək verilməsi;",
-        "İnsidentlərin idarə edilməsi prosesində müvafiq struktur bölmələrdən məlumat və sənədlərin toplanması, analitik təhlil və səbəblərinin araşdırılması;",
-        "Risklərin müəyyənləşdirilməsi, qeydiyyatının aparılması, qiymətləndirilməsi və minimallaşdırılmasının həyata keçirilməsi;",
-        "Yaradılan yeni məhsul, biznes proses, layihələrin risk əsaslı təhlilində, qiymətləndirilməsində iştirak;",
-        "Bankda tərtib edilən yeni normativ sənədlərə, həmçinin mövcud normativ sənədlərə edilən dəyişikliklərə riskin müəyyən olunması və qarşısının alınmasına dair rəy verilməsi prosesində iştirak;",
-        "Riskə nəzarət və özünü qiymətləndirmə (RCSA) alətindən istifadə;",
-        "Bankın struktur bölmələrinin işçilərinin risk mədəniyyətinin formalaşdırılması məqsədi ilə əməliyyat risklərinin idarə edilməsi üzrə bankdaxili təlimlərin və təqdimatların keçirilməsində iştirak;",
-        "Əməliyyat risklərinin idarə edilməsi prosesində risk indikatorlarına dair məlumatların toplanması, təhlillərin həyata keçirilməsi və lazımi hesabatların tərtib olunması üzrə təkliflər verməklə hesabatlığın aparılması."
-      ],
-      "benefits": [],
-      "skills": [
-        "SQL"
-      ],
-      "employmentType": "Full-time",
-      "experienceLevel": "Junior",
-      "workMode": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "deadline": "2026 M12 16",
-      "postedAt": "2026 M11 16",
-      "url": "https://jobs.glorri.az/vacancies/expressbank/expressbank-risklerin-idare-edilmesi-departamenti-emeliyyat-risklerinin-tehlili-sobe-75377732",
-      "applyUrl": "https://jobs.glorri.az/vacancies/expressbank/expressbank-risklerin-idare-edilmesi-departamenti-emeliyyat-risklerinin-tehlili-sobe-75377732/apply?",
-      "source": "Glorri"
-    },
-    {
-      "externalId": "expressbank:55824535",
-      "title": "Texniki və fiziki təhlükəsizlik şöbəsi/Operator",
-      "company": "Expressbank",
-      "location": "Baki şəh., Y.V. Çəmənzəminli küç., 134C Baku, Bakı 1052, Azərbaycan",
-      "summary": "Bankın İnzibati binalarının texniki mühafizə (siqnalizasiya, videomüşahidə, giriş nəzarəti və s) sistemlərinin işinə nəzarət edilməsi; Obyektdaxili buraxılış rejiminin tələblərinin və buraxılış qaydalarının düzgün yerinə yetirilməsinə nəzarət; Texniki və fiziki təhlükəsizliyin təmin olunmasına dair yoxlamalarda iştirak; Bankın təşkil etdiyi tədbirlərin texniki və fiziki təhlükəsizliyinin təmin edilməsində iştirak;",
-      "description": "Bankın İnzibati binalarının texniki mühafizə (siqnalizasiya, videomüşahidə, giriş nəzarəti və s) sistemlərinin işinə nəzarət edilməsi;\nObyektdaxili buraxılış rejiminin tələblərinin və buraxılış qaydalarının düzgün yerinə yetirilməsinə nəzarət;\nTexniki və fiziki təhlükəsizliyin təmin olunmasına dair yoxlamalarda iştirak;\nBankın təşkil etdiyi tədbirlərin texniki və fiziki təhlükəsizliyinin təmin edilməsində iştirak;",
-      "requirements": [
-        "Təhsil: orta vəya ali;",
-        "Minimal kompyuter bilikləri;",
-        "Bu səhədə minimum 2 il iş təcrübəsi;",
-        "Sürücülük vəsiqəsindən istifadə : minimum 5 il."
-      ],
-      "responsibilities": [
-        "Bankın İnzibati binalarının texniki mühafizə (siqnalizasiya, videomüşahidə, giriş nəzarəti və s) sistemlərinin işinə nəzarət edilməsi;",
-        "Obyektdaxili buraxılış rejiminin tələblərinin və buraxılış qaydalarının düzgün yerinə yetirilməsinə nəzarət;",
-        "Texniki və fiziki təhlükəsizliyin təmin olunmasına dair yoxlamalarda iştirak;",
-        "Bankın təşkil etdiyi tədbirlərin texniki və fiziki təhlükəsizliyinin təmin edilməsində iştirak;"
-      ],
-      "benefits": [],
-      "skills": [],
-      "employmentType": "Full-time",
-      "experienceLevel": "Mid-level",
-      "workMode": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "deadline": "2026 M12 16",
-      "postedAt": "2026 M11 16",
-      "url": "https://jobs.glorri.az/vacancies/expressbank/expressbank-texniki-ve-fiziki-tehlukesizlik-sobesioperator-55824535",
-      "applyUrl": "https://jobs.glorri.az/vacancies/expressbank/expressbank-texniki-ve-fiziki-tehlukesizlik-sobesioperator-55824535/apply?",
-      "source": "Glorri"
-    },
-    {
       "externalId": "expressbank:11650869",
       "title": "Risklərin idarə edilməsi departamenti/Biznes Kreditlərinin Anderraytinqi şöbəsinin mütəxəssisi",
       "company": "Expressbank",
@@ -5654,6 +5515,60 @@
       "postedAt": "2026 M11 2",
       "url": "https://jobs.glorri.az/vacancies/expressbank/expressbank-risklerin-idare-edilmesi-departamentibiznes-kreditlerinin-anderraytinqi--11650869",
       "applyUrl": "https://jobs.glorri.az/vacancies/expressbank/expressbank-risklerin-idare-edilmesi-departamentibiznes-kreditlerinin-anderraytinqi--11650869/apply?",
+      "source": "Glorri"
+    },
+    {
+      "externalId": "rabitabank:26561576",
+      "title": "Risklərin İdarə Edilməsi Departamentinin Kredit və bazar riskləri şöbəsi üzrə baş mütəxəssis / ekspert / menecer",
+      "company": "Rabitabank",
+      "location": "71 Fizuli, Bakı, Azərbaycan",
+      "summary": "Kredit, bazar, likvidlik, faiz dərəcəsi və kapital risklərinin qiymətləndirilməsi, monitorinqi və idarə edilməsi üzrə təkliflərin hazırlanması; Kredit portfeli üzrə xüsüsi analitik təhlilərin aparılması; Kredit portfelinin keyfiyyətinin və dinamikasının təhlili, risk tendensiyalarının müəyyən edilməsi və müvafiq tövsiyələrin verilməsi; IFRS 9 standartı üzrə risk modellərinin (PD, LGD, EAD) hazırlanması, təkmilləşdirilməsi və nəticələrinin qiymətləndirilməsi; Risk iştahası göstəricilərinin və risk limitlərinin müəyyən edilməsi, kalibrasiyası və monitorinqi; Maliyyə riskləri üzrə stress-testləri",
+      "description": "Kredit, bazar, likvidlik, faiz dərəcəsi və kapital risklərinin qiymətləndirilməsi, monitorinqi və idarə edilməsi üzrə təkliflərin hazırlanması;\nKredit portfeli üzrə xüsüsi analitik təhlilərin aparılması;\nKredit portfelinin keyfiyyətinin və dinamikasının təhlili, risk tendensiyalarının müəyyən edilməsi və müvafiq tövsiyələrin verilməsi;\nIFRS 9 standartı üzrə risk modellərinin (PD, LGD, EAD) hazırlanması, təkmilləşdirilməsi və nəticələrinin qiymətləndirilməsi;\nRisk iştahası göstəricilərinin və risk limitlərinin müəyyən edilməsi, kalibrasiyası və monitorinqi;\nMaliyyə riskləri üzrə stress-testlərin, ssenari və həssaslıq təhlillərinin həyata keçirilməsi;\nKapital adekvatlığı, likvidlik, faiz dərəcəsi (IRRBB) və valyuta riskləri üzrə göstəricilərin təhlili və proqnozlaşdırılması;\nRisk modellərinin və erkən xəbərdarlıq sistemlərinin hazırlanması, tətbiqi və effektivliyinin qiymətləndirilməsi;\nRisklərin idarə edilməsi üzrə daxili qaydaların, prosedurların və metodologiyaların hazırlanması və təkmilləşdirilməsi;\nRisk hesabatlarının avtomatlaşdırılması, analitik və dinamik dashboardların hazırlanması;\nBankın rəhbərliyi, aidiyyəti komitələr və tənzimləyici orqan üçün hesabatların və analitik təqdimatların hazırlanması;\nVəzifə səviyyəsinə uyğun olaraq şöbə daxilində işlərin koordinasiyası, hesabat və təhlillərin keyfiyyətinə nəzarət edilməsi.",
+      "requirements": [
+        "Ali təhsil (maliyyə, iqtisadiyyat, risk menecmenti, riyaziyyat, statistika, data analitikası və ya digər əlaqəli sahələr üzrə);",
+        "Bank və ya maliyyə sektorunda risklərin idarə edilməsi üzrə minimum 3 il",
+        "Kredit, bazar, likvidlik, faiz dərəcəsi və kapital risklərinin idarə edilməsi üzrə nəzəri və praktiki biliklər;",
+        "Mərkəzi Bankın normativ tələbləri, IFRS 9 standartı və Basel prinsipləri üzrə biliklər;",
+        "Maliyyə bazarları, bank məhsulları və maliyyə alətləri üzrə biliklər;",
+        "Riyazi, statistik və ekonometrik biliklər, risk modelləşdirilməsi və maliyyə təhlili bacarığı;",
+        "MS Excel və SQL üzrə yüksək səviyyədə biliklər, Python, MicroStrategy və Power BI biliklərinin olması üstünlükdür;",
+        "İngilis və rus dili biliklərinin olması üstünlükdür;",
+        "FRM, CFA, PRM və ACCA kimi beynəlxalq peşəkar sertifikatların olması üstünlükdür;",
+        "Liderlik, təşkilatçılıq və komandanın işini koordinasiya etmək bacarığı;",
+        "Analitik və strateji düşüncə, müstəqil qərarvermə, problemlərin həlli və effektiv kommunikasiya bacarığı."
+      ],
+      "responsibilities": [
+        "Kredit, bazar, likvidlik, faiz dərəcəsi və kapital risklərinin qiymətləndirilməsi, monitorinqi və idarə edilməsi üzrə təkliflərin hazırlanması;",
+        "Kredit portfeli üzrə xüsüsi analitik təhlilərin aparılması;",
+        "Kredit portfelinin keyfiyyətinin və dinamikasının təhlili, risk tendensiyalarının müəyyən edilməsi və müvafiq tövsiyələrin verilməsi;",
+        "IFRS 9 standartı üzrə risk modellərinin (PD, LGD, EAD) hazırlanması, təkmilləşdirilməsi və nəticələrinin qiymətləndirilməsi;",
+        "Risk iştahası göstəricilərinin və risk limitlərinin müəyyən edilməsi, kalibrasiyası və monitorinqi;",
+        "Maliyyə riskləri üzrə stress-testlərin, ssenari və həssaslıq təhlillərinin həyata keçirilməsi;",
+        "Kapital adekvatlığı, likvidlik, faiz dərəcəsi (IRRBB) və valyuta riskləri üzrə göstəricilərin təhlili və proqnozlaşdırılması;",
+        "Risk modellərinin və erkən xəbərdarlıq sistemlərinin hazırlanması, tətbiqi və effektivliyinin qiymətləndirilməsi;",
+        "Risklərin idarə edilməsi üzrə daxili qaydaların, prosedurların və metodologiyaların hazırlanması və təkmilləşdirilməsi;",
+        "Risk hesabatlarının avtomatlaşdırılması, analitik və dinamik dashboardların hazırlanması;",
+        "Bankın rəhbərliyi, aidiyyəti komitələr və tənzimləyici orqan üçün hesabatların və analitik təqdimatların hazırlanması;",
+        "Vəzifə səviyyəsinə uyğun olaraq şöbə daxilində işlərin koordinasiyası, hesabat və təhlillərin keyfiyyətinə nəzarət edilməsi."
+      ],
+      "benefits": [],
+      "skills": [
+        "Python",
+        "SQL",
+        "Excel",
+        "Power BI",
+        "IRR"
+      ],
+      "employmentType": "Full-time",
+      "experienceLevel": "Senior",
+      "workMode": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "deadline": "2027 M01 15",
+      "postedAt": "2026 M12 16",
+      "url": "https://jobs.glorri.az/vacancies/rabitabank/rabitabank-risklerin-idare-edilmesi-departamentinin-kredit-ve-bazar-riskleri-sobesi--26561576",
+      "applyUrl": "https://jobs.glorri.az/vacancies/rabitabank/rabitabank-risklerin-idare-edilmesi-departamentinin-kredit-ve-bazar-riskleri-sobesi--26561576/apply?",
       "source": "Glorri"
     },
     {
@@ -6549,7 +6464,7 @@
       "company": "Rabitabank",
       "location": "",
       "summary": "Vakansiyalar Şirkətlər Kateqoriyalar Ana səhifə / Şirkətlər / \"Rabitəbank\" Açıq Səhmdar Cəmiyyəti / Əməliyyat Risklərinin İdarə edilməsi Şöbəsinə Mütəxəssis/Aparıcı/Baş mütəxəssis Əməliyyat Risklərinin İdarə edilməsi Şöbəsinə Mütəxəssis/Aparıcı/Baş mütəxəssis \"Rabitəbank\" Açıq Səhmdar Cəmiyyəti Fizuli 71 Tam ştat 18-11-2026 6.3K Müraciət et Təsvir Vəzifə öhdəlikləri: Risklərin idarə edilməsi üzrə Bankın daxili qaydalarının hazırlanmasında və təkmilləşdirilməsində iştirak; Əməliyyat risklərinin idarə edilməsi prosesində lazımi hesabatlıqların tərtib edilməsi, əsas risk indikatorlarına dair məlu",
-      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\n\"Rabitəbank\" Açıq Səhmdar Cəmiyyəti\n/\nƏməliyyat Risklərinin İdarə edilməsi Şöbəsinə Mütəxəssis/Aparıcı/Baş mütəxəssis\nƏməliyyat Risklərinin İdarə edilməsi Şöbəsinə Mütəxəssis/Aparıcı/Baş mütəxəssis\n\"Rabitəbank\" Açıq Səhmdar Cəmiyyəti\nFizuli 71\nTam ştat\n18-11-2026\n6.3K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nRisklərin idarə edilməsi üzrə Bankın daxili qaydalarının hazırlanmasında və təkmilləşdirilməsində iştirak;\nƏməliyyat risklərinin idarə edilməsi prosesində lazımi hesabatlıqların tərtib edilməsi, əsas risk indikatorlarına dair məlumatların toplanması və analizlərin həyata keçirilməsi;\nƏməliyyat risklərinin azaldılması və aradan qaldırılması üçün qabaqlayıcı tədbirlər planı, əməliyyatlar üzrə limitlər hazırlamaq və tövsiyyələr vermək;\nBank risk iştahasını ifadə edən və təyin edilmiş riskləri qiymətləndirən əmsallara nəzarəti təmin etmək;\nBankın baş ofisi və filiallarında həyata keçirilən biznes proseslərin qiymətləndirilməsi, risklərin optimallaşdırılması məqsədi ilə monitorinqlərin aparılması, nəticələrinin sənədləşdirilməsi və təkliflərin verilməsində iştirak;\nBankda risk mədəniyyətinin yüksəldilməsi istiqamətində iştirak;\nBankın struktur bölmələrindən insidentlər barədə məlumatların toplanması və səbəblərinin araşdırılmasının təmin edilməsi;\nYeni məhsul və xidmətlərin risk qiymətləndirilməsində iştirak;\nİlkin Sorğular və üzbəüz görüşlər keçirtmək;\nBirbaşa özünün habelə strukturun fəaliyyətinə aid olan digər vəzifələri həyata keçirmək;\nTələblər\nAli təhsil (Risk menecment,maliyyə,iqtisadiyyat və s. oxşar sahələr);\nXarici dil bilikləri üstünlük sayılır (İngilis dili və Rus dili);\nMS Office proqramları ilə işləmək bacarığı;\nTəqdimatların formalaşmasında, iri həcmli məlumatın yığımında, təhlilində işləmə bacarığı;\nAnalitik təfəkkür və yüksək təhliletmə qabiliyyəti;\nYüksək kommunikasiya və təqdim etmə bacarığı.\nVakansiya haqqında\nSon tarix\n2026 M12 18\nPaylaşılıb\n2026 M11 18\nVakansiya növü\nTam ştat\nKateqoriya\nMaliyyə, Biznes və idarəetmə\nOxşar vakansiyalar\nBütün vakansiyalar\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n4.9K\nMüraciət et\nПеший специалист/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n11-12-2026\n1K\nMüraciət et\nY\nSatış üzrə mütəxəssis\nPro\nYunik Furniture MMC ● Bakı, Azərbaycan\n18-11-2026\n5.3K\nMüraciət et\nŞamaxı, Ağsu və Kürdəmir filialları üzrə Lombard kreditləri Aparıcı/Baş mütəxəssis\n\"Rabitəbank\" Açıq Səhmdar Cəmiyyəti ● Bakı, Azərbaycan\nBu gün\n2.3K\nMüraciət et\nQuba, Qusar və Xaçmaz filialları üzrə Lombard kreditləri Aparıcı/Baş mütəxəssis\n\"Rabitəbank\" Açıq Səhmdar Cəmiyyəti ● Bakı, Azərbaycan\nBu gün\n3.4K\nMüraciət et\nHiring with",
+      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\n\"Rabitəbank\" Açıq Səhmdar Cəmiyyəti\n/\nƏməliyyat Risklərinin İdarə edilməsi Şöbəsinə Mütəxəssis/Aparıcı/Baş mütəxəssis\nƏməliyyat Risklərinin İdarə edilməsi Şöbəsinə Mütəxəssis/Aparıcı/Baş mütəxəssis\n\"Rabitəbank\" Açıq Səhmdar Cəmiyyəti\nFizuli 71\nTam ştat\n18-11-2026\n6.3K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nRisklərin idarə edilməsi üzrə Bankın daxili qaydalarının hazırlanmasında və təkmilləşdirilməsində iştirak;\nƏməliyyat risklərinin idarə edilməsi prosesində lazımi hesabatlıqların tərtib edilməsi, əsas risk indikatorlarına dair məlumatların toplanması və analizlərin həyata keçirilməsi;\nƏməliyyat risklərinin azaldılması və aradan qaldırılması üçün qabaqlayıcı tədbirlər planı, əməliyyatlar üzrə limitlər hazırlamaq və tövsiyyələr vermək;\nBank risk iştahasını ifadə edən və təyin edilmiş riskləri qiymətləndirən əmsallara nəzarəti təmin etmək;\nBankın baş ofisi və filiallarında həyata keçirilən biznes proseslərin qiymətləndirilməsi, risklərin optimallaşdırılması məqsədi ilə monitorinqlərin aparılması, nəticələrinin sənədləşdirilməsi və təkliflərin verilməsində iştirak;\nBankda risk mədəniyyətinin yüksəldilməsi istiqamətində iştirak;\nBankın struktur bölmələrindən insidentlər barədə məlumatların toplanması və səbəblərinin araşdırılmasının təmin edilməsi;\nYeni məhsul və xidmətlərin risk qiymətləndirilməsində iştirak;\nİlkin Sorğular və üzbəüz görüşlər keçirtmək;\nBirbaşa özünün habelə strukturun fəaliyyətinə aid olan digər vəzifələri həyata keçirmək;\nTələblər\nAli təhsil (Risk menecment,maliyyə,iqtisadiyyat və s. oxşar sahələr);\nXarici dil bilikləri üstünlük sayılır (İngilis dili və Rus dili);\nMS Office proqramları ilə işləmək bacarığı;\nTəqdimatların formalaşmasında, iri həcmli məlumatın yığımında, təhlilində işləmə bacarığı;\nAnalitik təfəkkür və yüksək təhliletmə qabiliyyəti;\nYüksək kommunikasiya və təqdim etmə bacarığı.\nVakansiya haqqında\nSon tarix\n2026 M12 18\nPaylaşılıb\n2026 M11 18\nVakansiya növü\nTam ştat\nKateqoriya\nMaliyyə, Biznes və idarəetmə\nOxşar vakansiyalar\nBütün vakansiyalar\nПеший специалист/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n11-12-2026\n1.1K\nMüraciət et\nAnbar xidmət işçisi\nPro\nBarkod Electronics ● Bakı, Azərbaycan\n02-12-2026\n9.6K\nMüraciət et\nY\nSatış üzrə mütəxəssis\nPro\nYunik Furniture MMC ● Bakı, Azərbaycan\n18-11-2026\n5.4K\nMüraciət et\nRisklərin İdarə Edilməsi Departamentinin Kredit və bazar riskləri şöbəsi üzrə baş mütəxəssis / ekspert / menecer\n\"Rabitəbank\" Açıq Səhmdar Cəmiyyəti ● Bakı, Azərbaycan\nBu gün\n541\nMüraciət et\nŞəki filialı üzrə Xəzinədar\n\"Rabitəbank\" Açıq Səhmdar Cəmiyyəti ● Şəki, zərbaycan\nBu gün\n254\nMüraciət et\nHiring with",
       "requirements": [
         "Ali təhsil (Risk menecment,maliyyə,iqtisadiyyat və s. oxşar sahələr);",
         "Xarici dil bilikləri üstünlük sayılır (İngilis dili və Rus dili);",
@@ -6582,46 +6497,6 @@
       "postedAt": "2026 M11 18",
       "url": "https://jobs.glorri.az/vacancies/rabitabank/rabitabank-emeliyyat-risklerinin-idare-edilmesi-sobesine-mutexessisaparicibas-mutexe-33881",
       "applyUrl": "https://jobs.glorri.az/vacancies/rabitabank/rabitabank-emeliyyat-risklerinin-idare-edilmesi-sobesine-mutexessisaparicibas-mutexe-33881/apply?",
-      "source": "Glorri"
-    },
-    {
-      "externalId": "rabitabank:82811",
-      "title": "Riteyl Bankçılıq Departamenti, Alternativ Satış Kanalları şöbəsinə, Online kreditləri üzrə mütəxəssis və aparıcı mütəxəssis",
-      "company": "Rabitabank",
-      "location": "Bakı Fizuli küçəsi 71 Rabitabank Baş Ofis 28 May [rəsmi, Bakı 1000, Azərbaycan",
-      "summary": "Vakansiyalar Şirkətlər Kateqoriyalar Ana səhifə / Şirkətlər / \"Rabitəbank\" Açıq Səhmdar Cəmiyyəti / Riteyl Bankçılıq Departamenti, Alternativ Satış Kanalları şöbəsinə, Online kreditləri üzrə mütəxəssis və aparıcı mütəxəssis Riteyl Bankçılıq Departamenti, Alternativ Satış Kanalları şöbəsinə, Online kreditləri üzrə mütəxəssis və aparıcı mütəxəssis \"Rabitəbank\" Açıq Səhmdar Cəmiyyəti Bakı Fizuli küçəsi 71 Rabitabank Baş Ofis 28 May [rəsmi, Bakı 1000, Azerbaijan Tam ştat 16-11-2026 7.8K Müraciət et Təsvir Vəzifə öhdəlikləri : Online satış kanalları vasitəsilə daxil olan sifarişlər üzrə sifarişçilə",
-      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\n\"Rabitəbank\" Açıq Səhmdar Cəmiyyəti\n/\nRiteyl Bankçılıq Departamenti, Alternativ Satış Kanalları şöbəsinə, Online kreditləri üzrə mütəxəssis və aparıcı mütəxəssis\nRiteyl Bankçılıq Departamenti, Alternativ Satış Kanalları şöbəsinə, Online kreditləri üzrə mütəxəssis və aparıcı mütəxəssis\n\"Rabitəbank\" Açıq Səhmdar Cəmiyyəti\nBakı Fizuli küçəsi 71 Rabitabank Baş Ofis 28 May [rəsmi, Bakı 1000, Azerbaijan\nTam ştat\n16-11-2026\n7.8K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri :\nOnline satış kanalları vasitəsilə daxil olan sifarişlər üzrə sifarişçilərlə əlaqə saxlayır, sifariş barədə məlumatlar əldə edir;\nBankın istehlak kredit məhsulu barədə sifarişçiyə ətraflı məlumat verir;\nKredit müraciətlərini qiymətləndirir və borcalanın ödəniş qabililiyyətinin müəyyən edir;\nMüştərinin maliyyə analizini həyata keçirir;\nARMB-nın, bankdaxili prosedur və qaydalara əsasən Fiziki şəxslərə yüksək səviyyədə xidmət göstərmək;\nBank məhsulu və xidmət satışını həyata keçirtmək;\nPotensial müştərilərə bankın xidmət və məhsulları barədə məlumat vermək;\nBankın tələblərinə uyğun olan müştəriləri banka cəlb edilməsini təmin etmək;\nTələblər\nTələblər :\nAli təhsil;\nKredit sahəsində ən azı 2-3 il iş təcrübəsi;\nMS Office proqramlarından istifadə qabiliyyəti;\nƏla səviyyədə Azərbaycan dili biliyi;\nOperativ və düzgün qərarvermə qabiliyyəti;\nAnalitik düşünmə qabiliyyəti;\nKomanda tərkibində işləmə bacarığı.\nVakansiya haqqında\nSon tarix\n2026 M12 16\nPaylaşılıb\n2026 M11 16\nVakansiya növü\nTam ştat\nKateqoriya\nMaliyyə, Biznes və idarəetmə\nOxşar vakansiyalar\nBütün vakansiyalar\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n4.9K\nMüraciət et\nПеший специалист/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n11-12-2026\n1K\nMüraciət et\nY\nSatış üzrə mütəxəssis\nPro\nYunik Furniture MMC ● Bakı, Azərbaycan\n18-11-2026\n5.3K\nMüraciət et\nŞamaxı, Ağsu və Kürdəmir filialları üzrə Lombard kreditləri Aparıcı/Baş mütəxəssis\n\"Rabitəbank\" Açıq Səhmdar Cəmiyyəti ● Bakı, Azərbaycan\nBu gün\n2.3K\nMüraciət et\nQuba, Qusar və Xaçmaz filialları üzrə Lombard kreditləri Aparıcı/Baş mütəxəssis\n\"Rabitəbank\" Açıq Səhmdar Cəmiyyəti ● Bakı, Azərbaycan\nBu gün\n3.4K\nMüraciət et\nHiring with",
-      "requirements": [
-        "Ali təhsil;",
-        "Kredit sahəsində ən azı 2-3 il iş təcrübəsi;",
-        "MS Office proqramlarından istifadə qabiliyyəti;",
-        "Əla səviyyədə Azərbaycan dili biliyi;",
-        "Operativ və düzgün qərarvermə qabiliyyəti;",
-        "Analitik düşünmə qabiliyyəti;",
-        "Komanda tərkibində işləmə bacarığı."
-      ],
-      "responsibilities": [
-        "Online satış kanalları vasitəsilə daxil olan sifarişlər üzrə sifarişçilərlə əlaqə saxlayır, sifariş barədə məlumatlar əldə edir;",
-        "Bankın istehlak kredit məhsulu barədə sifarişçiyə ətraflı məlumat verir;",
-        "Kredit müraciətlərini qiymətləndirir və borcalanın ödəniş qabililiyyətinin müəyyən edir;",
-        "Müştərinin maliyyə analizini həyata keçirir;",
-        "ARMB-nın, bankdaxili prosedur və qaydalara əsasən Fiziki şəxslərə yüksək səviyyədə xidmət göstərmək;",
-        "Bank məhsulu və xidmət satışını həyata keçirtmək;",
-        "Potensial müştərilərə bankın xidmət və məhsulları barədə məlumat vermək;",
-        "Bankın tələblərinə uyğun olan müştəriləri banka cəlb edilməsini təmin etmək;"
-      ],
-      "benefits": [],
-      "skills": [],
-      "employmentType": "Full-time",
-      "experienceLevel": "Mid-level",
-      "workMode": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "deadline": "2026 M12 16",
-      "postedAt": "2026 M11 16",
-      "url": "https://jobs.glorri.az/vacancies/rabitabank/rabitabank-riteyl-bankciliq-departamenti-alternativ-satis-kanallari-sobesine-online--82811",
-      "applyUrl": "https://jobs.glorri.az/vacancies/rabitabank/rabitabank-riteyl-bankciliq-departamenti-alternativ-satis-kanallari-sobesine-online--82811/apply?",
       "source": "Glorri"
     },
     {
@@ -7062,146 +6937,6 @@
       "source": "Glorri"
     },
     {
-      "externalId": "atb:17771211",
-      "title": "Lead Software Engineer (Aparıcı mütəxəssis)",
-      "company": "Azər Türk Bank",
-      "location": "85 Cəlil Məmmədquluzadə küçəsi, Bakı 192/193, Azərbaycan",
-      "summary": "Rəqəmsal Bankçılıq sistemlərinin inkişafı və dəstəklənməsi, onların stabil, təhlükəsiz və etibarlı fəaliyyətinin təmin edilməsi; Biznes tələblərinə uyğun yeni funksionallıqların layihələndirilməsi və hazırlanması; Sistemlərin layihələndirilməsində, arxitekturanın təkmilləşdirilməsində, texnologiya seçimində və texniki qərarların qəbulunda iştirak; Bankın daxili sistemləri və xarici platformalarla inteqrasiyaların layihələndirilməsi və həyata keçirilməsi; İstifadə ssenarisinə uyğun texnologiyanın seçilməsi ilə Java, Go və ya Python əsasında servislərin, inteqrasiyaların və avtomatlaşdırma həllə",
-      "description": "Rəqəmsal Bankçılıq sistemlərinin inkişafı və dəstəklənməsi, onların stabil, təhlükəsiz və etibarlı fəaliyyətinin təmin edilməsi;\nBiznes tələblərinə uyğun yeni funksionallıqların layihələndirilməsi və hazırlanması;\nSistemlərin layihələndirilməsində, arxitekturanın təkmilləşdirilməsində, texnologiya seçimində və texniki qərarların qəbulunda iştirak;\nBankın daxili sistemləri və xarici platformalarla inteqrasiyaların layihələndirilməsi və həyata keçirilməsi;\nİstifadə ssenarisinə uyğun texnologiyanın seçilməsi ilə Java, Go və ya Python əsasında servislərin, inteqrasiyaların və avtomatlaşdırma həllərinin hazırlanması;\nFunksionallıqların texniki layihələndirmədən hazırlanma, test, istehsal mühitinə yerləşdirmə və dəstəyə qədər bütün mərhələləri üzrə məsuliyyət daşınması;\nKod icmalının (code review) aparılması, kodun keyfiyyətinin, təhlükəsizliyinin və dəstəklənə bilməsinin təmin edilməsi;\nKomanda üzvlərinə texniki dəstək göstərilməsi və mentorluq edilməsi;\nKritik insidentlərin, performans problemlərinin və istehsal mühitində yaranan nasazlıqların araşdırılması və aradan qaldırılması;\nTapşırıqların texniki qiymətləndirilməsində, planlaşdırılmasında və icrasının koordinasiyasında iştirak;\nAPI spesifikasiyaları, sistem diaqramları və arxitektura qərarları daxil olmaqla texniki sənədləşmənin hazırlanması və yenilənməsi;\nMəhsul menecerləri, biznes analitikləri, arxitektorlar, QA, DevOps və informasiya təhlükəsizliyi komandaları ilə əməkdaşlıq;\nŞöbənin fəaliyyət istiqamətinə uyğun digər mühəndislik tapşırıqlarının yerinə yetirilməsi.",
-      "requirements": [
-        "Ali təhsil (informasiya texnologiyaları, kompüter mühəndisliyi və ya əlaqəli sahələr üzrə təhsilə üstünlük verilir);",
-        "Proqram təminatının hazırlanması üzrə minimum 3 il müvafiq iş təcrübəsi;",
-        "OOP, SOLID, Clean Code və dizayn nümunələri (design patterns) üzrə dərin bilik və onları praktikada tətbiq etmək bacarığı;",
-        "Köhnə kodun (legacy code) təhlili və refaktorinq bacarığı;",
-        "Java 8+ və Spring ekosistemi (Spring Boot, Spring Data JPA, Spring Security, Spring Cloud) üzrə geniş praktiki təcrübə; Java 17+ biliyi üstünlükdür;",
-        "Go və ya Python üzrə praktiki biliklər (opsional);",
-        "Mikroservis arxitekturası və paylanmış sistemlərin layihələndirilməsi təcrübəsi (miqyaslanma, nasazlıqlara davamlılıq, təhlükəsizlik);",
-        "REST API, mesaj brokerləri (Kafka və ya RabbitMQ) və Redis ilə iş təcrübəsi;",
-        "Oracle və ya PostgreSQL üzrə güclü SQL bilikləri;",
-        "OAuth 2.0, JWT və OWASP təhlükəsiz proqramlaşdırma prinsipləri üzrə biliklər;",
-        "Git, CI/CD, Docker, Kubernetes və avtomatlaşdırılmış testlər üzrə təcrübə;",
-        "Güclü analitik düşüncə, komanda üzvlərinə mentorluq etmək və işin nəticəsinə görə məsuliyyət daşımaq bacarığı;",
-        "Üstünlük: bank, fintech və ya ödəniş sistemlərində təcrübə, ingilis və rus dili bilikləri."
-      ],
-      "responsibilities": [
-        "Rəqəmsal Bankçılıq sistemlərinin inkişafı və dəstəklənməsi, onların stabil, təhlükəsiz və etibarlı fəaliyyətinin təmin edilməsi;",
-        "Biznes tələblərinə uyğun yeni funksionallıqların layihələndirilməsi və hazırlanması;",
-        "Sistemlərin layihələndirilməsində, arxitekturanın təkmilləşdirilməsində, texnologiya seçimində və texniki qərarların qəbulunda iştirak;",
-        "Bankın daxili sistemləri və xarici platformalarla inteqrasiyaların layihələndirilməsi və həyata keçirilməsi;",
-        "İstifadə ssenarisinə uyğun texnologiyanın seçilməsi ilə Java, Go və ya Python əsasında servislərin, inteqrasiyaların və avtomatlaşdırma həllərinin hazırlanması;",
-        "Funksionallıqların texniki layihələndirmədən hazırlanma, test, istehsal mühitinə yerləşdirmə və dəstəyə qədər bütün mərhələləri üzrə məsuliyyət daşınması;",
-        "Kod icmalının (code review) aparılması, kodun keyfiyyətinin, təhlükəsizliyinin və dəstəklənə bilməsinin təmin edilməsi;",
-        "Komanda üzvlərinə texniki dəstək göstərilməsi və mentorluq edilməsi;",
-        "Kritik insidentlərin, performans problemlərinin və istehsal mühitində yaranan nasazlıqların araşdırılması və aradan qaldırılması;",
-        "Tapşırıqların texniki qiymətləndirilməsində, planlaşdırılmasında və icrasının koordinasiyasında iştirak;",
-        "API spesifikasiyaları, sistem diaqramları və arxitektura qərarları daxil olmaqla texniki sənədləşmənin hazırlanması və yenilənməsi;",
-        "Məhsul menecerləri, biznes analitikləri, arxitektorlar, QA, DevOps və informasiya təhlükəsizliyi komandaları ilə əməkdaşlıq;",
-        "Şöbənin fəaliyyət istiqamətinə uyğun digər mühəndislik tapşırıqlarının yerinə yetirilməsi."
-      ],
-      "benefits": [],
-      "skills": [
-        "Python",
-        "SQL",
-        "Kafka",
-        "PostgreSQL",
-        "Oracle",
-        "Kubernetes",
-        "CI/CD",
-        "Docker",
-        "Git",
-        "Cloud",
-        "Security",
-        "OWASP",
-        "Java",
-        "Go",
-        "REST API",
-        "Redis",
-        "OOP",
-        "Design Patterns",
-        "Clean Code"
-      ],
-      "employmentType": "Full-time",
-      "experienceLevel": "Mid-level",
-      "workMode": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "deadline": "2026 M12 16",
-      "postedAt": "2026 M11 16",
-      "url": "https://jobs.glorri.az/vacancies/atb/atb-lead-software-engineer-aparici-mutexessis-17771211",
-      "applyUrl": "https://jobs.glorri.az/vacancies/atb/atb-lead-software-engineer-aparici-mutexessis-17771211/apply?",
-      "source": "Glorri"
-    },
-    {
-      "externalId": "atb:64839567",
-      "title": "Senior Software Engineer (Baş mütəxəssis)",
-      "company": "Azər Türk Bank",
-      "location": "85 Cəlil Məmmədquluzadə küçəsi, Bakı 192/193, Azərbaycan",
-      "summary": "Rəqəmsal Bankçılıq sistemlərini inkişaf etdirmək və dəstəkləmək, onların stabil, təhlükəsiz və etibarlı fəaliyyətini təmin etmək. Biznes tələblərinə uyğun yeni funksionallıqları layihələndirmək və hazırlamaq. Sistemlərin layihələndirilməsində, arxitekturanın təkmilləşdirilməsində, texnologiya seçimində və texniki qərarların qəbulunda iştirak etmək. Bankın daxili sistemləri və xarici platformalarla inteqrasiyaları layihələndirmək və həyata keçirmək. İstifadə ssenarisinə uyğun texnologiya seçərək Java, Go və ya Python ilə servislər, inteqrasiyalar və avtomatlaşdırma həlləri hazırlamaq. Funksiona",
-      "description": "Rəqəmsal Bankçılıq sistemlərini inkişaf etdirmək və dəstəkləmək, onların stabil, təhlükəsiz və etibarlı fəaliyyətini təmin etmək.\nBiznes tələblərinə uyğun yeni funksionallıqları layihələndirmək və hazırlamaq.\nSistemlərin layihələndirilməsində, arxitekturanın təkmilləşdirilməsində, texnologiya seçimində və texniki qərarların qəbulunda iştirak etmək.\nBankın daxili sistemləri və xarici platformalarla inteqrasiyaları layihələndirmək və həyata keçirmək.\nİstifadə ssenarisinə uyğun texnologiya seçərək Java, Go və ya Python ilə servislər, inteqrasiyalar və avtomatlaşdırma həlləri hazırlamaq.\nFunksionallıqların texniki layihələndirmədən hazırlanma, test, istehsal mühitinə yerləşdirmə və dəstəyə qədər bütün mərhələləri üzrə məsuliyyət daşımaq.\nKod icmalları (code review) aparmaq, kodun keyfiyyətini, təhlükəsizliyini və dəstəklənə bilməsini təmin etmək.\nKomanda üzvlərinə texniki dəstək göstərmək və mentorluq etmək.\nKritik insidentləri, performans problemlərini və istehsal mühitində yaranan nasazlıqları araşdırmaq və aradan qaldırmaq.\nTapşırıqların texniki qiymətləndirilməsində, planlaşdırılmasında və icrasının koordinasiyasında iştirak etmək.\nAPI spesifikasiyaları, sistem diaqramları və arxitektura qərarları daxil olmaqla texniki sənədləşməni hazırlamaq və yeniləmək.\nMəhsul menecerləri, biznes analitikləri, arxitektorlar, QA, DevOps və informasiya təhlükəsizliyi komandaları ilə əməkdaşlıq etmək.\nŞöbənin fəaliyyət istiqamətinə uyğun digər mühəndislik tapşırıqlarını yerinə yetirmək.",
-      "requirements": [
-        "Ali təhsil (informasiya texnologiyaları, kompüter mühəndisliyi və ya əlaqəli sahələr üzrə təhsilə üstünlük verilir);",
-        "Proqram təminatının hazırlanması üzrə minimum 5 il müvafiq iş təcrübəsi;",
-        "OOP, SOLID, Clean Code və dizayn nümunələri (design patterns) üzrə dərin bilik;",
-        "Java 8+ və Spring ekosistemi (Spring Boot, Spring Data JPA, Spring Security, Spring Cloud) üzrə geniş praktiki təcrübə; Go və ya Python üzrə biliklər;",
-        "Mikroservis arxitekturası və paylanmış sistemlərin layihələndirilməsi təcrübəsi (miqyaslanma, nasazlıqlara davamlılıq, təhlükəsizlik);",
-        "REST API, mesaj brokerləri (Kafka və ya RabbitMQ) və Redis ilə iş təcrübəsi;",
-        "Oracle və ya PostgreSQL üzrə güclü SQL bilikləri;",
-        "OAuth 2.0, JWT və OWASP təhlükəsiz proqramlaşdırma prinsipləri üzrə biliklər;",
-        "Git, CI/CD, Docker, Kubernetes və avtomatlaşdırılmış testlər üzrə təcrübə;",
-        "Güclü analitik düşüncə, komanda üzvlərinə mentorluq etmək və işin nəticəsinə görə məsuliyyət daşımaq bacarığı;",
-        "Üstünlük: bank, fintech və ya ödəniş sistemlərində təcrübə, ingilis və rus dili bilikləri."
-      ],
-      "responsibilities": [
-        "Rəqəmsal Bankçılıq sistemlərini inkişaf etdirmək və dəstəkləmək, onların stabil, təhlükəsiz və etibarlı fəaliyyətini təmin etmək.",
-        "Biznes tələblərinə uyğun yeni funksionallıqları layihələndirmək və hazırlamaq.",
-        "Sistemlərin layihələndirilməsində, arxitekturanın təkmilləşdirilməsində, texnologiya seçimində və texniki qərarların qəbulunda iştirak etmək.",
-        "Bankın daxili sistemləri və xarici platformalarla inteqrasiyaları layihələndirmək və həyata keçirmək.",
-        "İstifadə ssenarisinə uyğun texnologiya seçərək Java, Go və ya Python ilə servislər, inteqrasiyalar və avtomatlaşdırma həlləri hazırlamaq.",
-        "Funksionallıqların texniki layihələndirmədən hazırlanma, test, istehsal mühitinə yerləşdirmə və dəstəyə qədər bütün mərhələləri üzrə məsuliyyət daşımaq.",
-        "Kod icmalları (code review) aparmaq, kodun keyfiyyətini, təhlükəsizliyini və dəstəklənə bilməsini təmin etmək.",
-        "Komanda üzvlərinə texniki dəstək göstərmək və mentorluq etmək.",
-        "Kritik insidentləri, performans problemlərini və istehsal mühitində yaranan nasazlıqları araşdırmaq və aradan qaldırmaq.",
-        "Tapşırıqların texniki qiymətləndirilməsində, planlaşdırılmasında və icrasının koordinasiyasında iştirak etmək.",
-        "API spesifikasiyaları, sistem diaqramları və arxitektura qərarları daxil olmaqla texniki sənədləşməni hazırlamaq və yeniləmək.",
-        "Məhsul menecerləri, biznes analitikləri, arxitektorlar, QA, DevOps və informasiya təhlükəsizliyi komandaları ilə əməkdaşlıq etmək.",
-        "Şöbənin fəaliyyət istiqamətinə uyğun digər mühəndislik tapşırıqlarını yerinə yetirmək."
-      ],
-      "benefits": [],
-      "skills": [
-        "Python",
-        "SQL",
-        "Kafka",
-        "PostgreSQL",
-        "Oracle",
-        "Kubernetes",
-        "CI/CD",
-        "Docker",
-        "Git",
-        "Cloud",
-        "Security",
-        "OWASP",
-        "Java",
-        "Go",
-        "REST API",
-        "Redis",
-        "OOP",
-        "Design Patterns",
-        "Clean Code"
-      ],
-      "employmentType": "Full-time",
-      "experienceLevel": "Senior",
-      "workMode": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "deadline": "2026 M12 16",
-      "postedAt": "2026 M11 16",
-      "url": "https://jobs.glorri.az/vacancies/atb/atb-senior-software-engineer-bas-mutexessis-64839567",
-      "applyUrl": "https://jobs.glorri.az/vacancies/atb/atb-senior-software-engineer-bas-mutexessis-64839567/apply?",
-      "source": "Glorri"
-    },
-    {
       "externalId": "bankrespublika:58149448",
       "title": "Mingəçevir şəhəri üzrə Problemli kreditlərin yığımının mütəxəssisi",
       "company": "Bank Respublika",
@@ -7459,40 +7194,6 @@
       "source": "Glorri"
     },
     {
-      "externalId": "yelo:37614867",
-      "title": "Hüquq departamentinin təcrübəçisi",
-      "company": "Yelo Bank",
-      "location": "",
-      "summary": "Bankın fəaliyyəti ilə əlaqədar olaraq öhdəlik, təminat, təsərrüfat və s. müqavilələrin layihələrinin hazırlanması və hüquqi rəylərin verilməsi prosesində iştirak; Təqdim edilmiş müqavilə layihələrinin hüquqi ekspertizasında iştirak; Üçüncü şəxslərdən daxil olmuş müraciətlərə baxılması və onların cavablandırılması prosesinə hüquqi dəstəyin verilməsi; Hüquq departamentinə daxil olmuş sorğuların cavablandırılmasına dəstək.",
-      "description": "Bankın fəaliyyəti ilə əlaqədar olaraq öhdəlik, təminat, təsərrüfat və s. müqavilələrin layihələrinin hazırlanması və hüquqi rəylərin verilməsi prosesində iştirak;\nTəqdim edilmiş müqavilə layihələrinin hüquqi ekspertizasında iştirak;\nÜçüncü şəxslərdən daxil olmuş müraciətlərə baxılması və onların cavablandırılması prosesinə hüquqi dəstəyin verilməsi;\nHüquq departamentinə daxil olmuş sorğuların cavablandırılmasına dəstək.",
-      "requirements": [
-        "Ali təhsil (Hüquqşünaslıq ixtisası üzrə)",
-        "Məzun və ya III/IV kurs Hüquqşünaslıq ixtisası tələbələri olmalı;",
-        "Zəruri hüquqi biliklər;",
-        "Kompüterdə işləmək bacarığı;",
-        "Azərbaycan dilini mükəmməl səviyyədə bilmək ."
-      ],
-      "responsibilities": [
-        "Bankın fəaliyyəti ilə əlaqədar olaraq öhdəlik, təminat, təsərrüfat və s. müqavilələrin layihələrinin hazırlanması və hüquqi rəylərin verilməsi prosesində iştirak;",
-        "Təqdim edilmiş müqavilə layihələrinin hüquqi ekspertizasında iştirak;",
-        "Üçüncü şəxslərdən daxil olmuş müraciətlərə baxılması və onların cavablandırılması prosesinə hüquqi dəstəyin verilməsi;",
-        "Hüquq departamentinə daxil olmuş sorğuların cavablandırılmasına dəstək."
-      ],
-      "benefits": [],
-      "skills": [],
-      "employmentType": null,
-      "experienceLevel": null,
-      "workMode": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "deadline": "2026 M12 16",
-      "postedAt": "2026 M12 15",
-      "url": "https://jobs.glorri.az/vacancies/yelo/yelo-huquq-departamentinin-tecrubecisi-37614867",
-      "applyUrl": "https://jobs.glorri.az/vacancies/yelo/yelo-huquq-departamentinin-tecrubecisi-37614867/apply?",
-      "source": "Glorri"
-    },
-    {
       "externalId": "yelo:85123973",
       "title": "Təhlükəsizlik sistemləri üzrə mütəxəssis",
       "company": "Yelo Bank",
@@ -7682,82 +7383,6 @@
       "postedAt": "2026 M12 7",
       "url": "https://jobs.glorri.az/vacancies/yelo/yelo-qebele-filiali-mikro-biznes-musterileri-uzre-kicik-mutexessis-32178236",
       "applyUrl": "https://jobs.glorri.az/vacancies/yelo/yelo-qebele-filiali-mikro-biznes-musterileri-uzre-kicik-mutexessis-32178236/apply?",
-      "source": "Glorri"
-    },
-    {
-      "externalId": "yelo:89094616",
-      "title": "Mikro biznes kreditləri üzrə Təcrübəçi -> Baş mütəxəssis (Bakı şəhəri filialları)",
-      "company": "Yelo Bank",
-      "location": "Zardabi 81k, Bakı 1122, Azərbaycan",
-      "summary": "Biznes müraciətlərinin təhlil olunması; Bankın kredit məhsullarının şərtlərinin təqdim olunması; Təhkim olunmuş kredit portfelinin idarə edilməsi; Biznes görüşlərinin təşkil olunması; Müştəri şəbəkəsinin genişləndirilməsi; Potensial müştərilərin cəlb edilməsi.",
-      "description": "Biznes müraciətlərinin təhlil olunması;\nBankın kredit məhsullarının şərtlərinin təqdim olunması;\nTəhkim olunmuş kredit portfelinin idarə edilməsi;\nBiznes görüşlərinin təşkil olunması;\nMüştəri şəbəkəsinin genişləndirilməsi;\nPotensial müştərilərin cəlb edilməsi.",
-      "requirements": [
-        "Ali təhsil arzuolunandır;",
-        "Ünsiyyət qurmaq və satış bacarığı;",
-        "Riyazi biliklər;",
-        "Komandada işləmək bacarığı."
-      ],
-      "responsibilities": [
-        "Biznes müraciətlərinin təhlil olunması;",
-        "Bankın kredit məhsullarının şərtlərinin təqdim olunması;",
-        "Təhkim olunmuş kredit portfelinin idarə edilməsi;",
-        "Biznes görüşlərinin təşkil olunması;",
-        "Müştəri şəbəkəsinin genişləndirilməsi;",
-        "Potensial müştərilərin cəlb edilməsi."
-      ],
-      "benefits": [],
-      "skills": [],
-      "employmentType": "Full-time",
-      "experienceLevel": "Internship",
-      "workMode": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "deadline": "2027 M01 6",
-      "postedAt": "2026 M12 7",
-      "url": "https://jobs.glorri.az/vacancies/yelo/yelo-mikro-biznes-kreditleri-uzre-tecrubeci-bas-mutexessis-baki-seheri-filiallari-89094616",
-      "applyUrl": "https://jobs.glorri.az/vacancies/yelo/yelo-mikro-biznes-kreditleri-uzre-tecrubeci-bas-mutexessis-baki-seheri-filiallari-89094616/apply?",
-      "source": "Glorri"
-    },
-    {
-      "externalId": "yelo:39548",
-      "title": "Məlumat mərkəzi operatoru (Call center)",
-      "company": "Yelo Bank",
-      "location": "Bakı, Azərbaycan",
-      "summary": "· Müştərilərin müraciətlərinin qeydiyyatının aparılması və aidiyyəti üzrə yönləndirilməsi; · Sosial şəbəkələr üzrə daxil olan sorğuların cavablandırılması; · Müştəriyə xidmət, tarif, prosedur və aksiyalar ilə bağlı bütün lazımı məlumatların təqdim edilməsi; · Bankın məhsul və xidmətləri, tarif və kampaniyaları haqqında məlumatlı olmaq; · Əmək fəaliyyəti növbəli iş qrafiki üzrə 7/24 rejimində təşkil olunur.",
-      "description": "· Müştərilərin müraciətlərinin qeydiyyatının aparılması və aidiyyəti üzrə yönləndirilməsi;\n· Sosial şəbəkələr üzrə daxil olan sorğuların cavablandırılması;\n· Müştəriyə xidmət, tarif, prosedur və aksiyalar ilə bağlı bütün lazımı məlumatların təqdim edilməsi;\n· Bankın məhsul və xidmətləri, tarif və kampaniyaları haqqında məlumatlı olmaq;\n· Əmək fəaliyyəti növbəli iş qrafiki üzrə 7/24 rejimində təşkil olunur.",
-      "requirements": [
-        "· Ali təhsil;",
-        "· Microsoft Office proqramlarının istifadəçi səviyyəsində biliklər;",
-        "· Azərbaycan və Rus dillərində sərbəst danışıq və yazma qabilliyyəti;",
-        "· Müvafiq sahə üzrə 6 ay iş təcrübəsi arzuolunandır.",
-        "· Məsuliyyətlilik və inkişafa meyillilik.",
-        "Biz Sizə nə təklif edirik",
-        "· Öz bilik və bacarıqlarınızı nümayiş və inkişaf etdirmək üçün rahat iş şəraiti;",
-        "· Performansın illik qiymətləndirməsi və gələcək karyeranızın qurulması üçün geniş imkanlar;",
-        "· Könüllü tibbi sığorta proqramına qoşulma;",
-        "· Yığım sığortasına qoşulma imkanı;",
-        "· Müasir idarəetmə sistemi və mehriban kollektiv."
-      ],
-      "responsibilities": [
-        "· Müştərilərin müraciətlərinin qeydiyyatının aparılması və aidiyyəti üzrə yönləndirilməsi;",
-        "· Sosial şəbəkələr üzrə daxil olan sorğuların cavablandırılması;",
-        "· Müştəriyə xidmət, tarif, prosedur və aksiyalar ilə bağlı bütün lazımı məlumatların təqdim edilməsi;",
-        "· Bankın məhsul və xidmətləri, tarif və kampaniyaları haqqında məlumatlı olmaq;",
-        "· Əmək fəaliyyəti növbəli iş qrafiki üzrə 7/24 rejimində təşkil olunur."
-      ],
-      "benefits": [],
-      "skills": [],
-      "employmentType": "Full-time",
-      "experienceLevel": null,
-      "workMode": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "deadline": "2026 M12 19",
-      "postedAt": "2026 M12 7",
-      "url": "https://jobs.glorri.az/vacancies/yelo/yelo-melumat-merkezi-operatoru-call-center-39548",
-      "applyUrl": "https://jobs.glorri.az/vacancies/yelo/yelo-melumat-merkezi-operatoru-call-center-39548/apply?",
       "source": "Glorri"
     },
     {
@@ -8032,7 +7657,7 @@
       "company": "Atəşgah",
       "location": "1007, 75B Nəsibbəy Yusifbəyli, Bakı 1007, Azərbaycan",
       "summary": "Vakansiyalar Şirkətlər Kateqoriyalar Ana səhifə / Şirkətlər / Atəşgah Sığorta Şirkəti / Direktor köməkçisi (Personal Assistant) Direktor köməkçisi (Personal Assistant) Atəşgah Sığorta Şirkəti 1007, 75B Nəsibbəy Yusifbəyli, Bakı 1007, Azərbaycan Tam ştat 08-12-2026 4.7K Müraciət et Təsvir Vəzifə öhdəlikləri İdarə Heyəti sədrinin və şirkətin rəhbərliyinin iş tapşırıqlarını yerinə yetirmək İdarə Heyətinin sədrinin iş gününü planlaşdırmaq Şirkət rəhbərlərinə imza üçün sənədlərin verilməsi· Yığıncaqların və görüşlərin planlaşdırılması və təşkili Ziyarətçilərin görüşlərinin təşkili İşgüzar yazışmala",
-      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nAtəşgah Sığorta Şirkəti\n/\nDirektor köməkçisi (Personal Assistant)\nDirektor köməkçisi (Personal Assistant)\nAtəşgah Sığorta Şirkəti\n1007, 75B Nəsibbəy Yusifbəyli, Bakı 1007, Azərbaycan\nTam ştat\n08-12-2026\n4.7K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri\nİdarə Heyəti sədrinin və şirkətin rəhbərliyinin iş tapşırıqlarını yerinə yetirmək\nİdarə Heyətinin sədrinin iş gününü planlaşdırmaq\nŞirkət rəhbərlərinə imza üçün sənədlərin verilməsi·\nYığıncaqların və görüşlərin planlaşdırılması və təşkili\nZiyarətçilərin görüşlərinin təşkili\nİşgüzar yazışmaların aparılması\nİdarə Heyətinin sədrinin işgüzar səfərləri təşkili (biletləri sifarişləri, mehmanxanalarda bron və s.)\nŞirkət rəhbərlərinə imza üçün sənədlərin verilməsi müvafiq informasiya sistemı vasitəsi ilə yoxlanılması və\nehtiyac yarandıqda hazırlanması\nİş şərtləri:\nİş rejimi: I-IV günlər 09:00 - 18:00, V gün 09:00 - 17:00 (şənbə və bazar günləri, dövlət bayramları və milli hüzn günü qeyri-iş günləridir)\nTələblər\n· Təhsil: Ali\n· İş təcrübəsi: azı 1 il katib kimi təcrübə\n· Dil bilikləri: Rus (əla), Azərbaycan (əla), əlavə olaraq Ingilis dili (arzuolunadır)\n· Biznes yazışma bacarıqları, biznes etikası bilikləri\n· Böyük həcmli məlumatlarla işləmək\n· Zəhmət olmasa, CV formanızı göndərmədən öncə iş elanı ilə ətraflı tanış olun\nVakansiya haqqında\nSon tarix\n2026 M12 17\nPaylaşılıb\n2026 M12 8\nVakansiya növü\nTam ştat\nKateqoriya\nMaliyyə, Biznes və idarəetmə\nOxşar vakansiyalar\nBütün vakansiyalar\nZ\n1C Proqramlaşdırma üzrə Mütəxəssis (Şirvan şəhəri)\nPro\nZeytun Pharmaceuticals MMC ● Şirvan, Azərbaycan\n08-12-2026\n4.3K\nMüraciət et\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n4.9K\nMüraciət et\nY\nSatış üzrə mütəxəssis\nPro\nYunik Furniture MMC ● Bakı, Azərbaycan\n18-11-2026\n5.3K\nMüraciət et\nHiring with",
+      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nAtəşgah Sığorta Şirkəti\n/\nDirektor köməkçisi (Personal Assistant)\nDirektor köməkçisi (Personal Assistant)\nAtəşgah Sığorta Şirkəti\n1007, 75B Nəsibbəy Yusifbəyli, Bakı 1007, Azərbaycan\nTam ştat\n08-12-2026\n4.7K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri\nİdarə Heyəti sədrinin və şirkətin rəhbərliyinin iş tapşırıqlarını yerinə yetirmək\nİdarə Heyətinin sədrinin iş gününü planlaşdırmaq\nŞirkət rəhbərlərinə imza üçün sənədlərin verilməsi·\nYığıncaqların və görüşlərin planlaşdırılması və təşkili\nZiyarətçilərin görüşlərinin təşkili\nİşgüzar yazışmaların aparılması\nİdarə Heyətinin sədrinin işgüzar səfərləri təşkili (biletləri sifarişləri, mehmanxanalarda bron və s.)\nŞirkət rəhbərlərinə imza üçün sənədlərin verilməsi müvafiq informasiya sistemı vasitəsi ilə yoxlanılması və\nehtiyac yarandıqda hazırlanması\nİş şərtləri:\nİş rejimi: I-IV günlər 09:00 - 18:00, V gün 09:00 - 17:00 (şənbə və bazar günləri, dövlət bayramları və milli hüzn günü qeyri-iş günləridir)\nTələblər\n· Təhsil: Ali\n· İş təcrübəsi: azı 1 il katib kimi təcrübə\n· Dil bilikləri: Rus (əla), Azərbaycan (əla), əlavə olaraq Ingilis dili (arzuolunadır)\n· Biznes yazışma bacarıqları, biznes etikası bilikləri\n· Böyük həcmli məlumatlarla işləmək\n· Zəhmət olmasa, CV formanızı göndərmədən öncə iş elanı ilə ətraflı tanış olun\nVakansiya haqqında\nSon tarix\n2026 M12 17\nPaylaşılıb\n2026 M12 8\nVakansiya növü\nTam ştat\nKateqoriya\nMaliyyə, Biznes və idarəetmə\nOxşar vakansiyalar\nBütün vakansiyalar\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n5K\nMüraciət et\nY\nSatış üzrə mütəxəssis\nPro\nYunik Furniture MMC ● Bakı, Azərbaycan\n18-11-2026\n5.4K\nMüraciət et\nПеший специалист/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n11-12-2026\n1.1K\nMüraciət et\nHiring with",
       "requirements": [
         "· Təhsil: Ali",
         "· İş təcrübəsi: azı 1 il katib kimi təcrübə",
@@ -8233,53 +7858,6 @@
       "source": "Glorri"
     },
     {
-      "externalId": "ateshgah:34742",
-      "title": "Korporativ satış üzrə mütəxəssis",
-      "company": "Atəşgah",
-      "location": "",
-      "summary": "· Yaş: 23-35 · Təhsil: Ali · İş təcrübəsi: Müştəri xidmətləri, Satış sahəsində (həmçinin sığorta və ya bank sahəsində) olanlara üstünlük verilir · Dil bilikləri: Azərbaycan (əla), Rus (yaxşı), İngilis dili (arzuolunandır) Şəxsi keyfiyyətlər · Müxtəlif düşüncə və dünya görüşünə malik olan insanlarla ünsiyyət qurmaq bacarığı · Fikrini dəqiq, lokanik və özünə əminliklə təqdim etmə bacarığı · Ünsiyyət tərzi ilə insanları cəlb etmə və inandırmaq bacarığı · Yeni bilik və bacarıqları özündə inkişaf etdirmək həvəsi · Komandanın bir üzvü olmaq üçün, yeni iş mühitinə və kollektivə tez uyğunlaşmaq bacarı",
-      "description": "· Yaş: 23-35\n· Təhsil: Ali\n· İş təcrübəsi: Müştəri xidmətləri, Satış sahəsində (həmçinin sığorta və ya bank sahəsində) olanlara üstünlük verilir\n· Dil bilikləri: Azərbaycan (əla), Rus (yaxşı), İngilis dili (arzuolunandır)\nŞəxsi keyfiyyətlər\n· Müxtəlif düşüncə və dünya görüşünə malik olan insanlarla ünsiyyət qurmaq bacarığı\n· Fikrini dəqiq, lokanik və özünə əminliklə təqdim etmə bacarığı\n· Ünsiyyət tərzi ilə insanları cəlb etmə və inandırmaq bacarığı\n· Yeni bilik və bacarıqları özündə inkişaf etdirmək həvəsi\n· Komandanın bir üzvü olmaq üçün, yeni iş mühitinə və kollektivə tez uyğunlaşmaq bacarığı",
-      "requirements": [
-        "· Yaş: 23-35",
-        "· Təhsil: Ali",
-        "· İş təcrübəsi: Müştəri xidmətləri, Satış sahəsində (həmçinin sığorta və ya bank sahəsində) olanlara üstünlük verilir",
-        "· Dil bilikləri: Azərbaycan (əla), Rus (yaxşı), İngilis dili (arzuolunandır)",
-        "Şəxsi keyfiyyətlər",
-        "· Müxtəlif düşüncə və dünya görüşünə malik olan insanlarla ünsiyyət qurmaq bacarığı",
-        "· Fikrini dəqiq, lokanik və özünə əminliklə təqdim etmə bacarığı",
-        "· Ünsiyyət tərzi ilə insanları cəlb etmə və inandırmaq bacarığı",
-        "· Yeni bilik və bacarıqları özündə inkişaf etdirmək həvəsi",
-        "· Komandanın bir üzvü olmaq üçün, yeni iş mühitinə və kollektivə tez uyğunlaşmaq bacarığı",
-        "Əsas vəzifə öhdəlikləri",
-        "· Potensial korporativ müştərilərin axtarışını həyata keçirmək və onlarla görüşlər keçirmək;",
-        "· Müştərilərin tələblərini nəzərə alaraq, uyğun sığorta məhsulunu təklif etmək;",
-        "· Sığorta qaydaları haqqında müştərinin dəqiq məlumat almasında ona köməklik göstərmək;",
-        "· Sığorta məhsullarının satışı üzrə müəyyən olunan planı yerinə yetirmək;",
-        "· Yeni və mövcud müştərilər üzrə məlumat bazasını aparmaq;",
-        "· İşlədiyi şöbənin fəaliyyəti ilə bağlı bilavasitə öz rəhbərinin xidməti tapşırıqlarını yerinə yetirmək."
-      ],
-      "responsibilities": [
-        "· Müxtəlif düşüncə və dünya görüşünə malik olan insanlarla ünsiyyət qurmaq bacarığı",
-        "· Fikrini dəqiq, lokanik və özünə əminliklə təqdim etmə bacarığı",
-        "· Ünsiyyət tərzi ilə insanları cəlb etmə və inandırmaq bacarığı",
-        "· Yeni bilik və bacarıqları özündə inkişaf etdirmək həvəsi",
-        "· Komandanın bir üzvü olmaq üçün, yeni iş mühitinə və kollektivə tez uyğunlaşmaq bacarığı"
-      ],
-      "benefits": [],
-      "skills": [],
-      "employmentType": "Full-time",
-      "experienceLevel": null,
-      "workMode": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "deadline": "2026 M12 20",
-      "postedAt": "2026 M11 20",
-      "url": "https://jobs.glorri.az/vacancies/ateshgah/ateshgah-korporativ-satis-uzre-mutexessis-34742",
-      "applyUrl": "https://jobs.glorri.az/vacancies/ateshgah/ateshgah-korporativ-satis-uzre-mutexessis-34742/apply?",
-      "source": "Glorri"
-    },
-    {
       "externalId": "azintelecom:14119488",
       "title": "İnsan Kapitalı üzrə Biznes Partnyor",
       "company": "AzInTelecom",
@@ -8433,12 +8011,56 @@
       "source": "Glorri"
     },
     {
+      "externalId": "abc-telecom:408",
+      "title": "İnzibatçı (Legal 12)",
+      "company": "ABC Telecom",
+      "location": "Bakı, Azərbaycan",
+      "summary": "Rəhbərlik tərəfindən verilən tapşırıqların vaxtında və keyfiyyətlə icra olunması; Ofisdaxili inzibati proseslərin idarə olunmasına dəstək göstərilməsi; Gündəlik işlərin koordinasiyasında iştirak edilməsi; Çətin və gözlənilməz situasiyalarda operativ və düzgün qərarlar qəbul edilməsi; İşgüzar yazışmaların və sənədləşmə proseslərinin aparılmasına dəstək olunması; Ofisdə işgüzar etiket və daxili qaydalara riayət olunması.",
+      "description": "Rəhbərlik tərəfindən verilən tapşırıqların vaxtında və keyfiyyətlə icra olunması;\nOfisdaxili inzibati proseslərin idarə olunmasına dəstək göstərilməsi;\nGündəlik işlərin koordinasiyasında iştirak edilməsi;\nÇətin və gözlənilməz situasiyalarda operativ və düzgün qərarlar qəbul edilməsi;\nİşgüzar yazışmaların və sənədləşmə proseslərinin aparılmasına dəstək olunması;\nOfisdə işgüzar etiket və daxili qaydalara riayət olunması.",
+      "requirements": [
+        "Ali təhsil;",
+        "Microsoft Office proqramlarında, xüsusilə Excel-də yüksək səviyyədə işləmək bacarığı;",
+        "Excel-də yüksək səviyyədə",
+        "Yüksək nitq və ünsiyyət qabiliyyəti;",
+        "Təşkilatçılıq və koordinasiya bacarığı;",
+        "Müstəqil qərar qəbul etmək bacarığı;",
+        "Stressli vəziyyətlərdə effektiv işləmək bacarığı;",
+        "Çevik, səbirli, nəzakətli və məsuliyyətli olmaq;",
+        "Punktuallıq və işgüzar etikaya riayət etmək;",
+        "Komanda ilə işləmək bacarığı;",
+        "Məqsədyönlü və nəticəyönümlü olmaq."
+      ],
+      "responsibilities": [
+        "Rəhbərlik tərəfindən verilən tapşırıqların vaxtında və keyfiyyətlə icra olunması;",
+        "Ofisdaxili inzibati proseslərin idarə olunmasına dəstək göstərilməsi;",
+        "Gündəlik işlərin koordinasiyasında iştirak edilməsi;",
+        "Çətin və gözlənilməz situasiyalarda operativ və düzgün qərarlar qəbul edilməsi;",
+        "İşgüzar yazışmaların və sənədləşmə proseslərinin aparılmasına dəstək olunması;",
+        "Ofisdə işgüzar etiket və daxili qaydalara riayət olunması."
+      ],
+      "benefits": [],
+      "skills": [
+        "Excel"
+      ],
+      "employmentType": "Full-time",
+      "experienceLevel": null,
+      "workMode": null,
+      "salaryMin": 800,
+      "salaryMax": 800,
+      "salaryCurrency": "AZN",
+      "deadline": "2027 M01 15",
+      "postedAt": "2026 M12 16",
+      "url": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-inzibatci-legal-12-408",
+      "applyUrl": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-inzibatci-legal-12-408/apply?",
+      "source": "Glorri"
+    },
+    {
       "externalId": "abc-telecom:44015",
       "title": "Satış məsləhətçisi (Kürdəmir)",
       "company": "ABC Telecom",
       "location": "Kürdəmir, Azərbaycan",
-      "summary": "Vakansiyalar Şirkətlər Kateqoriyalar Ana səhifə / Şirkətlər / Kontakt Home / Satış məsləhətçisi (Kürdəmir) Satış məsləhətçisi (Kürdəmir) Kontakt Home Kürdəmir, Azərbaycan Tam ştat Bu gün 2.4K Müraciət et Təsvir Vəzifə öhdəlikləri: Şirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi; Satışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi; Müştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi; Müştərinin ",
-      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nSatış məsləhətçisi (Kürdəmir)\nSatış məsləhətçisi (Kürdəmir)\nKontakt Home\nKürdəmir, Azərbaycan\nTam ştat\nBu gün\n2.4K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nŞirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi;\nSatışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi;\nMüştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi;\nMüştərinin tələbatına uyğun olaraq müştəriyə düzgün seçim etməkdə köməklik göstərilməsi;\nMağaza direktorunun tapşırıqlarının vaxtında və tələb olunan qaydada yerinə yetirilməsi.\nİş şəraiti:\nİş qrafiki: Növbəli;\nŞirkət məhsullarını endirimlə əldə etmək imkanı;\nŞirkət daxili təlim və inkişaf imkanları;\nKaryera yüksəlişi imkanı;\nSatış sahəsində nailiyyətlərə görə bonus və mükafatlar.\nTələblər\nTələblər:\nAzərbaycan dilini səlis, rus dili arzu olunandır;\nSatış təcrübəsi arzu olunandır;\nAktiv, çevik, ünsiyyətcil və məsuliyyətli;\nSatış qabiliyyəti.\nVakansiya haqqında\nSon tarix\n2027 M01 15\nPaylaşılıb\n2026 M12 16\nVakansiya növü\nTam ştat\nKateqoriya\nSatış və müştəri xidmətləri\nOxşar vakansiyalar\nBütün vakansiyalar\nRəqəmsal Marketinq və Onlayn Satış üzrə Menecer\nPro\nKaraca ● Bakı, Azərbaycan\n28-11-2026\n5K\nMüraciət et\nПеший специалист/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n11-12-2026\n1K\nMüraciət et\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n4.9K\nMüraciət et\nHiring with",
+      "summary": "Vakansiyalar Şirkətlər Kateqoriyalar Ana səhifə / Şirkətlər / Kontakt Home / Satış məsləhətçisi (Kürdəmir) Satış məsləhətçisi (Kürdəmir) Kontakt Home Kürdəmir, Azərbaycan Tam ştat Bu gün 2.5K Müraciət et Təsvir Vəzifə öhdəlikləri: Şirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi; Satışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi; Müştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi; Müştərinin ",
+      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nSatış məsləhətçisi (Kürdəmir)\nSatış məsləhətçisi (Kürdəmir)\nKontakt Home\nKürdəmir, Azərbaycan\nTam ştat\nBu gün\n2.5K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nŞirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi;\nSatışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi;\nMüştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi;\nMüştərinin tələbatına uyğun olaraq müştəriyə düzgün seçim etməkdə köməklik göstərilməsi;\nMağaza direktorunun tapşırıqlarının vaxtında və tələb olunan qaydada yerinə yetirilməsi.\nİş şəraiti:\nİş qrafiki: Növbəli;\nŞirkət məhsullarını endirimlə əldə etmək imkanı;\nŞirkət daxili təlim və inkişaf imkanları;\nKaryera yüksəlişi imkanı;\nSatış sahəsində nailiyyətlərə görə bonus və mükafatlar.\nTələblər\nTələblər:\nAzərbaycan dilini səlis, rus dili arzu olunandır;\nSatış təcrübəsi arzu olunandır;\nAktiv, çevik, ünsiyyətcil və məsuliyyətli;\nSatış qabiliyyəti.\nVakansiya haqqında\nSon tarix\n2027 M01 15\nPaylaşılıb\n2026 M12 16\nVakansiya növü\nTam ştat\nKateqoriya\nSatış və müştəri xidmətləri\nOxşar vakansiyalar\nBütün vakansiyalar\nAnbar xidmət işçisi\nPro\nBarkod Electronics ● Bakı, Azərbaycan\n02-12-2026\n9.6K\nMüraciət et\nRəqəmsal Marketinq və Onlayn Satış üzrə Menecer\nPro\nKaraca ● Bakı, Azərbaycan\n28-11-2026\n5.1K\nMüraciət et\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n5K\nMüraciət et\nHiring with",
       "requirements": [
         "Azərbaycan dilini səlis, rus dili arzu olunandır;",
         "Satış təcrübəsi arzu olunandır;",
@@ -8571,6 +8193,41 @@
       "postedAt": "2026 M12 16",
       "url": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-leading-full-stack-developer-ai-43417674",
       "applyUrl": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-leading-full-stack-developer-ai-43417674/apply?",
+      "source": "Glorri"
+    },
+    {
+      "externalId": "abc-telecom:82309",
+      "title": "Onlayn sifariş üzrə məsləhətçi (Rəqəmsal texnika bölməsi)",
+      "company": "ABC Telecom",
+      "location": "Bakı, Azərbaycan",
+      "summary": "Sayt üzərindən canlı çata daxil olan müştərilərin sifariş və sorğularının cavablandırılması və müvafiq qaydalara əsasən yönləndirilməsi; Satışla bağlı müştəri təlabatını düzgün şəkildə aşkar edib, satış qaydalarına əsasən satışın həyata keçirilməsi; Müştəri məmnuniyyətini təmin edərək səmərəli və nəzakətli cavabların yazılması; İlkin hissəvi satış şərtləri, kampaniyalar və endirimlər barədə müştərilərin düzgün məlumatlandırılması. Rəhbərlik tərəfindən təyin olunan satış və müştəri məmnuniyyəti hədəflərinə çatması.",
+      "description": "Sayt üzərindən canlı çata daxil olan müştərilərin sifariş və sorğularının cavablandırılması və müvafiq qaydalara əsasən yönləndirilməsi;\nSatışla bağlı müştəri təlabatını düzgün şəkildə aşkar edib, satış qaydalarına əsasən satışın həyata keçirilməsi; Müştəri məmnuniyyətini təmin edərək səmərəli və nəzakətli cavabların yazılması;\nİlkin hissəvi satış şərtləri, kampaniyalar və endirimlər barədə müştərilərin düzgün məlumatlandırılması.\nRəhbərlik tərəfindən təyin olunan satış və müştəri məmnuniyyəti hədəflərinə çatması.",
+      "requirements": [
+        "Rəqəmsal texnika məhsullarının satışında minimum 6 ay iş təcrübəsi;",
+        "Azərbaycan dili və rus dili səlis;",
+        "Yüksək yazılı ünsiyyət bacarığı;",
+        "Müştəri yönümlülük və kollektivlə işləmə bacarığı;",
+        "Aktiv, çevik, ünsiyyətcil və məsuliyyətli olmalı;",
+        "Ali təhsil arzuolunandır."
+      ],
+      "responsibilities": [
+        "Sayt üzərindən canlı çata daxil olan müştərilərin sifariş və sorğularının cavablandırılması və müvafiq qaydalara əsasən yönləndirilməsi;",
+        "Satışla bağlı müştəri təlabatını düzgün şəkildə aşkar edib, satış qaydalarına əsasən satışın həyata keçirilməsi; Müştəri məmnuniyyətini təmin edərək səmərəli və nəzakətli cavabların yazılması;",
+        "İlkin hissəvi satış şərtləri, kampaniyalar və endirimlər barədə müştərilərin düzgün məlumatlandırılması.",
+        "Rəhbərlik tərəfindən təyin olunan satış və müştəri məmnuniyyəti hədəflərinə çatması."
+      ],
+      "benefits": [],
+      "skills": [],
+      "employmentType": "Full-time",
+      "experienceLevel": null,
+      "workMode": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "deadline": "2027 M01 14",
+      "postedAt": "2026 M12 15",
+      "url": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-onlayn-sifaris-uzre-meslehetci-reqemsal-texnika-bolmesi-82309",
+      "applyUrl": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-onlayn-sifaris-uzre-meslehetci-reqemsal-texnika-bolmesi-82309/apply?",
       "source": "Glorri"
     },
     {
@@ -8988,8 +8645,8 @@
       "title": "Satış məsləhətçisi (Daşkəsən)",
       "company": "ABC Telecom",
       "location": "Daşkəsən, Azərbaycan",
-      "summary": "Vakansiyalar Şirkətlər Kateqoriyalar Ana səhifə / Şirkətlər / Kontakt Home / Satış məsləhətçisi (Daşkəsən) Satış məsləhətçisi (Daşkəsən) Kontakt Home Daşkəsən, Azərbaycan Tam ştat 11-12-2026 745 Müraciət et Təsvir Vəzifə öhdəlikləri: Şirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi; Satışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi; Müştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi; Müştərin",
-      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nSatış məsləhətçisi (Daşkəsən)\nSatış məsləhətçisi (Daşkəsən)\nKontakt Home\nDaşkəsən, Azərbaycan\nTam ştat\n11-12-2026\n745\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nŞirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi;\nSatışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi;\nMüştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi;\nMüştərinin tələbatına uyğun olaraq müştəriyə düzgün seçim etməkdə köməklik göstərilməsi;\nMağaza direktorunun tapşırıqlarının vaxtında və tələb olunan qaydada yerinə yetirilməsi.\nİş şəraiti:\nİş qrafiki: Növbəli;\nŞirkət məhsullarını endirimlə əldə etmək imkanı;\nŞirkət daxili təlim və inkişaf imkanları;\nKaryera yüksəlişi imkanı;\nSatış sahəsində nailiyyətlərə görə bonus və mükafatlar.\nTələblər\nAzərbaycan dilini səlis, rus dili arzuolunandır;\nSatış təcrübəsi arzuolunandır;\nAktiv, çevik, ünsiyyətcil və məsuliyyətli;\nSatış qabiliyyəti.\nVakansiya haqqında\nSon tarix\n2027 M01 10\nPaylaşılıb\n2026 M12 11\nVakansiya növü\nTam ştat\nKateqoriya\nSatış və müştəri xidmətləri\nOxşar vakansiyalar\nBütün vakansiyalar\nAnbar xidmət işçisi\nPro\nBarkod Electronics ● Bakı, Azərbaycan\n02-12-2026\n8.7K\nMüraciət et\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n4.9K\nMüraciət et\nПеший специалист/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n11-12-2026\n1K\nMüraciət et\nSatış məsləhətçisi (Kürdəmir)\nKontakt Home ● Kürdəmir, Azərbaycan\nBu gün\n2.4K\nMüraciət et\nSatış Məsləhətçisi (Beyləqan)\nKontakt Home ● Beyləqan, Azərbaycan\nBu gün\n3.8K\nMüraciət et\nHiring with",
+      "summary": "Vakansiyalar Şirkətlər Kateqoriyalar Ana səhifə / Şirkətlər / Kontakt Home / Satış məsləhətçisi (Daşkəsən) Satış məsləhətçisi (Daşkəsən) Kontakt Home Daşkəsən, Azərbaycan Tam ştat 11-12-2026 771 Müraciət et Təsvir Vəzifə öhdəlikləri: Şirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi; Satışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi; Müştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi; Müştərin",
+      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nSatış məsləhətçisi (Daşkəsən)\nSatış məsləhətçisi (Daşkəsən)\nKontakt Home\nDaşkəsən, Azərbaycan\nTam ştat\n11-12-2026\n771\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nŞirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi;\nSatışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi;\nMüştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi;\nMüştərinin tələbatına uyğun olaraq müştəriyə düzgün seçim etməkdə köməklik göstərilməsi;\nMağaza direktorunun tapşırıqlarının vaxtında və tələb olunan qaydada yerinə yetirilməsi.\nİş şəraiti:\nİş qrafiki: Növbəli;\nŞirkət məhsullarını endirimlə əldə etmək imkanı;\nŞirkət daxili təlim və inkişaf imkanları;\nKaryera yüksəlişi imkanı;\nSatış sahəsində nailiyyətlərə görə bonus və mükafatlar.\nTələblər\nAzərbaycan dilini səlis, rus dili arzuolunandır;\nSatış təcrübəsi arzuolunandır;\nAktiv, çevik, ünsiyyətcil və məsuliyyətli;\nSatış qabiliyyəti.\nVakansiya haqqında\nSon tarix\n2027 M01 10\nPaylaşılıb\n2026 M12 11\nVakansiya növü\nTam ştat\nKateqoriya\nSatış və müştəri xidmətləri\nOxşar vakansiyalar\nBütün vakansiyalar\nAnbar xidmət işçisi\nPro\nBarkod Electronics ● Bakı, Azərbaycan\n02-12-2026\n9.6K\nMüraciət et\nRəqəmsal Marketinq və Onlayn Satış üzrə Menecer\nPro\nKaraca ● Bakı, Azərbaycan\n28-11-2026\n5.1K\nMüraciət et\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n5K\nMüraciət et\nHiring with",
       "requirements": [
         "Azərbaycan dilini səlis, rus dili arzuolunandır;",
         "Satış təcrübəsi arzuolunandır;",
@@ -9066,8 +8723,8 @@
       "title": "Fəhlə (Rəqəmsal anbar)",
       "company": "ABC Telecom",
       "location": "Binəqədi, Bakı, Azərbaycan",
-      "summary": "Vakansiyalar Şirkətlər Kateqoriyalar Ana səhifə / Şirkətlər / Kontakt Home / Fəhlə (Rəqəmsal anbar) Fəhlə (Rəqəmsal anbar) Kontakt Home Binəqədi, Bakı, Azərbaycan Tam ştat 11-12-2026 6.5K Müraciət et Təsvir Vəzifə öhdəlikləri: Anbara daxil olan yüklərin boşaldılması; Məhsulların çeşidlənməsi; Məhsullara holoqramların vurulması; Anbardan çıxan maşınların yüklənməsi; Anbar daxili digər tapşırıqların yerinə yetirilməsi; Şirkət məhsullarının təhlükəsizlik və təmizliyinin qorunub saxlanılması. İş şəraiti: 6 gün iş 1 gün istirahət. Tələblər Tələblər: Fiziki cəhətdən sağlam; Kollektivdə komanda şəkli",
-      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nFəhlə (Rəqəmsal anbar)\nFəhlə (Rəqəmsal anbar)\nKontakt Home\nBinəqədi, Bakı, Azərbaycan\nTam ştat\n11-12-2026\n6.5K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nAnbara daxil olan yüklərin boşaldılması;\nMəhsulların çeşidlənməsi;\nMəhsullara holoqramların vurulması;\nAnbardan çıxan maşınların yüklənməsi;\nAnbar daxili digər tapşırıqların yerinə yetirilməsi;\nŞirkət məhsullarının təhlükəsizlik və təmizliyinin qorunub saxlanılması.\nİş şəraiti:\n6 gün iş 1 gün istirahət.\nTələblər\nTələblər:\nFiziki cəhətdən sağlam;\nKollektivdə komanda şəklində işləmə bacarığı;\nNizam intizamın olması;\nŞirkət daxili qaydalara riayət olunması;\nRəqəmsal texnikaların yüklənmə və daşınma qaydalarına bələd olması.\nVakansiya haqqında\nSon tarix\n2027 M01 10\nPaylaşılıb\n2026 M12 11\nVakansiya növü\nTam ştat\nƏmək haqqı\n600 - 800 AZN\nKateqoriya\nLogistika və nəqliyyat\nOxşar vakansiyalar\nBütün vakansiyalar\nY\nSatış üzrə mütəxəssis\nPro\nYunik Furniture MMC ● Bakı, Azərbaycan\n18-11-2026\n5.3K\nMüraciət et\nZ\n1C Proqramlaşdırma üzrə Mütəxəssis (Şirvan şəhəri)\nPro\nZeytun Pharmaceuticals MMC ● Şirvan, Azərbaycan\n08-12-2026\n4.3K\nMüraciət et\nRəqəmsal Marketinq və Onlayn Satış üzrə Menecer\nPro\nKaraca ● Bakı, Azərbaycan\n28-11-2026\n5K\nMüraciət et\nHiring with",
+      "summary": "Vakansiyalar Şirkətlər Kateqoriyalar Ana səhifə / Şirkətlər / Kontakt Home / Fəhlə (Rəqəmsal anbar) Fəhlə (Rəqəmsal anbar) Kontakt Home Binəqədi, Bakı, Azərbaycan Tam ştat 11-12-2026 6.6K Müraciət et Təsvir Vəzifə öhdəlikləri: Anbara daxil olan yüklərin boşaldılması; Məhsulların çeşidlənməsi; Məhsullara holoqramların vurulması; Anbardan çıxan maşınların yüklənməsi; Anbar daxili digər tapşırıqların yerinə yetirilməsi; Şirkət məhsullarının təhlükəsizlik və təmizliyinin qorunub saxlanılması. İş şəraiti: 6 gün iş 1 gün istirahət. Tələblər Tələblər: Fiziki cəhətdən sağlam; Kollektivdə komanda şəkli",
+      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nFəhlə (Rəqəmsal anbar)\nFəhlə (Rəqəmsal anbar)\nKontakt Home\nBinəqədi, Bakı, Azərbaycan\nTam ştat\n11-12-2026\n6.6K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nAnbara daxil olan yüklərin boşaldılması;\nMəhsulların çeşidlənməsi;\nMəhsullara holoqramların vurulması;\nAnbardan çıxan maşınların yüklənməsi;\nAnbar daxili digər tapşırıqların yerinə yetirilməsi;\nŞirkət məhsullarının təhlükəsizlik və təmizliyinin qorunub saxlanılması.\nİş şəraiti:\n6 gün iş 1 gün istirahət.\nTələblər\nTələblər:\nFiziki cəhətdən sağlam;\nKollektivdə komanda şəklində işləmə bacarığı;\nNizam intizamın olması;\nŞirkət daxili qaydalara riayət olunması;\nRəqəmsal texnikaların yüklənmə və daşınma qaydalarına bələd olması.\nVakansiya haqqında\nSon tarix\n2027 M01 10\nPaylaşılıb\n2026 M12 11\nVakansiya növü\nTam ştat\nƏmək haqqı\n600 - 800 AZN\nKateqoriya\nLogistika və nəqliyyat\nOxşar vakansiyalar\nBütün vakansiyalar\nПеший специалист/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n11-12-2026\n1.1K\nMüraciət et\nRəqəmsal Marketinq və Onlayn Satış üzrə Menecer\nPro\nKaraca ● Bakı, Azərbaycan\n28-11-2026\n5.1K\nMüraciət et\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n5K\nMüraciət et\nHiring with",
       "requirements": [
         "Fiziki cəhətdən sağlam;",
         "Kollektivdə komanda şəklində işləmə bacarığı;",
@@ -9157,42 +8814,12 @@
       "source": "Glorri"
     },
     {
-      "externalId": "abc-telecom:43100140",
-      "title": "Mağaza anbar işçisi (Qəbələ)",
-      "company": "ABC Telecom",
-      "location": "Gebele, Azərbaycan",
-      "summary": "Vakansiyalar Şirkətlər Kateqoriyalar Ana səhifə / Şirkətlər / Kontakt Home / Mağaza anbar işçisi (Qəbələ) Mağaza anbar işçisi (Qəbələ) Kontakt Home Gebele, Azerbaijan Tam ştat 10-12-2026 802 Müraciət et Təsvir Vəzifə öhdəlikləri: Mağazaya daxil olan malların boşaldılması və yerləşdirilməsi; Təhlükəsizlik qaydalarına riayət olunması; Rəhbərlik tərəfindən verilən digər tapşırıqların yerinə yetirilməsi. İş şəraiti: İş qrafiki: 6 gün iş, 1 gün istirahət; Əmək haqqı: 570 AZN Ünvan: Qəbələ Tələblər Fiziki cəhətdən sağlam və güclü; Məsuliyyətli, punktual, komandada işləmə bacarığı. Vakansiya haqqında",
-      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nMağaza anbar işçisi (Qəbələ)\nMağaza anbar işçisi (Qəbələ)\nKontakt Home\nGebele, Azerbaijan\nTam ştat\n10-12-2026\n802\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nMağazaya daxil olan malların boşaldılması və yerləşdirilməsi;\nTəhlükəsizlik qaydalarına riayət olunması;\nRəhbərlik tərəfindən verilən digər tapşırıqların yerinə yetirilməsi.\nİş şəraiti:\nİş qrafiki: 6 gün iş, 1 gün istirahət;\nƏmək haqqı: 570 AZN\nÜnvan: Qəbələ\nTələblər\nFiziki cəhətdən sağlam və güclü;\nMəsuliyyətli, punktual, komandada işləmə bacarığı.\nVakansiya haqqında\nSon tarix\n2027 M01 9\nPaylaşılıb\n2026 M12 10\nVakansiya növü\nTam ştat\nKateqoriya\nSatış və müştəri xidmətləri\nOxşar vakansiyalar\nBütün vakansiyalar\nAnbar xidmət işçisi\nPro\nBarkod Electronics ● Bakı, Azərbaycan\n02-12-2026\n8.7K\nMüraciət et\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n4.9K\nMüraciət et\nПеший специалист/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n11-12-2026\n1K\nMüraciət et\nSatış məsləhətçisi (Kürdəmir)\nKontakt Home ● Kürdəmir, Azərbaycan\nBu gün\n2.4K\nMüraciət et\nSatış Məsləhətçisi (Beyləqan)\nKontakt Home ● Beyləqan, Azərbaycan\nBu gün\n3.8K\nMüraciət et\nHiring with",
-      "requirements": [
-        "Fiziki cəhətdən sağlam və güclü;",
-        "Məsuliyyətli, punktual, komandada işləmə bacarığı."
-      ],
-      "responsibilities": [
-        "Mağazaya daxil olan malların boşaldılması və yerləşdirilməsi;",
-        "Təhlükəsizlik qaydalarına riayət olunması;",
-        "Rəhbərlik tərəfindən verilən digər tapşırıqların yerinə yetirilməsi."
-      ],
-      "benefits": [],
-      "skills": [],
-      "employmentType": "Full-time",
-      "experienceLevel": null,
-      "workMode": null,
-      "salaryMin": 570,
-      "salaryMax": 570,
-      "salaryCurrency": "AZN",
-      "deadline": "2027 M01 9",
-      "postedAt": "2026 M12 10",
-      "url": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-magaza-anbar-iscisi-qebele-43100140",
-      "applyUrl": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-magaza-anbar-iscisi-qebele-43100140/apply?",
-      "source": "Glorri"
-    },
-    {
       "externalId": "abc-telecom:12005",
       "title": "Satış məsləhətçisi (Ağstafa)",
       "company": "ABC Telecom",
       "location": "Ağstafa, Azərbaycan",
-      "summary": "Vakansiyalar Şirkətlər Kateqoriyalar Ana səhifə / Şirkətlər / Kontakt Home / Satış məsləhətçisi (Ağstafa) Satış məsləhətçisi (Ağstafa) Kontakt Home Ağstafa, Azərbaycan Tam ştat 10-12-2026 5.1K Müraciət et Təsvir Vəzifə öhdəlikləri: Şirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi; Satışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi; Müştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi; Müştərinin",
-      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nSatış məsləhətçisi (Ağstafa)\nSatış məsləhətçisi (Ağstafa)\nKontakt Home\nAğstafa, Azərbaycan\nTam ştat\n10-12-2026\n5.1K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nŞirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi;\nSatışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi;\nMüştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi;\nMüştərinin tələbatına uyğun olaraq müştəriyə düzgün seçim etməkdə köməklik göstərilməsi;\nMağaza direktorunun tapşırıqlarının vaxtında və tələb olunan qaydada yerinə yetirilməsi.\nİş şəraiti:\nİş qrafiki: Növbəli;\nŞirkət məhsullarını endirimlə əldə etmək imkanı;\nŞirkət daxili təlim və inkişaf imkanları;\nKaryera yüksəlişi imkanı;\nSatış sahəsində nailiyyətlərə görə bonus və mükafatlar.\nTələblər\nTələblər:\nAzərbaycan dilini səlis, rus dili arzu olunandır;\nSatış təcrübəsi arzu olunandır;\nAktiv, çevik, ünsiyyətcil və məsuliyyətli;\nSatış qabiliyyəti.\nVakansiya haqqında\nSon tarix\n2027 M01 9\nPaylaşılıb\n2026 M12 10\nVakansiya növü\nTam ştat\nKateqoriya\nSatış və müştəri xidmətləri\nOxşar vakansiyalar\nBütün vakansiyalar\nAnbar xidmət işçisi\nPro\nBarkod Electronics ● Bakı, Azərbaycan\n02-12-2026\n8.7K\nMüraciət et\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n4.9K\nMüraciət et\nПеший специалист/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n11-12-2026\n1K\nMüraciət et\nSatış məsləhətçisi (Kürdəmir)\nKontakt Home ● Kürdəmir, Azərbaycan\nBu gün\n2.4K\nMüraciət et\nSatış Məsləhətçisi (Beyləqan)\nKontakt Home ● Beyləqan, Azərbaycan\nBu gün\n3.8K\nMüraciət et\nHiring with",
+      "summary": "Vakansiyalar Şirkətlər Kateqoriyalar Ana səhifə / Şirkətlər / Kontakt Home / Satış məsləhətçisi (Ağstafa) Satış məsləhətçisi (Ağstafa) Kontakt Home Ağstafa, Azərbaycan Tam ştat 10-12-2026 5.2K Müraciət et Təsvir Vəzifə öhdəlikləri: Şirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi; Satışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi; Müştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi; Müştərinin",
+      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nSatış məsləhətçisi (Ağstafa)\nSatış məsləhətçisi (Ağstafa)\nKontakt Home\nAğstafa, Azərbaycan\nTam ştat\n10-12-2026\n5.2K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nŞirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi;\nSatışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi;\nMüştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi;\nMüştərinin tələbatına uyğun olaraq müştəriyə düzgün seçim etməkdə köməklik göstərilməsi;\nMağaza direktorunun tapşırıqlarının vaxtında və tələb olunan qaydada yerinə yetirilməsi.\nİş şəraiti:\nİş qrafiki: Növbəli;\nŞirkət məhsullarını endirimlə əldə etmək imkanı;\nŞirkət daxili təlim və inkişaf imkanları;\nKaryera yüksəlişi imkanı;\nSatış sahəsində nailiyyətlərə görə bonus və mükafatlar.\nTələblər\nTələblər:\nAzərbaycan dilini səlis, rus dili arzu olunandır;\nSatış təcrübəsi arzu olunandır;\nAktiv, çevik, ünsiyyətcil və məsuliyyətli;\nSatış qabiliyyəti.\nVakansiya haqqında\nSon tarix\n2027 M01 9\nPaylaşılıb\n2026 M12 10\nVakansiya növü\nTam ştat\nKateqoriya\nSatış və müştəri xidmətləri\nOxşar vakansiyalar\nBütün vakansiyalar\nAnbar xidmət işçisi\nPro\nBarkod Electronics ● Bakı, Azərbaycan\n02-12-2026\n9.6K\nMüraciət et\nRəqəmsal Marketinq və Onlayn Satış üzrə Menecer\nPro\nKaraca ● Bakı, Azərbaycan\n28-11-2026\n5.1K\nMüraciət et\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n5K\nMüraciət et\nHiring with",
       "requirements": [
         "Azərbaycan dilini səlis, rus dili arzu olunandır;",
         "Satış təcrübəsi arzu olunandır;",
@@ -9326,39 +8953,6 @@
       "source": "Glorri"
     },
     {
-      "externalId": "abc-telecom:44035",
-      "title": "Fəhlə (Məişət anbarı)",
-      "company": "ABC Telecom",
-      "location": "Binəqədi, Bakı, Azərbaycan",
-      "summary": "Vakansiyalar Şirkətlər Kateqoriyalar Ana səhifə / Şirkətlər / Kontakt Home / Fəhlə (Məişət anbarı) Fəhlə (Məişət anbarı) Kontakt Home Binəqədi, Bakı, Azərbaycan Tam ştat 09-12-2026 13.5K Müraciət et Təsvir Vəzifə öhdəlikləri: Anbara qəbul olunan yüklərin boşaldılması, çeşidlənməsi və rəflərə yerləşdirilməsi; Göndəriləcək sifarişlər üzrə məhsulların yığımı, lazımi yerə daşınması və nəqliyyat vasitəsinə yüklənməsi; Məhsulların daşınmasında və anbar daxilində təhlükəsizlik qaydasına riayyət olunması; Rəhbərin tapşırığı ilə işə aid digər əməliyyatların icrası. İş şəraiti: İş günləri: 6 gün iş, 1 g",
-      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nFəhlə (Məişət anbarı)\nFəhlə (Məişət anbarı)\nKontakt Home\nBinəqədi, Bakı, Azərbaycan\nTam ştat\n09-12-2026\n13.5K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nAnbara qəbul olunan yüklərin boşaldılması, çeşidlənməsi və rəflərə yerləşdirilməsi;\nGöndəriləcək sifarişlər üzrə məhsulların yığımı, lazımi yerə daşınması və nəqliyyat vasitəsinə yüklənməsi;\nMəhsulların daşınmasında və anbar daxilində təhlükəsizlik qaydasına riayyət olunması;\nRəhbərin tapşırığı ilə işə aid digər əməliyyatların icrası.\nİş şəraiti:\nİş günləri: 6 gün iş, 1 gün istirahət;\nNövbəli iş qrafiki: 09:00-17:00 / 13:00-21:00\nQeyd: İş yeri Binəqədi ərazisindədir.\nTələblər\nTələblər:\nAğır çəkili və iri qabaritli yükləri, o cümlədən məişət texnikasını qaldıra və daşıya bilməli;\nNizam-intizamlı;\nFiziki cəhətdən sağlam;\nMəişət texnikalarının yüklənmə və daşınma qaydalarına riayət edilməsi;\nVakansiya haqqında\nSon tarix\n2027 M01 8\nPaylaşılıb\n2026 M12 9\nVakansiya növü\nTam ştat\nTəcrübə\n1 ilədək\nVəzifə dərəcəsi\nGənc mütəxəssis\nƏmək haqqı\n600 - 800 AZN\nKateqoriya\nLogistika və nəqliyyat\nOxşar vakansiyalar\nBütün vakansiyalar\nY\nSatış üzrə mütəxəssis\nPro\nYunik Furniture MMC ● Bakı, Azərbaycan\n18-11-2026\n5.3K\nMüraciət et\nZ\n1C Proqramlaşdırma üzrə Mütəxəssis (Şirvan şəhəri)\nPro\nZeytun Pharmaceuticals MMC ● Şirvan, Azərbaycan\n08-12-2026\n4.3K\nMüraciət et\nRəqəmsal Marketinq və Onlayn Satış üzrə Menecer\nPro\nKaraca ● Bakı, Azərbaycan\n28-11-2026\n5K\nMüraciət et\nHiring with",
-      "requirements": [
-        "Ağır çəkili və iri qabaritli yükləri, o cümlədən məişət texnikasını qaldıra və daşıya bilməli;",
-        "Nizam-intizamlı;",
-        "Fiziki cəhətdən sağlam;",
-        "Məişət texnikalarının yüklənmə və daşınma qaydalarına riayət edilməsi;"
-      ],
-      "responsibilities": [
-        "Anbara qəbul olunan yüklərin boşaldılması, çeşidlənməsi və rəflərə yerləşdirilməsi;",
-        "Göndəriləcək sifarişlər üzrə məhsulların yığımı, lazımi yerə daşınması və nəqliyyat vasitəsinə yüklənməsi;",
-        "Məhsulların daşınmasında və anbar daxilində təhlükəsizlik qaydasına riayyət olunması;",
-        "Rəhbərin tapşırığı ilə işə aid digər əməliyyatların icrası."
-      ],
-      "benefits": [],
-      "skills": [],
-      "employmentType": "Full-time",
-      "experienceLevel": null,
-      "workMode": null,
-      "salaryMin": 600,
-      "salaryMax": 800,
-      "salaryCurrency": "AZN",
-      "deadline": "2027 M01 8",
-      "postedAt": "2026 M12 9",
-      "url": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-fehle-meiset-anbari-44035",
-      "applyUrl": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-fehle-meiset-anbari-44035/apply?",
-      "source": "Glorri"
-    },
-    {
       "externalId": "abc-telecom:17519",
       "title": "İradların həlli üzrə inzibatçı",
       "company": "ABC Telecom",
@@ -9406,7 +9000,7 @@
       "company": "ABC Telecom",
       "location": "Samux, Azərbaycan",
       "summary": "Vakansiyalar Şirkətlər Kateqoriyalar Ana səhifə / Şirkətlər / Kontakt Home / Satış məsləhətçisi (Samux) Satış məsləhətçisi (Samux) Kontakt Home Samux, Azərbaycan Tam ştat 09-12-2026 3.6K Müraciət et Təsvir Vəzifə öhdəlikləri: Şirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi; Satışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi; Müştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi; Müştərinin tələb",
-      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nSatış məsləhətçisi (Samux)\nSatış məsləhətçisi (Samux)\nKontakt Home\nSamux, Azərbaycan\nTam ştat\n09-12-2026\n3.6K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nŞirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi;\nSatışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi;\nMüştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi;\nMüştərinin tələbatına uyğun olaraq müştəriyə düzgün seçim etməkdə köməklik göstərilməsi;\nMağaza direktorunun tapşırıqlarının vaxtında və tələb olunan qaydada yerinə yetirilməsi.\nİş şəraiti:\nİş qrafiki: Növbəli;\nŞirkət məhsullarını endirimlə əldə etmək imkanı;\nŞirkət daxili təlim və inkişaf imkanları;\nKaryera yüksəlişi imkanı;\nSatış sahəsində nailiyyətlərə görə bonus və mükafatlar.\nTələblər\nTələblər:\nAzərbaycan dilini səlis, rus dili arzu olunandır;\nSatış təcrübəsi arzu olunandır;\nAktiv, çevik, ünsiyyətcil və məsuliyyətli;\nSatış qabiliyyəti.\nVakansiya haqqında\nSon tarix\n2027 M01 8\nPaylaşılıb\n2026 M12 9\nVakansiya növü\nTam ştat\nKateqoriya\nSatış və müştəri xidmətləri\nOxşar vakansiyalar\nBütün vakansiyalar\nAnbar xidmət işçisi\nPro\nBarkod Electronics ● Bakı, Azərbaycan\n02-12-2026\n8.7K\nMüraciət et\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n4.9K\nMüraciət et\nПеший специалист/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n11-12-2026\n1K\nMüraciət et\nSatış məsləhətçisi (Kürdəmir)\nKontakt Home ● Kürdəmir, Azərbaycan\nBu gün\n2.4K\nMüraciət et\nSatış Məsləhətçisi (Beyləqan)\nKontakt Home ● Beyləqan, Azərbaycan\nBu gün\n3.8K\nMüraciət et\nHiring with",
+      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nSatış məsləhətçisi (Samux)\nSatış məsləhətçisi (Samux)\nKontakt Home\nSamux, Azərbaycan\nTam ştat\n09-12-2026\n3.6K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nŞirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi;\nSatışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi;\nMüştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi;\nMüştərinin tələbatına uyğun olaraq müştəriyə düzgün seçim etməkdə köməklik göstərilməsi;\nMağaza direktorunun tapşırıqlarının vaxtında və tələb olunan qaydada yerinə yetirilməsi.\nİş şəraiti:\nİş qrafiki: Növbəli;\nŞirkət məhsullarını endirimlə əldə etmək imkanı;\nŞirkət daxili təlim və inkişaf imkanları;\nKaryera yüksəlişi imkanı;\nSatış sahəsində nailiyyətlərə görə bonus və mükafatlar.\nTələblər\nTələblər:\nAzərbaycan dilini səlis, rus dili arzu olunandır;\nSatış təcrübəsi arzu olunandır;\nAktiv, çevik, ünsiyyətcil və məsuliyyətli;\nSatış qabiliyyəti.\nVakansiya haqqında\nSon tarix\n2027 M01 8\nPaylaşılıb\n2026 M12 9\nVakansiya növü\nTam ştat\nKateqoriya\nSatış və müştəri xidmətləri\nOxşar vakansiyalar\nBütün vakansiyalar\nAnbar xidmət işçisi\nPro\nBarkod Electronics ● Bakı, Azərbaycan\n02-12-2026\n9.6K\nMüraciət et\nRəqəmsal Marketinq və Onlayn Satış üzrə Menecer\nPro\nKaraca ● Bakı, Azərbaycan\n28-11-2026\n5.1K\nMüraciət et\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n5K\nMüraciət et\nHiring with",
       "requirements": [
         "Azərbaycan dilini səlis, rus dili arzu olunandır;",
         "Satış təcrübəsi arzu olunandır;",
@@ -9474,7 +9068,7 @@
       "company": "ABC Telecom",
       "location": "Cəlilabad, Azərbaycan",
       "summary": "Vakansiyalar Şirkətlər Kateqoriyalar Ana səhifə / Şirkətlər / Kontakt Home / Satış Məsləhətçisi (Cəlilabad) Satış Məsləhətçisi (Cəlilabad) Kontakt Home Cəlilabad, Azərbaycan Tam ştat 08-12-2026 9.6K Müraciət et Təsvir Vəzifə öhdəlikləri: Şirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi; Satışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi; Müştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi; Müşt",
-      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nSatış Məsləhətçisi (Cəlilabad)\nSatış Məsləhətçisi (Cəlilabad)\nKontakt Home\nCəlilabad, Azərbaycan\nTam ştat\n08-12-2026\n9.6K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nŞirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi;\nSatışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi;\nMüştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi;\nMüştərinin tələbatına uyğun olaraq müştəriyə düzgün seçim etməkdə köməklik göstərilməsi;\nMağaza direktorunun tapşırıqlarının vaxtında və tələb olunan qaydada yerinə yetirilməsi.\nİş şəraiti:\nİş qrafiki: Növbəli;\nŞirkət məhsullarını endirimlə əldə etmək imkanı;\nŞirkət daxili təlim və inkişaf imkanları;\nKaryera yüksəlişi imkanı;\nSatış sahəsində nailiyyətlərə görə bonus və mükafatlar.\nTələblər\nAzərbaycan dilini səlis, rus dili arzu olunandır;\nSatış təcrübəsi arzu olunandır;\nAktiv, çevik, ünsiyyətcil və məsuliyyətli;\nSatış qabiliyyəti.\nVakansiya haqqında\nSon tarix\n2027 M01 7\nPaylaşılıb\n2026 M12 8\nVakansiya növü\nTam ştat\nKateqoriya\nSatış və müştəri xidmətləri\nOxşar vakansiyalar\nBütün vakansiyalar\nAnbar xidmət işçisi\nPro\nBarkod Electronics ● Bakı, Azərbaycan\n02-12-2026\n8.7K\nMüraciət et\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n4.9K\nMüraciət et\nПеший специалист/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n11-12-2026\n1K\nMüraciət et\nSatış məsləhətçisi (Kürdəmir)\nKontakt Home ● Kürdəmir, Azərbaycan\nBu gün\n2.4K\nMüraciət et\nSatış Məsləhətçisi (Beyləqan)\nKontakt Home ● Beyləqan, Azərbaycan\nBu gün\n3.8K\nMüraciət et\nHiring with",
+      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nSatış Məsləhətçisi (Cəlilabad)\nSatış Məsləhətçisi (Cəlilabad)\nKontakt Home\nCəlilabad, Azərbaycan\nTam ştat\n08-12-2026\n9.6K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nŞirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi;\nSatışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi;\nMüştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi;\nMüştərinin tələbatına uyğun olaraq müştəriyə düzgün seçim etməkdə köməklik göstərilməsi;\nMağaza direktorunun tapşırıqlarının vaxtında və tələb olunan qaydada yerinə yetirilməsi.\nİş şəraiti:\nİş qrafiki: Növbəli;\nŞirkət məhsullarını endirimlə əldə etmək imkanı;\nŞirkət daxili təlim və inkişaf imkanları;\nKaryera yüksəlişi imkanı;\nSatış sahəsində nailiyyətlərə görə bonus və mükafatlar.\nTələblər\nAzərbaycan dilini səlis, rus dili arzu olunandır;\nSatış təcrübəsi arzu olunandır;\nAktiv, çevik, ünsiyyətcil və məsuliyyətli;\nSatış qabiliyyəti.\nVakansiya haqqında\nSon tarix\n2027 M01 7\nPaylaşılıb\n2026 M12 8\nVakansiya növü\nTam ştat\nKateqoriya\nSatış və müştəri xidmətləri\nOxşar vakansiyalar\nBütün vakansiyalar\nAnbar xidmət işçisi\nPro\nBarkod Electronics ● Bakı, Azərbaycan\n02-12-2026\n9.6K\nMüraciət et\nRəqəmsal Marketinq və Onlayn Satış üzrə Menecer\nPro\nKaraca ● Bakı, Azərbaycan\n28-11-2026\n5.1K\nMüraciət et\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n5K\nMüraciət et\nHiring with",
       "requirements": [
         "Azərbaycan dilini səlis, rus dili arzu olunandır;",
         "Satış təcrübəsi arzu olunandır;",
@@ -9503,41 +9097,39 @@
       "source": "Glorri"
     },
     {
-      "externalId": "abc-telecom:41229",
-      "title": "Operator (Binəqədi)",
+      "externalId": "abc-telecom:4490",
+      "title": "Onlayn sifariş üzrə məsləhətçi",
       "company": "ABC Telecom",
-      "location": "Binəqədi, Bakı, Azərbaycan",
-      "summary": "Daxil olan telefon zənglərinin cavablandırılması; Sistem üzrə zənglərin qeydiyyatının aparılması; Müştərilərin məhsul və xidmətlərlə bağlı konsultasiya edilməsi; Müştərilərin şikayət, təklif və tövsiyyələrinin dinlənilməsi və ya müvafiq şəxsə yönləndirilməsi. Çatdırılmalar haqqında müştərilərin məlumatlandırılması Rəhbərlik tərəfindən verilmiş digər tapşırıqların icra edilməsi",
-      "description": "Daxil olan telefon zənglərinin cavablandırılması;\nSistem üzrə zənglərin qeydiyyatının aparılması;\nMüştərilərin məhsul və xidmətlərlə bağlı konsultasiya edilməsi;\nMüştərilərin şikayət, təklif və tövsiyyələrinin dinlənilməsi və ya müvafiq şəxsə yönləndirilməsi.\nÇatdırılmalar haqqında müştərilərin məlumatlandırılması\nRəhbərlik tərəfindən verilmiş digər tapşırıqların icra edilməsi",
+      "location": "Süleyman Sani Axundov küçəsi, Bakı, Azərbaycan",
+      "summary": "Sayt üzərindən canlı çata daxil olan müştərilərin sifariş və sorğularının cavablandırılması və müvafiq qaydalara əsasən yönləndirilməsi; Satışla bağlı müştəri təlabatını düzgün şəkildə aşkar edib, satış qaydalarına əsasən satışın həyata keçirilməsi; Müştəri məmnuniyyətini təmin edərək səmərəli və nəzakətli cavabların yazılması; İlkin hissəvi satış şərtləri, kampaniyalar və endirimlər barədə müştərilərin düzgün məlumatlandırılması. Rəhbərlik tərəfindən təyin olunan satış və müştəri məmnuniyyəti hədəflərinə çatması.",
+      "description": "Sayt üzərindən canlı çata daxil olan müştərilərin sifariş və sorğularının cavablandırılması və müvafiq qaydalara əsasən yönləndirilməsi;\nSatışla bağlı müştəri təlabatını düzgün şəkildə aşkar edib, satış qaydalarına əsasən satışın həyata keçirilməsi; Müştəri məmnuniyyətini təmin edərək səmərəli və nəzakətli cavabların yazılması;\nİlkin hissəvi satış şərtləri, kampaniyalar və endirimlər barədə müştərilərin düzgün məlumatlandırılması.\nRəhbərlik tərəfindən təyin olunan satış və müştəri məmnuniyyəti hədəflərinə çatması.",
       "requirements": [
-        "Səlis Azərbaycan və Rus dili biliyi;",
-        "Müştərilərlə ünsiyyət qurma bacarığı;",
-        "Səlis və aydın intonasiya ilə danışıq bacarığı;",
-        "Məsuliyyətlilik və inkişafa meyillilik;",
-        "Stresə davamlılıq;",
-        "Emosiyalarını idarə etmə bacarığı;",
-        "Kollektivdə komanda ilə işləmə bacarığı."
+        "Mebel və tekstil və ya Məişət texnikası məhsullarının satışında minimum 6 ay iş təcrübəsi;",
+        "Azərbaycan dili səlis, rus dili üstünlükdür;",
+        "Yüksək yazılı ünsiyyət bacarığı;",
+        "Müştəri yönümlülük və kollektivlə işləmə bacarığı;",
+        "Kompüter və ofis proqramları (MS Office, Google Sheets və s.) ilə işləmək bacarığı;",
+        "Aktiv, çevik, ünsiyyətcil və məsuliyyətli olmalı;",
+        "Ali təhsil arzuolunandır."
       ],
       "responsibilities": [
-        "Daxil olan telefon zənglərinin cavablandırılması;",
-        "Sistem üzrə zənglərin qeydiyyatının aparılması;",
-        "Müştərilərin məhsul və xidmətlərlə bağlı konsultasiya edilməsi;",
-        "Müştərilərin şikayət, təklif və tövsiyyələrinin dinlənilməsi və ya müvafiq şəxsə yönləndirilməsi.",
-        "Çatdırılmalar haqqında müştərilərin məlumatlandırılması",
-        "Rəhbərlik tərəfindən verilmiş digər tapşırıqların icra edilməsi"
+        "Sayt üzərindən canlı çata daxil olan müştərilərin sifariş və sorğularının cavablandırılması və müvafiq qaydalara əsasən yönləndirilməsi;",
+        "Satışla bağlı müştəri təlabatını düzgün şəkildə aşkar edib, satış qaydalarına əsasən satışın həyata keçirilməsi; Müştəri məmnuniyyətini təmin edərək səmərəli və nəzakətli cavabların yazılması;",
+        "İlkin hissəvi satış şərtləri, kampaniyalar və endirimlər barədə müştərilərin düzgün məlumatlandırılması.",
+        "Rəhbərlik tərəfindən təyin olunan satış və müştəri məmnuniyyəti hədəflərinə çatması."
       ],
       "benefits": [],
       "skills": [],
       "employmentType": "Full-time",
-      "experienceLevel": "Junior",
+      "experienceLevel": null,
       "workMode": null,
       "salaryMin": null,
       "salaryMax": null,
       "salaryCurrency": null,
-      "deadline": "2027 M01 7",
-      "postedAt": "2026 M12 8",
-      "url": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-operator-bineqedi-41229",
-      "applyUrl": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-operator-bineqedi-41229/apply?",
+      "deadline": "2027 M01 6",
+      "postedAt": "2026 M12 7",
+      "url": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-onlayn-sifaris-uzre-meslehetci-4490",
+      "applyUrl": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-onlayn-sifaris-uzre-meslehetci-4490/apply?",
       "source": "Glorri"
     },
     {
@@ -9767,8 +9359,8 @@
       "title": "Sürücü (Çatdırılma xidmətləri üzrə - İsuzu / Yük avtomobili )",
       "company": "ABC Telecom",
       "location": "Binəqədi, Bakı, Azərbaycan",
-      "summary": "Vakansiyalar Şirkətlər Kateqoriyalar Ana səhifə / Şirkətlər / Kontakt Home / Sürücü (Çatdırılma xidmətləri üzrə - İsuzu / Yük avtomobili ) Sürücü (Çatdırılma xidmətləri üzrə - İsuzu / Yük avtomobili ) Kontakt Home Binəqədi, Bakı, Azərbaycan Tam ştat 04-12-2026 31.7K Müraciət et Təsvir Vəzifə öhdəlikləri: Məişət və mebel məhsullarının çatdırılmasının həyata keçirilməsi; Müştəri ilə təhvil-təslim prosesinin həyata keçirilməsi; Yol hərəkəti və təhlükəsizlik qaydalarına əməl edilməsi; Rəhbərlik tərəfindən verilən digər tapşırıqların yerinə yetirilməsi. İş şəraiti İş qrafiki: 6 gün iş, 1 gün istira",
-      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nSürücü (Çatdırılma xidmətləri üzrə - İsuzu / Yük avtomobili )\nSürücü (Çatdırılma xidmətləri üzrə - İsuzu / Yük avtomobili )\nKontakt Home\nBinəqədi, Bakı, Azərbaycan\nTam ştat\n04-12-2026\n31.7K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nMəişət və mebel məhsullarının çatdırılmasının həyata keçirilməsi;\nMüştəri ilə təhvil-təslim prosesinin həyata keçirilməsi;\nYol hərəkəti və təhlükəsizlik qaydalarına əməl edilməsi;\nRəhbərlik tərəfindən verilən digər tapşırıqların yerinə yetirilməsi.\nİş şəraiti\nİş qrafiki: 6 gün iş, 1 gün istirahət;\nİş rejimi: Növbəli iş qrafiki;\nServis: 20 Yanvar və Koroğlu metro stansiyalarından şirkət tərəfindən servis təmin olunur;\nİş yeri: Abşeron Logistika Mərkəzi.\nTələblər\nTələblər:\nSürücülük vəsiqəsi (BC kateqoriya);\nSürücülük təcrübəsi (minimüm 5il);\nYük avtomobili idarəetməsi təcrübəsi (minimal 2 il)\nYükləmə, boşaltma və daşınma qaydaları üzrə biliklər;\nSəlis Azərbaycan dili bilikləri, Rus dili biliyi arzu olunandır;\nƏrazini yaxşı tanıması vacibdir;\nFiziki cəhətdən sağlam;\nMəsulliyyətli, punktual, komandada işləmək bacarığı.\nVakansiya haqqında\nSon tarix\n2027 M01 3\nPaylaşılıb\n2026 M12 4\nVakansiya növü\nTam ştat\nTəcrübə\n5-8 il\nƏmək haqqı\n600 - AZN\nKateqoriya\nXidmət sahələri\nOxşar vakansiyalar\nBütün vakansiyalar\nY\nSatış üzrə mütəxəssis\nPro\nYunik Furniture MMC ● Bakı, Azərbaycan\n18-11-2026\n5.3K\nMüraciət et\nZ\n1C Proqramlaşdırma üzrə Mütəxəssis (Şirvan şəhəri)\nPro\nZeytun Pharmaceuticals MMC ● Şirvan, Azərbaycan\n08-12-2026\n4.3K\nMüraciət et\nRəqəmsal Marketinq və Onlayn Satış üzrə Menecer\nPro\nKaraca ● Bakı, Azərbaycan\n28-11-2026\n5K\nMüraciət et\nHiring with",
+      "summary": "Vakansiyalar Şirkətlər Kateqoriyalar Ana səhifə / Şirkətlər / Kontakt Home / Sürücü (Çatdırılma xidmətləri üzrə - İsuzu / Yük avtomobili ) Sürücü (Çatdırılma xidmətləri üzrə - İsuzu / Yük avtomobili ) Kontakt Home Binəqədi, Bakı, Azərbaycan Tam ştat 04-12-2026 31.8K Müraciət et Təsvir Vəzifə öhdəlikləri: Məişət və mebel məhsullarının çatdırılmasının həyata keçirilməsi; Müştəri ilə təhvil-təslim prosesinin həyata keçirilməsi; Yol hərəkəti və təhlükəsizlik qaydalarına əməl edilməsi; Rəhbərlik tərəfindən verilən digər tapşırıqların yerinə yetirilməsi. İş şəraiti İş qrafiki: 6 gün iş, 1 gün istira",
+      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nSürücü (Çatdırılma xidmətləri üzrə - İsuzu / Yük avtomobili )\nSürücü (Çatdırılma xidmətləri üzrə - İsuzu / Yük avtomobili )\nKontakt Home\nBinəqədi, Bakı, Azərbaycan\nTam ştat\n04-12-2026\n31.8K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nMəişət və mebel məhsullarının çatdırılmasının həyata keçirilməsi;\nMüştəri ilə təhvil-təslim prosesinin həyata keçirilməsi;\nYol hərəkəti və təhlükəsizlik qaydalarına əməl edilməsi;\nRəhbərlik tərəfindən verilən digər tapşırıqların yerinə yetirilməsi.\nİş şəraiti\nİş qrafiki: 6 gün iş, 1 gün istirahət;\nİş rejimi: Növbəli iş qrafiki;\nServis: 20 Yanvar və Koroğlu metro stansiyalarından şirkət tərəfindən servis təmin olunur;\nİş yeri: Abşeron Logistika Mərkəzi.\nTələblər\nTələblər:\nSürücülük vəsiqəsi (BC kateqoriya);\nSürücülük təcrübəsi (minimüm 5il);\nYük avtomobili idarəetməsi təcrübəsi (minimal 2 il)\nYükləmə, boşaltma və daşınma qaydaları üzrə biliklər;\nSəlis Azərbaycan dili bilikləri, Rus dili biliyi arzu olunandır;\nƏrazini yaxşı tanıması vacibdir;\nFiziki cəhətdən sağlam;\nMəsulliyyətli, punktual, komandada işləmək bacarığı.\nVakansiya haqqında\nSon tarix\n2027 M01 3\nPaylaşılıb\n2026 M12 4\nVakansiya növü\nTam ştat\nTəcrübə\n5-8 il\nƏmək haqqı\n600 - AZN\nKateqoriya\nXidmət sahələri\nOxşar vakansiyalar\nBütün vakansiyalar\nZ\n1C Proqramlaşdırma üzrə Mütəxəssis (Şirvan şəhəri)\nPro\nZeytun Pharmaceuticals MMC ● Şirvan, Azərbaycan\n08-12-2026\n4.5K\nMüraciət et\nAnbar xidmət işçisi\nPro\nBarkod Electronics ● Bakı, Azərbaycan\n02-12-2026\n9.6K\nMüraciət et\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n5K\nMüraciət et\nHiring with",
       "requirements": [
         "Sürücülük vəsiqəsi (BC kateqoriya);",
         "Sürücülük təcrübəsi (minimüm 5il);",
@@ -9961,7 +9553,7 @@
       "company": "ABC Telecom",
       "location": "Quba, Azərbaycan",
       "summary": "Vakansiyalar Şirkətlər Kateqoriyalar Ana səhifə / Şirkətlər / Kontakt Home / Xadimə (Quba) Xadimə (Quba) Kontakt Home Quba, Azərbaycan Tam ştat 02-12-2026 2.5K Müraciət et Təsvir Vəzifə öhdəlikləri: Mağaza daxili gündəlik təmizlik işlərinin aparılması; Ərazinin, zalın, ofisin, mətbəxin və s. təmizliyinə riayət edilməsi; Mağaza direktoru tərəfindən verilən digər tapşırıqların yerinə yetirilməsi. İş şəraiti: 6 gün iş, 1 gün istirahət; Tələblər Tələblər: Təmizkar və səliqəli olması; Kollektivdə işləmək və ünsiyyət qura bilmə bacarığının olması; Punktual, işinə məsuliyyətli, diqqətli olması. Vakan",
-      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nXadimə (Quba)\nXadimə (Quba)\nKontakt Home\nQuba, Azərbaycan\nTam ştat\n02-12-2026\n2.5K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nMağaza daxili gündəlik təmizlik işlərinin aparılması;\nƏrazinin, zalın, ofisin, mətbəxin və s. təmizliyinə riayət edilməsi;\nMağaza direktoru tərəfindən verilən digər tapşırıqların yerinə yetirilməsi.\nİş şəraiti:\n6 gün iş, 1 gün istirahət;\nTələblər\nTələblər:\nTəmizkar və səliqəli olması;\nKollektivdə işləmək və ünsiyyət qura bilmə bacarığının olması;\nPunktual, işinə məsuliyyətli, diqqətli olması.\nVakansiya haqqında\nSon tarix\n2027 M01 1\nPaylaşılıb\n2026 M12 2\nVakansiya növü\nTam ştat\nKateqoriya\nXidmət sahələri\nOxşar vakansiyalar\nBütün vakansiyalar\nY\nSatış üzrə mütəxəssis\nPro\nYunik Furniture MMC ● Bakı, Azərbaycan\n18-11-2026\n5.3K\nMüraciət et\nB\nAnbar xidmət işçisi\nPro\nBarkod Electronics ● Bakı, Azərbaycan\n02-12-2026\n8.7K\nMüraciət et\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n4.9K\nMüraciət et\nFəhlə (Servis)\nKontakt Home ● Binəqədi, Bakı, Azərbaycan\nDünən\n7.4K\nMüraciət et\nMağaza anbar işçisi (Fəhlə)\nKontakt Home ● Bakı, Azərbaycan\n13-12-2026\n5.9K\nMüraciət et\nHiring with",
+      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nXadimə (Quba)\nXadimə (Quba)\nKontakt Home\nQuba, Azərbaycan\nTam ştat\n02-12-2026\n2.5K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nMağaza daxili gündəlik təmizlik işlərinin aparılması;\nƏrazinin, zalın, ofisin, mətbəxin və s. təmizliyinə riayət edilməsi;\nMağaza direktoru tərəfindən verilən digər tapşırıqların yerinə yetirilməsi.\nİş şəraiti:\n6 gün iş, 1 gün istirahət;\nTələblər\nTələblər:\nTəmizkar və səliqəli olması;\nKollektivdə işləmək və ünsiyyət qura bilmə bacarığının olması;\nPunktual, işinə məsuliyyətli, diqqətli olması.\nVakansiya haqqında\nSon tarix\n2027 M01 1\nPaylaşılıb\n2026 M12 2\nVakansiya növü\nTam ştat\nKateqoriya\nXidmət sahələri\nOxşar vakansiyalar\nBütün vakansiyalar\nZ\n1C Proqramlaşdırma üzrə Mütəxəssis (Şirvan şəhəri)\nPro\nZeytun Pharmaceuticals MMC ● Şirvan, Azərbaycan\n08-12-2026\n4.5K\nMüraciət et\nAnbar xidmət işçisi\nPro\nBarkod Electronics ● Bakı, Azərbaycan\n02-12-2026\n9.6K\nMüraciət et\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n5K\nMüraciət et\nHiring with",
       "requirements": [
         "Təmizkar və səliqəli olması;",
         "Kollektivdə işləmək və ünsiyyət qura bilmə bacarığının olması;",
@@ -10018,40 +9610,6 @@
       "postedAt": "2026 M12 2",
       "url": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-satis-meslehetcisi-quba-34981",
       "applyUrl": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-satis-meslehetcisi-quba-34981/apply?",
-      "source": "Glorri"
-    },
-    {
-      "externalId": "abc-telecom:39623",
-      "title": "Satış məsləhətçisi (Goranboy)",
-      "company": "ABC Telecom",
-      "location": "Goranboy, Azərbaycan",
-      "summary": "Vakansiyalar Şirkətlər Kateqoriyalar Ana səhifə / Şirkətlər / Kontakt Home / Satış məsləhətçisi (Goranboy) Satış məsləhətçisi (Goranboy) Kontakt Home Goranboy, Azerbaijan Tam ştat 02-12-2026 2.8K Müraciət et Təsvir Vəzifə öhdəlikləri: Şirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi; Satışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi; Müştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi; Müştəri",
-      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nSatış məsləhətçisi (Goranboy)\nSatış məsləhətçisi (Goranboy)\nKontakt Home\nGoranboy, Azerbaijan\nTam ştat\n02-12-2026\n2.8K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nŞirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi;\nSatışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi;\nMüştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi;\nMüştərinin tələbatına uyğun olaraq müştəriyə düzgün seçim etməkdə köməklik göstərilməsi;\nMağaza direktorunun tapşırıqlarının vaxtında və tələb olunan qaydada yerinə yetirilməsi.\nİş şəraiti:\nİş qrafiki: Növbəli;\nŞirkət məhsullarını endirimlə əldə etmək imkanı;\nŞirkət daxili təlim və inkişaf imkanları;\nKaryera yüksəlişi imkanı;\nSatış sahəsində nailiyyətlərə görə bonus və mükafatlar.\nTələblər\nTələblər:\nAzərbaycan dilini səlis, rus dili arzuolunandır;\nSatış təcrübəsi arzuolunandır;\nAktiv, çevik, ünsiyyətcil və məsuliyyətli;\nSatış qabiliyyəti.\nVakansiya haqqında\nSon tarix\n2027 M01 1\nPaylaşılıb\n2026 M12 2\nVakansiya növü\nTam ştat\nKateqoriya\nSatış və müştəri xidmətləri\nOxşar vakansiyalar\nBütün vakansiyalar\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n4.9K\nMüraciət et\nAnbar xidmət işçisi\nPro\nBarkod Electronics ● Bakı, Azərbaycan\n02-12-2026\n8.7K\nMüraciət et\nZ\n1C Proqramlaşdırma üzrə Mütəxəssis (Şirvan şəhəri)\nPro\nZeytun Pharmaceuticals MMC ● Şirvan, Azərbaycan\n08-12-2026\n4.3K\nMüraciət et\nSatış məsləhətçisi (Kürdəmir)\nKontakt Home ● Kürdəmir, Azərbaycan\nBu gün\n2.4K\nMüraciət et\nSatış Məsləhətçisi (Beyləqan)\nKontakt Home ● Beyləqan, Azərbaycan\nBu gün\n3.8K\nMüraciət et\nHiring with",
-      "requirements": [
-        "Azərbaycan dilini səlis, rus dili arzuolunandır;",
-        "Satış təcrübəsi arzuolunandır;",
-        "Aktiv, çevik, ünsiyyətcil və məsuliyyətli;",
-        "Satış qabiliyyəti."
-      ],
-      "responsibilities": [
-        "Şirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi;",
-        "Satışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi;",
-        "Müştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi;",
-        "Müştərinin tələbatına uyğun olaraq müştəriyə düzgün seçim etməkdə köməklik göstərilməsi;",
-        "Mağaza direktorunun tapşırıqlarının vaxtında və tələb olunan qaydada yerinə yetirilməsi."
-      ],
-      "benefits": [],
-      "skills": [],
-      "employmentType": "Full-time",
-      "experienceLevel": null,
-      "workMode": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "deadline": "2027 M01 1",
-      "postedAt": "2026 M12 2",
-      "url": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-satis-meslehetcisi-goranboy-39623",
-      "applyUrl": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-satis-meslehetcisi-goranboy-39623/apply?",
       "source": "Glorri"
     },
     {
@@ -10264,41 +9822,6 @@
       "source": "Glorri"
     },
     {
-      "externalId": "abc-telecom:40531",
-      "title": "Çayçı (Nərimanov mağazası)",
-      "company": "ABC Telecom",
-      "location": "Baku, Azərbaycan",
-      "summary": "Vakansiyalar Şirkətlər Kateqoriyalar Ana səhifə / Şirkətlər / Kontakt Home / Çayçı (Nərimanov mağazası) Çayçı (Nərimanov mağazası) Kontakt Home Baku, Azerbaijan Tam ştat 29-11-2026 3.9K Müraciət et Təsvir Vəzifə öhdəlikləri: Mağazada Kredit şöbəsi, kassa və təhvil - təslim üçün ayrılmış yerlərdə gözləyən müştərilərin çay, su və kofe ilə təmin edilməsi; Mağazada çay və kofe məhsullarının sifarişi barədə müvafiq şəxslərin məlumatlandırılması; İstifadə etdiyi əşya və ləvazimatların təmizliyinin təmin edilməsi; Gözləmə zalının hər zaman təmiz saxlanılmasının təmin edilməsi. Tələblər Tələblər: Çay ",
-      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nÇayçı (Nərimanov mağazası)\nÇayçı (Nərimanov mağazası)\nKontakt Home\nBaku, Azerbaijan\nTam ştat\n29-11-2026\n3.9K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nMağazada Kredit şöbəsi, kassa və təhvil - təslim üçün ayrılmış yerlərdə gözləyən müştərilərin çay, su və kofe ilə təmin edilməsi;\nMağazada çay və kofe məhsullarının sifarişi barədə müvafiq şəxslərin məlumatlandırılması;\nİstifadə etdiyi əşya və ləvazimatların təmizliyinin təmin edilməsi;\nGözləmə zalının hər zaman təmiz saxlanılmasının təmin edilməsi.\nTələblər\nTələblər:\nÇay və kofe hazırlama aparatlarından düzgün istifadə qaydası;\nTəmizkar, gülərüz, səliqəli görünüş, ünsiyyət qurma bacarığı;\nAzərbaycan dilində səlis bilməli, Rus dili arzu olunandır;\nBu sahədə minimum 6ay iş təcrübəsi arzu olunandır;\nYaş həddi: 25-40 yaş.\nƏmək Haqqı: 500 AZN\nİş şəraiti:\nİş günləri: I-VI günlər\nVakansiya haqqında\nSon tarix\n2026 M12 29\nPaylaşılıb\n2026 M11 29\nVakansiya növü\nTam ştat\nƏmək haqqı\n500 - AZN\nKateqoriya\nSatış və müştəri xidmətləri\nOxşar vakansiyalar\nBütün vakansiyalar\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n4.9K\nMüraciət et\nAnbar xidmət işçisi\nPro\nBarkod Electronics ● Bakı, Azərbaycan\n02-12-2026\n8.7K\nMüraciət et\nZ\n1C Proqramlaşdırma üzrə Mütəxəssis (Şirvan şəhəri)\nPro\nZeytun Pharmaceuticals MMC ● Şirvan, Azərbaycan\n08-12-2026\n4.3K\nMüraciət et\nSatış məsləhətçisi (Kürdəmir)\nKontakt Home ● Kürdəmir, Azərbaycan\nBu gün\n2.4K\nMüraciət et\nSatış Məsləhətçisi (Beyləqan)\nKontakt Home ● Beyləqan, Azərbaycan\nBu gün\n3.8K\nMüraciət et\nHiring with",
-      "requirements": [
-        "Çay və kofe hazırlama aparatlarından düzgün istifadə qaydası;",
-        "Təmizkar, gülərüz, səliqəli görünüş, ünsiyyət qurma bacarığı;",
-        "Azərbaycan dilində səlis bilməli, Rus dili arzu olunandır;",
-        "Bu sahədə minimum 6ay iş təcrübəsi arzu olunandır;",
-        "Yaş həddi: 25-40 yaş.",
-        "Əmək Haqqı: 500 AZN"
-      ],
-      "responsibilities": [
-        "Mağazada Kredit şöbəsi, kassa və təhvil - təslim üçün ayrılmış yerlərdə gözləyən müştərilərin çay, su və kofe ilə təmin edilməsi;",
-        "Mağazada çay və kofe məhsullarının sifarişi barədə müvafiq şəxslərin məlumatlandırılması;",
-        "İstifadə etdiyi əşya və ləvazimatların təmizliyinin təmin edilməsi;",
-        "Gözləmə zalının hər zaman təmiz saxlanılmasının təmin edilməsi."
-      ],
-      "benefits": [],
-      "skills": [],
-      "employmentType": "Full-time",
-      "experienceLevel": null,
-      "workMode": null,
-      "salaryMin": 500,
-      "salaryMax": 500,
-      "salaryCurrency": "AZN",
-      "deadline": "2026 M12 29",
-      "postedAt": "2026 M11 29",
-      "url": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-cayci-nerimanov-magazasi-40531",
-      "applyUrl": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-cayci-nerimanov-magazasi-40531/apply?",
-      "source": "Glorri"
-    },
-    {
       "externalId": "abc-telecom:72747",
       "title": "Xadimə",
       "company": "ABC Telecom",
@@ -10442,49 +9965,12 @@
       "source": "Glorri"
     },
     {
-      "externalId": "abc-telecom:91346311",
-      "title": "Əlavə xidmətlər üzrə operator (Şamaxı)",
-      "company": "ABC Telecom",
-      "location": "Şamaxı, Azərbaycan",
-      "summary": "Kontakt Home komandamıza peşəkar komanda üzvü axtarırıq.",
-      "description": "Kontakt Home komandamıza peşəkar komanda üzvü axtarırıq.",
-      "requirements": [
-        "Səlis azərbaycan və rus dili biliyi, ingilis dili biliyi arzuolunandır;",
-        "IT sahəsində baza biliklərinə malik olmaq (proqram təminatlarının yüklənməsi, cihazların sazlanması və s.);",
-        "Rəqəmsal məhsullar (notebooklar, mobil telefonlar, proqram təminatları və s.) haqqında məlumatlı olmaq;",
-        "Komandada işləmə və yüksək ünsiyyət bacarığı;",
-        "Məsuliyyətlilik, diqqətlilik və dəqiqlik.",
-        "Aktiv və təşəbbüskar olmaq;",
-        "Elektronika və texnologiyaya maraq göstərmək;",
-        "Yenilikləri öyrənməyə və tətbiq etməyə açıq olmaq."
-      ],
-      "responsibilities": [
-        "Notebook və mobil telefonlara proqram təminatının yüklənməsi və quraşdırılması;",
-        "Müştərilərə göstərilən xidmətlər haqqında dəqiq və düzgün məlumatın verilməsi;",
-        "Komandanın satış hədəflərinə çatmasına texniki dəstək göstərilməsi;",
-        "Rəhbərlik tərəfindən verilən digər müvafiq tapşırıqların yerinə yetirilməsi."
-      ],
-      "benefits": [],
-      "skills": [],
-      "employmentType": "Full-time",
-      "experienceLevel": null,
-      "workMode": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "deadline": "2026 M12 23",
-      "postedAt": "2026 M11 23",
-      "url": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-elave-xidmetler-uzre-operator-samaxi-91346311",
-      "applyUrl": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-elave-xidmetler-uzre-operator-samaxi-91346311/apply?",
-      "source": "Glorri"
-    },
-    {
       "externalId": "abc-telecom:52286",
       "title": "Satış məsləhətçisi (Qusar)",
       "company": "ABC Telecom",
       "location": "Qusar, Azərbaycan",
       "summary": "Vakansiyalar Şirkətlər Kateqoriyalar Ana səhifə / Şirkətlər / Kontakt Home / Satış məsləhətçisi (Qusar) Satış məsləhətçisi (Qusar) Kontakt Home Qusar, Azərbaycan Tam ştat 23-11-2026 8K Müraciət et Təsvir Vəzifə öhdəlikləri: Şirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi; Satışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi; Müştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi; Müştərinin tələbat",
-      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nSatış məsləhətçisi (Qusar)\nSatış məsləhətçisi (Qusar)\nKontakt Home\nQusar, Azərbaycan\nTam ştat\n23-11-2026\n8K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nŞirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi;\nSatışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi;\nMüştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi;\nMüştərinin tələbatına uyğun olaraq müştəriyə düzgün seçim etməkdə köməklik göstərilməsi;\nMağaza direktorunun tapşırıqlarının vaxtında və tələb olunan qaydada yerinə yetirilməsi.\nİş şəraiti:\nİş qrafiki: Növbəli;\nŞirkət məhsullarını endirimlə əldə etmək imkanı;\nŞirkət daxili təlim və inkişaf imkanları;\nKaryera yüksəlişi imkanı;\nSatış sahəsində nailiyyətlərə görə bonus və mükafatlar.\nTələblər\nTələblər:\nAzərbaycan dilini səlis, rus dili arzu olunandır;\nSatış təcrübəsi arzu olunandır;\nAktiv, çevik, ünsiyyətcil və məsuliyyətli;\nSatış qabiliyyəti.\nVakansiya haqqında\nSon tarix\n2026 M12 23\nPaylaşılıb\n2026 M11 23\nVakansiya növü\nTam ştat\nKateqoriya\nSatış və müştəri xidmətləri\nOxşar vakansiyalar\nBütün vakansiyalar\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n4.9K\nMüraciət et\nAnbar xidmət işçisi\nPro\nBarkod Electronics ● Bakı, Azərbaycan\n02-12-2026\n8.7K\nMüraciət et\nZ\n1C Proqramlaşdırma üzrə Mütəxəssis (Şirvan şəhəri)\nPro\nZeytun Pharmaceuticals MMC ● Şirvan, Azərbaycan\n08-12-2026\n4.3K\nMüraciət et\nSatış məsləhətçisi (Kürdəmir)\nKontakt Home ● Kürdəmir, Azərbaycan\nBu gün\n2.4K\nMüraciət et\nSatış Məsləhətçisi (Beyləqan)\nKontakt Home ● Beyləqan, Azərbaycan\nBu gün\n3.8K\nMüraciət et\nHiring with",
+      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nSatış məsləhətçisi (Qusar)\nSatış məsləhətçisi (Qusar)\nKontakt Home\nQusar, Azərbaycan\nTam ştat\n23-11-2026\n8K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nŞirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi;\nSatışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi;\nMüştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi;\nMüştərinin tələbatına uyğun olaraq müştəriyə düzgün seçim etməkdə köməklik göstərilməsi;\nMağaza direktorunun tapşırıqlarının vaxtında və tələb olunan qaydada yerinə yetirilməsi.\nİş şəraiti:\nİş qrafiki: Növbəli;\nŞirkət məhsullarını endirimlə əldə etmək imkanı;\nŞirkət daxili təlim və inkişaf imkanları;\nKaryera yüksəlişi imkanı;\nSatış sahəsində nailiyyətlərə görə bonus və mükafatlar.\nTələblər\nTələblər:\nAzərbaycan dilini səlis, rus dili arzu olunandır;\nSatış təcrübəsi arzu olunandır;\nAktiv, çevik, ünsiyyətcil və məsuliyyətli;\nSatış qabiliyyəti.\nVakansiya haqqında\nSon tarix\n2026 M12 23\nPaylaşılıb\n2026 M11 23\nVakansiya növü\nTam ştat\nKateqoriya\nSatış və müştəri xidmətləri\nOxşar vakansiyalar\nBütün vakansiyalar\nZ\n1C Proqramlaşdırma üzrə Mütəxəssis (Şirvan şəhəri)\nPro\nZeytun Pharmaceuticals MMC ● Şirvan, Azərbaycan\n08-12-2026\n4.5K\nMüraciət et\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n5K\nMüraciət et\nПеший специалист/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n11-12-2026\n1.1K\nMüraciət et\nSatış məsləhətçisi (Kürdəmir)\nKontakt Home ● Kürdəmir, Azərbaycan\nBu gün\n2.5K\nMüraciət et\nSatış Məsləhətçisi (Beyləqan)\nKontakt Home ● Beyləqan, Azərbaycan\nBu gün\n3.8K\nMüraciət et\nHiring with",
       "requirements": [
         "Azərbaycan dilini səlis, rus dili arzu olunandır;",
         "Satış təcrübəsi arzu olunandır;",
@@ -10664,7 +10150,7 @@
       "company": "ABC Telecom",
       "location": "Oğuz, Azərbaycan",
       "summary": "Vakansiyalar Şirkətlər Kateqoriyalar Ana səhifə / Şirkətlər / Kontakt Home / Satış məsləhətçisi (Oğuz) Satış məsləhətçisi (Oğuz) Kontakt Home Oğuz, Azərbaycan Tam ştat 18-11-2026 4.5K Müraciət et Təsvir Vəzifə öhdəlikləri: Şirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi; Satışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi; Müştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi; Müştərinin tələbatı",
-      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nSatış məsləhətçisi (Oğuz)\nSatış məsləhətçisi (Oğuz)\nKontakt Home\nOğuz, Azərbaycan\nTam ştat\n18-11-2026\n4.5K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nŞirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi;\nSatışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi;\nMüştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi;\nMüştərinin tələbatına uyğun olaraq müştəriyə düzgün seçim etməkdə köməklik göstərilməsi;\nMağaza direktorunun tapşırıqlarının vaxtında və tələb olunan qaydada yerinə yetirilməsi.\nİş şəraiti:\nİş qrafiki: Növbəli;\nŞirkət məhsullarını endirimlə əldə etmək imkanı;\nŞirkət daxili təlim və inkişaf imkanları;\nKaryera yüksəlişi imkanı;\nSatış sahəsində nailiyyətlərə görə bonus və mükafatlar.\nTələblər\nTələblər:\nAzərbaycan dilini səlis, rus dili arzuolunandır;\nSatış təcrübəsi arzuolunandır;\nAktiv, çevik, ünsiyyətcil və məsuliyyətli;\nSatış qabiliyyəti.\nVakansiya haqqında\nSon tarix\n2026 M12 18\nPaylaşılıb\n2026 M11 18\nVakansiya növü\nTam ştat\nKateqoriya\nSatış və müştəri xidmətləri\nOxşar vakansiyalar\nBütün vakansiyalar\nZ\n1C Proqramlaşdırma üzrə Mütəxəssis (Şirvan şəhəri)\nPro\nZeytun Pharmaceuticals MMC ● Şirvan, Azərbaycan\n08-12-2026\n4.3K\nMüraciət et\nY\nSatış üzrə mütəxəssis\nPro\nYunik Furniture MMC ● Bakı, Azərbaycan\n18-11-2026\n5.3K\nMüraciət et\nAnbar xidmət işçisi\nPro\nBarkod Electronics ● Bakı, Azərbaycan\n02-12-2026\n8.7K\nMüraciət et\nSatış məsləhətçisi (Kürdəmir)\nKontakt Home ● Kürdəmir, Azərbaycan\nBu gün\n2.4K\nMüraciət et\nSatış Məsləhətçisi (Beyləqan)\nKontakt Home ● Beyləqan, Azərbaycan\nBu gün\n3.8K\nMüraciət et\nHiring with",
+      "description": "Vakansiyalar\nŞirkətlər\nKateqoriyalar\nAna səhifə\n/\nŞirkətlər\n/\nKontakt Home\n/\nSatış məsləhətçisi (Oğuz)\nSatış məsləhətçisi (Oğuz)\nKontakt Home\nOğuz, Azərbaycan\nTam ştat\n18-11-2026\n4.5K\nMüraciət et\nTəsvir\nVəzifə öhdəlikləri:\nŞirkət tərəfindən göndərilən məhsulların qəbul edilməsi, yoxlanılması, müvafiq olaraq yerləşdirilməsi;\nSatışla bağlı müxtəlif qayda və prosedurlar, o cümlədən kampaniyalar haqqında məlumatın vaxtında öyrənilməsi və tədbiq edilməsi;\nMüştərilərin mağazada qarşılanması, onların tələbatının öyrənilməsi, məhsullar haqqında ətraflı və doğru məlumatın verilməsi;\nMüştərinin tələbatına uyğun olaraq müştəriyə düzgün seçim etməkdə köməklik göstərilməsi;\nMağaza direktorunun tapşırıqlarının vaxtında və tələb olunan qaydada yerinə yetirilməsi.\nİş şəraiti:\nİş qrafiki: Növbəli;\nŞirkət məhsullarını endirimlə əldə etmək imkanı;\nŞirkət daxili təlim və inkişaf imkanları;\nKaryera yüksəlişi imkanı;\nSatış sahəsində nailiyyətlərə görə bonus və mükafatlar.\nTələblər\nTələblər:\nAzərbaycan dilini səlis, rus dili arzuolunandır;\nSatış təcrübəsi arzuolunandır;\nAktiv, çevik, ünsiyyətcil və məsuliyyətli;\nSatış qabiliyyəti.\nVakansiya haqqında\nSon tarix\n2026 M12 18\nPaylaşılıb\n2026 M11 18\nVakansiya növü\nTam ştat\nKateqoriya\nSatış və müştəri xidmətləri\nOxşar vakansiyalar\nBütün vakansiyalar\nZ\n1C Proqramlaşdırma üzrə Mütəxəssis (Şirvan şəhəri)\nPro\nZeytun Pharmaceuticals MMC ● Şirvan, Azərbaycan\n08-12-2026\n4.5K\nMüraciət et\nСпециалист по сбору информации/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n20-11-2026\n5K\nMüraciət et\nПеший специалист/ Ərazilərin təyini üzrə piyada mütəxəssis\nPro\n2GİS ● Bakı, Azərbaycan\n11-12-2026\n1.1K\nMüraciət et\nSatış məsləhətçisi (Kürdəmir)\nKontakt Home ● Kürdəmir, Azərbaycan\nBu gün\n2.5K\nMüraciət et\nSatış Məsləhətçisi (Beyləqan)\nKontakt Home ● Beyləqan, Azərbaycan\nBu gün\n3.8K\nMüraciət et\nHiring with",
       "requirements": [
         "Azərbaycan dilini səlis, rus dili arzuolunandır;",
         "Satış təcrübəsi arzuolunandır;",
@@ -10790,42 +10276,6 @@
       "source": "Glorri"
     },
     {
-      "externalId": "abc-telecom:633",
-      "title": "Sürücü- ekspeditor (Servis)",
-      "company": "ABC Telecom",
-      "location": "Bakı, Azərbaycan",
-      "summary": "Şirkət tərəfindən təmin olunmuş avtomobilin düzgün idarəolunmasını; Təhkim olunmuş nəqliyyat vasitəsinin təmizliyinə və səliqəli olmasına nəzarət edilməsi; Nəqliyyat vasitəsinə müvafiq texniki xidmətin vaxtı-vaxtında göstərilməsi, ehtimal olunan nasazlıq zamanı rəhbərliyə öncədən məlumat verilməsi və nasazlıqların aradan qaldırılması; Məhsulların anbardan təhvil alınması və yük maşınına yüklənməsi; Məhsulların ərazi üzrə müvafiq ünvanlara təhlükəsiz, səliqəli və vaxtında çatdırılması; Rəhbərlik tərəfindən verilən tapşırıqların operativ şəkildə yerinə yetirməsi. İş grafiki: Həftə içi 09:00-17:0",
-      "description": "Şirkət tərəfindən təmin olunmuş avtomobilin düzgün idarəolunmasını;\nTəhkim olunmuş nəqliyyat vasitəsinin təmizliyinə və səliqəli olmasına nəzarət edilməsi;\nNəqliyyat vasitəsinə müvafiq texniki xidmətin vaxtı-vaxtında göstərilməsi, ehtimal olunan nasazlıq zamanı rəhbərliyə öncədən məlumat verilməsi və nasazlıqların aradan qaldırılması;\nMəhsulların anbardan təhvil alınması və yük maşınına yüklənməsi;\nMəhsulların ərazi üzrə müvafiq ünvanlara təhlükəsiz, səliqəli və vaxtında çatdırılması;\nRəhbərlik tərəfindən verilən tapşırıqların operativ şəkildə yerinə yetirməsi.\nİş grafiki: Həftə içi 09:00-17:00; Şənbə 09:00-16:00;\nƏmək haqqı: 840 Azn Gross;\nİş yeri: Qarayev metrosunun yaxınlığı.",
-      "requirements": [
-        "B,C kateqoriyalı sürücülük vəsiqəsi;",
-        "Minimum 3 il sürücülük təcrübəsi;",
-        "Sərbəst avtomobil idarə etməli və yol hərəkət qaydalarını normal bilməli;",
-        "Bakı-Sumqayıt ərazisini yaxşı tanımalı;",
-        "Dəqiq, intizamlı, məsuliyyətli olmalı;"
-      ],
-      "responsibilities": [
-        "Şirkət tərəfindən təmin olunmuş avtomobilin düzgün idarəolunmasını;",
-        "Təhkim olunmuş nəqliyyat vasitəsinin təmizliyinə və səliqəli olmasına nəzarət edilməsi;",
-        "Nəqliyyat vasitəsinə müvafiq texniki xidmətin vaxtı-vaxtında göstərilməsi, ehtimal olunan nasazlıq zamanı rəhbərliyə öncədən məlumat verilməsi və nasazlıqların aradan qaldırılması;",
-        "Məhsulların anbardan təhvil alınması və yük maşınına yüklənməsi;",
-        "Məhsulların ərazi üzrə müvafiq ünvanlara təhlükəsiz, səliqəli və vaxtında çatdırılması;",
-        "Rəhbərlik tərəfindən verilən tapşırıqların operativ şəkildə yerinə yetirməsi."
-      ],
-      "benefits": [],
-      "skills": [],
-      "employmentType": "Full-time",
-      "experienceLevel": "Junior",
-      "workMode": null,
-      "salaryMin": 840,
-      "salaryMax": 840,
-      "salaryCurrency": "AZN",
-      "deadline": "2026 M12 16",
-      "postedAt": "2026 M11 16",
-      "url": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-surucu-ekspeditor-servis-633",
-      "applyUrl": "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-surucu-ekspeditor-servis-633/apply?",
-      "source": "Glorri"
-    },
-    {
       "externalId": "abc-telecom:99313",
       "title": "Satış məsləhətçisi-Kassir Olivia ( Beauty and care)",
       "company": "ABC Telecom",
@@ -10865,14 +10315,20 @@
     "companiesRequested": 12,
     "companiesFetched": 12,
     "companiesFailed": 0,
-    "fetchedPages": 258,
-    "discoveredLinks": 246,
-    "detailPagesFetched": 246,
-    "acceptedJobs": 244,
-    "rejectedJobs": 2,
+    "fetchedPages": 250,
+    "discoveredLinks": 238,
+    "detailPagesFetched": 238,
+    "acceptedJobs": 230,
+    "rejectedJobs": 8,
     "errors": [
-      "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-onlayn-sifaris-uzre-meslehetci-reqemsal-texnika-bolmesi-82309: Glorri security verification page remained after retry.",
-      "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-onlayn-sifaris-uzre-meslehetci-4490: Glorri security verification page remained after retry."
+      "https://jobs.glorri.az/vacancies/idda/idda-karyera-imkanlari-ucun-muraciet-51584620: Glorri security verification page remained after retry.",
+      "https://jobs.glorri.az/vacancies/pashabank/pashabank-aml-ve-monitorinq-sobesinin-emeliyyatlarin-monitorinqi-istiqametinin-mutex-22518101: Glorri security verification page remained after retry.",
+      "https://jobs.glorri.az/vacancies/expressbank/expressbank-onlayn-satis-ve-telemarketinq-sobesi-mutexessis-aparici-mutexessis-3399888: Glorri security verification page remained after retry.",
+      "https://jobs.glorri.az/vacancies/expressbank/expressbank-mikro-kreditler-uzre-mutexessisaparici-mutexessisboyuk-mutexessis-lenker-8615876: Glorri security verification page remained after retry.",
+      "https://jobs.glorri.az/vacancies/yelo/yelo-mikro-biznes-kreditleri-uzre-tecrubeci-bas-mutexessis-baki-seheri-filiallari-89094616: Glorri security verification page remained after retry.",
+      "https://jobs.glorri.az/vacancies/yelo/yelo-melumat-merkezi-operatoru-call-center-39548: Glorri security verification page remained after retry.",
+      "https://jobs.glorri.az/vacancies/ateshgah/ateshgah-korporativ-satis-uzre-mutexessis-34742: Glorri security verification page remained after retry.",
+      "https://jobs.glorri.az/vacancies/abc-telecom/abc-telecom-operator-bineqedi-41229: Glorri security verification page remained after retry."
     ],
     "companyResults": [
       {
@@ -10885,12 +10341,12 @@
         "slug": "idda",
         "name": "IDDA",
         "discovered": 25,
-        "accepted": 25
+        "accepted": 24
       },
       {
         "slug": "pashabank",
         "name": "PASHA Bank",
-        "discovered": 33,
+        "discovered": 34,
         "accepted": 33
       },
       {
@@ -10902,8 +10358,8 @@
       {
         "slug": "expressbank",
         "name": "Expressbank",
-        "discovered": 27,
-        "accepted": 27
+        "discovered": 26,
+        "accepted": 24
       },
       {
         "slug": "rabitabank",
@@ -10914,8 +10370,8 @@
       {
         "slug": "atb",
         "name": "Azər Türk Bank",
-        "discovered": 11,
-        "accepted": 11
+        "discovered": 9,
+        "accepted": 9
       },
       {
         "slug": "bankrespublika",
@@ -10926,14 +10382,14 @@
       {
         "slug": "yelo",
         "name": "Yelo Bank",
-        "discovered": 13,
-        "accepted": 13
+        "discovered": 12,
+        "accepted": 10
       },
       {
         "slug": "ateshgah",
         "name": "Atəşgah",
         "discovered": 6,
-        "accepted": 6
+        "accepted": 5
       },
       {
         "slug": "azintelecom",
@@ -10944,8 +10400,8 @@
       {
         "slug": "abc-telecom",
         "name": "ABC Telecom",
-        "discovered": 63,
-        "accepted": 61
+        "discovered": 58,
+        "accepted": 57
       }
     ]
   }
