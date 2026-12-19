@@ -1,9 +1,9 @@
 {
   "id": "bir-careers",
   "name": "Bir Careers",
-  "updatedAt": "2026-12-19T19:34:25.797Z",
+  "updatedAt": "2026-12-19T22:50:53.088Z",
   "success": true,
-  "count": 67,
+  "count": 66,
   "jobs": [
     {
       "externalId": "7818",
@@ -3220,62 +3220,6 @@
       "source": "Bir Careers"
     },
     {
-      "externalId": "8605",
-      "title": "Identity Management (IDM) üzrə mütəxəssis",
-      "company": "Kapital Bank / Bir",
-      "brand": "Bir",
-      "location": "Bakı",
-      "summary": "Bu rolda One Identity Manager platformasının etibarlı və fasiləsiz fəaliyyətinin təmin edilməsində, korporativ sistemlərlə inteqrasiyaların idarə olunmasında və texniki proseslərin təkmilləşdirilməsində mühüm rol oynayacaqsınız.\nBir Azərbaycanda gündəlik həyatı daha rahat və əlçatan etmək məqsədilə bankçılıq, ödənişlər, e-ticarət və innovativ rəqəmsal xidmətləri bir araya gətirən Qafqazın ilk tam inteqrasiya olunmuş ekosistemidir. Bir ekosistemi Birbank, Birmarket, m10, Milliön və Future Lab kimi əsas brendləri vahid çətir altında birləşdirərək Azərbaycanın maliyyə xidmətləri, rəqəmsal ödənişlər, e-ticarət və innovasiya sahələrinin inkişafında aparıcı rol oynayır. Burada işləmək texnologiya ilə dəyər yaratmaq, milyonlarla insana real fayda vermək və gələcəyin həllərini bu gündən qurmaqdır. Bir ekosistemində ideyalar real məhsullara çevrilir, fərqli biznes və sahələr isə öyrənmək, inkişaf etmək və karyeranı istədiyin istiqamətdə qurmaq üçün geniş fürsətlər yaradır.",
-      "description": "Bu rolda One Identity Manager platformasının etibarlı və fasiləsiz fəaliyyətinin təmin edilməsində, korporativ sistemlərlə inteqrasiyaların idarə olunmasında və texniki proseslərin təkmilləşdirilməsində mühüm rol oynayacaqsınız.\nBir Azərbaycanda gündəlik həyatı daha rahat və əlçatan etmək məqsədilə bankçılıq, ödənişlər, e-ticarət və innovativ rəqəmsal xidmətləri bir araya gətirən Qafqazın ilk tam inteqrasiya olunmuş ekosistemidir. Bir ekosistemi Birbank, Birmarket, m10, Milliön və Future Lab kimi əsas brendləri vahid çətir altında birləşdirərək Azərbaycanın maliyyə xidmətləri, rəqəmsal ödənişlər, e-ticarət və innovasiya sahələrinin inkişafında aparıcı rol oynayır. Burada işləmək texnologiya ilə dəyər yaratmaq, milyonlarla insana real fayda vermək və gələcəyin həllərini bu gündən qurmaqdır. Bir ekosistemində ideyalar real məhsullara çevrilir, fərqli biznes və sahələr isə öyrənmək, inkişaf etmək və karyeranı istədiyin istiqamətdə qurmaq üçün geniş fürsətlər yaradır.",
-      "requirements": [
-        "One Identity Manager platforması ilə praktiki iş təcrübəsi.",
-        "IAM/IGA platformalarının iş prinsipləri və Access Management prosesləri üzrə biliklər.",
-        "Windows Server administrasiyası üzrə biliklər.",
-        "SQL Server və SQL üzrə yaxşı biliklər.",
-        "C#/.NET üzrə praktiki biliklər.",
-        "Active Directory və LDAP ilə iş təcrübəsi.",
-        "Windows Services ilə işləmək bacarığı.",
-        "DBQueue və Job Queue komponentlərinin iş prinsiplərini anlamaq.",
-        "Production mühitində texniki problemlərin araşdırılması və aradan qaldırılması (troubleshooting) üzrə təcrübə.",
-        "Sistem inteqrasiyaları və connectors ilə iş təcrübəsi."
-      ],
-      "responsibilities": [
-        "One Identity Manager platformasının server və sistem komponentlərinin administrasiyasını həyata keçirmək.",
-        "Platformanın xidmət və komponentlərinin monitorinqini aparmaq, texniki dəstək göstərmək.",
-        "Job Service, Job Queue və DBQueue komponentlərini idarə etmək, yaranan texniki problemləri araşdırmaq və aradan qaldırmaq.",
-        "Synchronization və Provisioning proseslərini izləmək və dəstəkləmək.",
-        "One Identity Manager platformasının digər sistemlərlə inteqrasiyalarını qurmaq, konfiqurasiya etmək və texniki dəstəyini təmin etmək.",
-        "Active Directory, Entra ID, LDAP və SQL Server ilə inteqrasiyaları idarə etmək.",
-        "Integration və Connectors ilə bağlı problemləri təhlil etmək və həll etmək.",
-        "Failed Jobs, Synchronization və Provisioning xətalarının əsas səbəblərini (Root Cause Analysis) müəyyən etmək.",
-        "One Identity Manager verilənlər bazası və Data Model ilə bağlı texniki problemləri araşdırmaq və həll etmək.",
-        "SQL sorğularını yazmaq və icra etmək, məlumatları təhlil etmək.",
-        "Mövcud customization və script-lərin texniki dəstəyini təmin etmək.",
-        "C#/.NET əsasında hazırlanmış xüsusi məntiqin (custom logic) və inteqrasiyaların dəstəklənməsində iştirak etmək.",
-        "Production mühitində yaranan insidentləri araşdırmaq və aradan qaldırmaq.",
-        "Change, Release, Patch və Upgrade proseslərində iştirak etmək.",
-        "Vendor ilə texniki əməkdaşlıq etmək və mürəkkəb problemləri müvafiq qaydada eskalasiya etmək.",
-        "Sistemin arxitekturası, inteqrasiyalar və əməliyyat prosedurları üzrə texniki sənədləşməni aparmaq."
-      ],
-      "benefits": [],
-      "skills": [
-        "SQL",
-        "IAM",
-        "C#"
-      ],
-      "employmentType": "full-time",
-      "experienceLevel": "mid",
-      "workMode": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "deadline": "19.12.2026",
-      "postedAt": null,
-      "url": "https://careers.bir.az/vacancies/8605",
-      "applyUrl": "https://careers.bir.az/vacancies/8605#attachFile",
-      "source": "Bir Careers"
-    },
-    {
       "externalId": "8890",
       "title": "Middle-Senior DevOps Engineer",
       "company": "Kapital Bank / Bir",
@@ -3434,9 +3378,9 @@
   ],
   "diagnostics": {
     "fetchedPages": 1,
-    "discoveredLinks": 67,
-    "detailPagesFetched": 67,
-    "acceptedJobs": 67,
+    "discoveredLinks": 66,
+    "detailPagesFetched": 66,
+    "acceptedJobs": 66,
     "rejectedJobs": 0,
     "errors": []
   }
